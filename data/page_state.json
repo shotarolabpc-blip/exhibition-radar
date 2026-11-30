@@ -83,7 +83,7 @@
   "hash": "21f9427f6cf95f2f"
  },
  "https://beyondbeauty.jp/": {
-  "hash": "c60d00cf9cc8f74e"
+  "hash": "264e8cd0b6abfe0b"
  },
  "https://biz.nikkan.co.jp/eve/bousai/": {
   "checked": "2026-11-23",
@@ -393,7 +393,7 @@
   "hash": "6f0ffc4bc959d6c0"
  },
  "https://hijapan.info/": {
-  "hash": "16fce66cff9c4330"
+  "hash": "d000f90717e9e25c"
  },
  "https://hoikuhaku.jp.messefrankfurt.com/tokyo/ja.html": {
   "checked": "2026-11-23",
@@ -1104,13 +1104,13 @@
   "checked": "2026-11-25"
  },
  "https://www.content-tokyo.jp/hub/ja-jp/about/cg.html": {
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  "https://www.content-tokyo.jp/hub/ja-jp/about/cr.html": {
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  "https://www.content-tokyo.jp/hub/ja-jp/about/next.html": {
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  "https://www.content-tokyo.jp/hub/ja-jp/exhibit/brand.html": {
   "hash": "56b93f9d31978f54"
@@ -1122,566 +1122,567 @@
   "hash": "85b1c2f9ddcc1f8c"
  },
  "https://www.cosme-week.jp/osaka/ja-jp.html": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "abb1da50fe9dd446"
  },
  "https://www.cpplus.jp/": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "3377c965dbb49641"
  },
  "https://www.cpplus.jp/outline/": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "1ed2e7e12691f771"
  },
  "https://www.decarbonization-expo.jp/autumn/ja-jp.html": {
-  "checked": "2026-11-16",
-  "hash": "24a3e89a306bdde8"
+  "checked": "2026-11-30",
+  "hash": "90f1031983157efc"
  },
  "https://www.decarbonization-expo.jp/hub/ja-jp/about/ce.html": {
-  "checked": "2026-11-16",
-  "hash": "cef3ad4d8b456548"
+  "checked": "2026-11-30",
+  "hash": "891dd5735e6b3c28"
  },
  "https://www.decarbonization-expo.jp/hub/ja-jp/about/dcm.html": {
-  "checked": "2026-11-16",
-  "hash": "3741aaedf423eb51"
+  "checked": "2026-11-30",
+  "hash": "11e96758c0606be7"
  },
  "https://www.decarbonization-expo.jp/osaka/ja-jp.html": {
-  "checked": "2026-11-16",
-  "hash": "e760d5199f551e75"
+  "checked": "2026-11-30",
+  "hash": "fbf31a364fe7a20d"
  },
  "https://www.dietandbeauty.jp/tech/": {
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  "https://www.drinkjapan.jp/ja-jp.html": {
-  "checked": "2026-11-16",
-  "hash": "23472abac4239574"
+  "checked": "2026-11-30",
+  "hash": "9b13f76709cbfa7c"
  },
  "https://www.drugstoreshow.jp/": {
-  "checked": "2026-11-16",
-  "hash": "5f9b02215f2a90fb"
+  "checked": "2026-11-30",
+  "hash": "063223beac12c8d0"
  },
  "https://www.dsignage-expo.jp/": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "8798ced3b6df086b"
  },
  "https://www.e-messe.jp/": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "49d38b7a9475d463"
  },
  "https://www.edix-expo.jp/osaka/ja-jp.html": {
-  "checked": "2026-11-16",
-  "hash": "892fa4d3a7387d93"
+  "checked": "2026-11-30",
+  "hash": "f1b68aaab50501b1"
  },
  "https://www.express-highway.or.jp/hwtf/htf2026/": {
-  "checked": "2026-11-16",
-  "hash": "fd7e53810dd9d2c3"
+  "checked": "2026-11-30",
+  "hash": "fd7e53810dd9d2c3",
+  "error": "HTTP 403"
  },
  "https://www.fashion-tokyo.jp/autumn/ja-jp.html": {
-  "checked": "2026-11-16",
-  "hash": "ff018aa59219235d"
+  "checked": "2026-11-30",
+  "hash": "f9e0b31063b35964"
  },
  "https://www.fashion-tokyo.jp/autumn/ja-jp/about/fdx.html": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "36d5d4fd39320882"
  },
  "https://www.fashion-tokyo.jp/autumn/ja-jp/about/ifa.html": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "5d6f401697b68582"
  },
  "https://www.fashion-tokyo.jp/autumn/ja-jp/about/jfa.html": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "b7b30dab4c37eab5"
  },
  "https://www.fashion-tokyo.jp/autumn/ja-jp/about/oem.html": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "ac3ac9f25efc184f"
  },
  "https://www.fashion-tokyo.jp/autumn/ja-jp/about/sports.html": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "5a76ce486452c22b"
  },
  "https://www.fashion-tokyo.jp/autumn/ja-jp/about/textile.html": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "cb68beb686db5f39"
  },
  "https://www.fashion-tokyo.jp/autumn/ja-jp/about/wef.html": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "acb84d2fce4cac47"
  },
  "https://www.fashion-tokyo.jp/hub/ja-jp/about/fdx.html": {
-  "hash": "55720d460d6c3d0d"
+  "hash": "8c2d71a2353c7772"
  },
  "https://www.fashion-tokyo.jp/hub/ja-jp/about/ifa.html": {
-  "hash": "075c7c0dd7881f80"
+  "hash": "03a59b8cb726e63e"
  },
  "https://www.fashion-tokyo.jp/hub/ja-jp/about/jfa.html": {
-  "hash": "3921ef1e7b587ed6"
+  "hash": "7fb74faf38914bbb"
  },
  "https://www.fashion-tokyo.jp/hub/ja-jp/about/oem.html": {
-  "hash": "dd0edeadc9011be4"
+  "hash": "1635359d25cc7286"
  },
  "https://www.fashion-tokyo.jp/hub/ja-jp/about/sports.html": {
-  "hash": "4256cb3a5539985a"
+  "hash": "e1136f100ef0c898"
  },
  "https://www.fashion-tokyo.jp/hub/ja-jp/about/textile.html": {
-  "hash": "613790817e4ba13a"
+  "hash": "484eef1e9a57a1bd"
  },
  "https://www.fashion-tokyo.jp/hub/ja-jp/about/wef.html": {
-  "hash": "31bd774371314efa"
+  "hash": "8cc1131833acedab"
  },
  "https://www.fiweek.jp/autumn/ja-jp.html": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "e61dd3a28863a499"
  },
  "https://www.fiweek.jp/autumn/ja-jp/about/gfe.html": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "ed907fe2a00ae6f7"
  },
  "https://www.fiweek.jp/autumn/ja-jp/about/mihr.html": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "9af41486bf2543e5"
  },
  "https://www.fiweek.jp/autumn/ja-jp/about/robo.html": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "7afb75f6d8082b8a"
  },
  "https://www.fiweek.jp/autumn/ja-jp/about/sfe.html": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "45d67ca64301e8aa"
  },
  "https://www.fiweek.jp/nagoya/ja-jp/about/robo.html": {
-  "checked": "2026-11-16",
-  "hash": "79f03b85b7a52afe"
+  "checked": "2026-11-30",
+  "hash": "8747ef83740a2ffd"
  },
  "https://www.fiweek.jp/nagoya/ja-jp/about/sfe.html": {
-  "checked": "2026-11-16",
-  "hash": "9180fe7a158bd778"
+  "checked": "2026-11-30",
+  "hash": "e03b79e469fd6dbc"
  },
  "https://www.fiweek.jp/nagoya/ja-jp/lp/visit/sfe.html?msclkid=8b1e9bb8ad4c1a841700fd4c54fb8c69": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "error": "HTTP 404"
  },
  "https://www.fiweek.jp/osaka/ja-jp/about/robo.html": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "7f4c3a1f6701c7a5"
  },
  "https://www.fiweek.jp/osaka/ja-jp/about/sfe.html": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "1d8116c713d18ad5"
  },
  "https://www.fiweek.jp/tokyo/ja-jp.html": {
-  "checked": "2026-11-16",
-  "hash": "f6226438768f5d6c"
+  "checked": "2026-11-30",
+  "hash": "3566214fff36bb8d"
  },
  "https://www.fiweek.jp/tokyo/ja-jp/about/robo.html": {
-  "checked": "2026-11-16",
-  "hash": "7f5b15fbd9ac870a"
+  "checked": "2026-11-30",
+  "hash": "82f0ce5cfc6acecc"
  },
  "https://www.fiweek.jp/tokyo/ja-jp/about/sfe.html": {
-  "checked": "2026-11-16",
-  "hash": "96c7cf815c26b10f"
+  "checked": "2026-11-30",
+  "hash": "bc496fc3ae1e7aa0"
  },
  "https://www.food-exhibition.info/": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "e13b52c23d6a7612"
  },
  "https://www.food-exhibition.info/common/pdf/2026_FOOD-DX.pdf": {
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  "https://www.food-exhibition.info/f-sys/": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "39d085d3542063a2"
  },
  "https://www.food-exhibition.info/fd/": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "6bb9d7b2968eaf82"
  },
  "https://www.food-exhibition.info/ff/": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "9630aae7d51b99f4"
  },
  "https://www.food-exhibition.info/fsj/": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "0c84ad5174f9b8aa"
  },
  "https://www.food-exhibition.info/guideline/": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "fd43f758215330af"
  },
  "https://www.food-exhibition.info/sdj/": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "271078f67f4f2ebe"
  },
  "https://www.food-selection.com/": {
-  "checked": "2026-11-16",
-  "hash": "fc89f6fa30e04402"
+  "checked": "2026-11-30",
+  "hash": "68e233e94918ff21"
  },
  "https://www.foodstore-s.jp/": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "8a14eeaa21636032"
  },
  "https://www.foodtechjapan.jp/osaka/ja-jp.html": {
-  "checked": "2026-11-16",
-  "hash": "e08258521a25c3da"
+  "checked": "2026-11-30",
+  "hash": "8cfbaa5a649b7584"
  },
  "https://www.foodtechjapan.jp/osaka/ja-jp/about/fhi.html": {
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  "https://www.foodtechjapan.jp/osaka/ja-jp/about/ftech.html": {
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  "https://www.foodtechjapan.jp/riw/ja-jp/about/sre.html": {
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  "https://www.foodtechjapan.jp/tokyo/ja-jp.html": {
-  "checked": "2026-11-16",
-  "hash": "27b5625e16ad9846"
+  "checked": "2026-11-30",
+  "hash": "69bb19c7fb47bf3c"
  },
  "https://www.foomajapan.jp/": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "81525283c6d41a1c"
  },
  "https://www.forestrise.jp/": {
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  "https://www.forestrise.jp/2026/index.html": {
   "hash": "5964e37f5e382236"
  },
  "https://www.gardex.jp/": {
-  "checked": "2026-11-16",
-  "hash": "62d778b433462fa5"
+  "checked": "2026-11-30",
+  "hash": "480b2190a4a6f9ef"
  },
  "https://www.gartner.com/jp/conferences/apac/symposium-japan": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "error": "HTTP 403"
  },
  "https://www.gesuidouten.jp/": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "4111b38b2552614a"
  },
  "https://www.giftshow.co.jp/tigs/102tigs/": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "d17a44b4a4d0a438"
  },
  "https://www.giftshow.co.jp/tigs/life20/": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "abdc4cb4534286ba"
  },
  "https://www.googlecloudevents.com/next-tokyo/": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "0e0dde8f575fdd11"
  },
  "https://www.gourmetshow.jp/40gs/": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "03f98f591f2d38b9"
  },
  "https://www.gpec.jp/": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "db445f05fb75c4c0"
  },
  "https://www.gpec.jp/aqua/": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "e7ab53d10223b085"
  },
  "https://www.gpec.jp/saj/": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "error": "HTTP 404"
  },
  "https://www.hijapan.info/": {
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  "https://www.hospitality-show.jp/tokyo/ja-jp.html": {
-  "checked": "2026-11-16",
-  "hash": "d47f07b810c7e679"
+  "checked": "2026-11-30",
+  "hash": "e10fd8aa8e1350a5"
  },
  "https://www.ifiajapan.com/": {
-  "checked": "2026-11-16",
-  "hash": "8623954a4ce6050b"
+  "checked": "2026-11-30",
+  "hash": "0f5334712c967f1f"
  },
  "https://www.ijt.jp/autumn/ja-jp.html": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "eef7dd26131f2d66"
  },
  "https://www.inter-bee.com/ja/": {
-  "checked": "2026-11-16",
-  "hash": "019c2ede0c143fee"
+  "checked": "2026-11-30",
+  "hash": "23140e2ca3319429"
  },
  "https://www.interaqua.jp/": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "8204fd3ac6bc3c5e"
  },
  "https://www.intercross-com.co.jp/event-japan/": {
-  "checked": "2026-11-16",
-  "hash": "bd2f7b56a05cc0eb"
+  "checked": "2026-11-30",
+  "hash": "bd968d7c45d84257"
  },
  "https://www.interop.jp/": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "768ec2559b3fbd20"
  },
  "https://www.interop.jp/2026/about/": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "87debf3760866a73"
  },
  "https://www.interphex.jp/osaka/ja-jp.html": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "bf8c3dd0348f860f"
  },
  "https://www.interphex.jp/osaka/ja-jp/about/ipjk.html": {
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  "https://www.interphex.jp/osaka/ja-jp/about/prdk.html": {
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  "https://www.interphex.jp/osaka/ja-jp/about/rmk.html": {
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  "https://www.interphex.jp/tokyo/ja-jp.html": {
-  "checked": "2026-11-16",
-  "hash": "d6c001ea4bd9e02b"
+  "checked": "2026-11-30",
+  "hash": "3ef2fb477a668b42"
  },
  "https://www.itt-show.jp/tokyo/ja-jp/about/dx.html": {
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  "https://www.jagri-global.jp/": {
-  "checked": "2026-11-16",
-  "hash": "e3373ed72b6e3a15"
+  "checked": "2026-11-30",
+  "hash": "3d0cf86e305e1b8d"
  },
  "https://www.jagri-global.jp/hub/ja-jp.html": {
-  "checked": "2026-11-16",
-  "hash": "e3373ed72b6e3a15"
+  "checked": "2026-11-30",
+  "hash": "3d0cf86e305e1b8d"
  },
  "https://www.jagri-global.jp/hub/ja-jp/about/agribusiness.html": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "d11b7e2fc33a394f"
  },
  "https://www.jagri-global.jp/hub/ja-jp/about/agrigreen.html": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "3ada56b88f1f010a"
  },
  "https://www.jagri-global.jp/hub/ja-jp/about/agrilivestock.html": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "4f8f1ab8e12eb498"
  },
  "https://www.jagri-global.jp/hub/ja-jp/about/agritech.html": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "1c41c8f0b266f6b8"
  },
  "https://www.jagri-global.jp/hub/ja-jp/about/livestockhealth.html": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "b3b451de5d3dbcff"
  },
  "https://www.jagri-global.jp/hub/ja-jp/lp/vis/tokyo/jagri-pc.html?msclkid=10f5b72376ef1464a39edda8b9eeac33": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "175779f7230b5069"
  },
  "https://www.janog.gr.jp/": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "14ef2b1f432ea611"
  },
  "https://www.janog.gr.jp/meeting/janog58/": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "1acd0239f5233c68"
  },
  "https://www.japan-build.jp/": {
-  "checked": "2026-11-16",
-  "hash": "1a9b2e88dd49b4b8"
+  "checked": "2026-11-30",
+  "hash": "d82955a6b09b5a3e"
  },
  "https://www.japan-build.jp/hub/ja-jp/about/bmt.html": {
-  "checked": "2026-11-16",
-  "hash": "605060c5de835fd4"
+  "checked": "2026-11-30",
+  "hash": "e1ba66221ae207fc"
  },
  "https://www.japan-build.jp/hub/ja-jp/about/cm.html": {
-  "hash": "b72255e574b949f0"
+  "hash": "385298eb044ab275"
  },
  "https://www.japan-build.jp/hub/ja-jp/about/gx.html": {
-  "checked": "2026-11-16",
-  "hash": "043e2f882eba60e4"
+  "checked": "2026-11-30",
+  "hash": "8b17d730a5e01271"
  },
  "https://www.japan-build.jp/hub/ja-jp/about/home.html": {
-  "checked": "2026-11-16",
-  "hash": "4a7838f0124c767d"
+  "checked": "2026-11-30",
+  "hash": "20154c929b7328cb"
  },
  "https://www.japan-build.jp/hub/ja-jp/about/jdx.html": {
-  "checked": "2026-11-16",
-  "hash": "16fec4950fec3c9e"
+  "checked": "2026-11-30",
+  "hash": "fbebecd349830079"
  },
  "https://www.japan-build.jp/hub/ja-jp/about/kdx.html": {
-  "checked": "2026-11-16",
-  "hash": "4e14afafcd650081"
+  "checked": "2026-11-30",
+  "hash": "87a3de821e5756fa"
  },
  "https://www.japan-build.jp/hub/ja-jp/about/kz.html": {
-  "checked": "2026-11-16",
-  "hash": "038efd25b025ca69"
+  "checked": "2026-11-30",
+  "hash": "7df4aa3d8a0914a2"
  },
  "https://www.japan-build.jp/hub/ja-jp/about/ret.html": {
-  "checked": "2026-11-16",
-  "hash": "746f82163e40717b"
+  "checked": "2026-11-30",
+  "hash": "51db5d2b490fd637"
  },
  "https://www.japan-build.jp/hub/ja-jp/about/rnv.html": {
-  "checked": "2026-11-16",
-  "hash": "ade6aae0f4933216"
+  "checked": "2026-11-30",
+  "hash": "ceda49b1edf6da6f"
  },
  "https://www.japan-build.jp/hub/ja-jp/about/sbd.html": {
-  "checked": "2026-11-16",
-  "hash": "59113037c6ee8cd9"
+  "checked": "2026-11-30",
+  "hash": "a404d43c9ccba41e"
  },
  "https://www.japan-build.jp/hub/ja-jp/about/sdx.html": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "error": "HTTP 404"
  },
  "https://www.japan-build.jp/hub/ja-jp/exhibit/bmt.html": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "3a739b349c8af1b6"
  },
  "https://www.japan-build.jp/hub/ja-jp/exhibit/jdx.html": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "be658e3ccd628e50"
  },
  "https://www.japan-build.jp/hub/ja-jp/exhibit/kdx.html": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "46ae6afe39ef5783"
  },
  "https://www.japan-build.jp/osaka/ja-jp.html": {
-  "checked": "2026-11-16",
-  "hash": "26f201b77fec6674"
+  "checked": "2026-11-30",
+  "hash": "444488ba5478b853"
  },
  "https://www.japan-build.jp/osaka/ja-jp/visit/cm.html": {
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  "https://www.japan-build.jp/osaka/ja-jp/visit/sdx.html": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "error": "HTTP 404"
  },
  "https://www.japan-build.jp/tokyo-2/ja-jp.html": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "hash": "aa3c85496f35c543"
  },
  "https://www.japan-build.jp/tokyo/ja-jp.html": {
-  "checked": "2026-11-16",
-  "hash": "2e655844de7a9990"
+  "checked": "2026-11-30",
+  "hash": "94ea3b85081a5283"
  },
  "https://www.japan-it.jp/autumn/ja-jp/about/ai.html": {
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  "https://www.japan-it.jp/autumn/ja-jp/about/iot.html": {
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  "https://www.japan-it.jp/autumn/ja-jp/about/meta.html": {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "error": "HTTP 404"
  },
  "https://www.japan-it.jp/dx/ja-jp.html": {
-  "checked": "2026-11-16",
-  "hash": "1562f2eb269fefde"
+  "checked": "2026-11-30",
+  "hash": "86c3ff2accb328cc"
  },
  "https://www.japan-it.jp/dx/ja-jp/about.html": {
-  "checked": "2026-11-16",
-  "hash": "f6d3317ace03f2fa"
+  "checked": "2026-11-30",
+  "hash": "f2ef7b675c76bc9d"
  },
  "https://www.japan-it.jp/dx/ja-jp/exhibit/data.html": {
-  "checked": "2026-11-16",
-  "hash": "b5e717d9018f3cf4"
+  "checked": "2026-11-30",
+  "hash": "9e6fca00d44e8acd"
  },
  "https://www.japan-it.jp/dx/ja-jp/visit/ai.html": {
-  "checked": "2026-11-16",
-  "hash": "a0bc6127d79a7f87"
+  "checked": "2026-11-30",
+  "hash": "2a5f15a8568ace40"
  },
  "https://www.japan-it.jp/dx/ja-jp/visit/deskless.html": {
-  "checked": "2026-11-16",
-  "hash": "17517cb731469623"
+  "checked": "2026-11-30",
+  "hash": "106f958f8fd021ec"
  },
  "https://www.japan-it.jp/dx/ja-jp/visit/office.html": {
-  "checked": "2026-11-16",
-  "hash": "1da98ffabd6f7d49"
+  "checked": "2026-11-30",
+  "hash": "59fdd38790e9a908"
  },
  "https://www.japan-it.jp/ec-store/ja-jp.html": {
-  "checked": "2026-11-16",
-  "hash": "090a9bedd5f65f26"
+  "checked": "2026-11-30",
+  "hash": "8e9a0daf5b0e7975"
  },
  "https://www.japan-it.jp/ec-store/ja-jp/visit/ec.html": {
-  "checked": "2026-11-16",
-  "hash": "fc3d4661d48c1478"
+  "checked": "2026-11-30",
+  "hash": "f340745beec05315"
  },
  "https://www.japan-it.jp/ec-store/ja-jp/visit/ecui.html": {
-  "hash": "3563776619a90b78"
+  "hash": "2791c120ed778612"
  },
  "https://www.japan-it.jp/ec-store/ja-jp/visit/sth.html": {
-  "checked": "2026-11-16",
-  "hash": "0bba882bc7e57ec3"
+  "checked": "2026-11-30",
+  "hash": "4b38837427649f32"
  },
  "https://www.japan-it.jp/ec-store/ja-jp/visit/storex.html": {
-  "checked": "2026-11-16",
-  "hash": "0c80f6619600b374"
+  "checked": "2026-11-30",
+  "hash": "cf800108a2ff3f2a"
  },
  "https://www.japan-it.jp/hub/ja-jp.html": {
   "hash": "ca409309342f8c32"
  },
  "https://www.japan-it.jp/hub/ja-jp/visit/ai.html": {
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  "https://www.japan-it.jp/hub/ja-jp/visit/deskless.html": {
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  "https://www.japan-it.jp/hub/ja-jp/visit/dse.html": {
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  "https://www.japan-it.jp/hub/ja-jp/visit/ec.html": {
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  "https://www.japan-it.jp/hub/ja-jp/visit/ecui.html": {
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  "https://www.japan-it.jp/hub/ja-jp/visit/esec.html": {
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  "https://www.japan-it.jp/hub/ja-jp/visit/ist.html": {
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  "https://www.japan-it.jp/hub/ja-jp/visit/ith.html": {
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  "https://www.japan-it.jp/hub/ja-jp/visit/office.html": {
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  "https://www.japan-it.jp/hub/ja-jp/visit/sdx.html": {
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  "https://www.japan-it.jp/hub/ja-jp/visit/sodec.html": {
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  "https://www.japan-it.jp/hub/ja-jp/visit/sth.html": {
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  "https://www.japan-it.jp/hub/ja-jp/visit/storex.html": {
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  "https://www.japan-it.jp/hub/ja-jp/visit/web.html": {
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  "https://www.japan-it.jp/it/ja-jp.html": {
-  "checked": "2026-11-16",
-  "hash": "dd384100af89ab54"
+  "checked": "2026-11-30",
+  "hash": "60eb9e1b4441da5b"
  },
  "https://www.japan-it.jp/it/ja-jp/visit/dse.html": {
-  "hash": "ff4ad657cec9b7d5"
+  "hash": "da91eb434254c60b"
  },
  "https://www.japan-it.jp/it/ja-jp/visit/esec.html": {
-  "hash": "ffae31083d40eeeb",
-  "checked": "2026-11-16"
+  "hash": "a68a2fe7f8bbc719",
+  "checked": "2026-11-30"
  },
  "https://www.japan-it.jp/it/ja-jp/visit/iot.html": {
-  "checked": "2026-11-16",
-  "hash": "ab06d37a3ff9acab"
+  "checked": "2026-11-30",
+  "hash": "5fe5d7269bffd564"
  },
  "https://www.japan-it.jp/it/ja-jp/visit/ist.html": {
-  "checked": "2026-11-16",
-  "hash": "c7e1455ab0a0d605"
+  "checked": "2026-11-30",
+  "hash": "15a8318658759731"
  },
  "https://www.japan-it.jp/it/ja-jp/visit/ith.html": {
-  "hash": "b24d930bdb636d34"
+  "hash": "d8f3cf8d0cb8963f"
  },
  "https://www.japan-it.jp/it/ja-jp/visit/sodec.html": {
-  "hash": "1b4c37b613bf286b"
+  "hash": "96d773e763bad59c"
  },
  "https://www.japan-it.jp/nagoya/ja-jp.html": {
   "checked": "2026-11-16"
@@ -1695,11 +1696,11 @@
  },
  "https://www.japan-it.jp/sales-marketing/ja-jp/visit/sdx.html": {
   "checked": "2026-11-16",
-  "hash": "bf4146069485b595"
+  "hash": "b18fa3e6da4723d6"
  },
  "https://www.japan-it.jp/sales-marketing/ja-jp/visit/web.html": {
   "checked": "2026-11-16",
-  "hash": "6f87817383659032"
+  "hash": "439c5b614df1bce1"
  },
  "https://www.japan-it.jp/spring/ja-jp.html": {
   "checked": "2026-11-16"
@@ -2303,7 +2304,7 @@
  },
  "https://www.nextech-week.jp/hub/ja-jp/about/xr.html": {
   "checked": "2026-11-25",
-  "hash": "d1682c765540c53c"
+  "hash": "9c2d0048f1e2ac8f"
  },
  "https://www.nextech-week.jp/hub/ja-jp/exhibit/ai.html": {
   "checked": "2026-11-25"
@@ -2418,249 +2419,249 @@
   "error": "HTTP 404"
  },
  "https://www.publicweek.jp/": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-30",
   "hash": "5af37fab5f100717"
  },
  "https://www.rd.ntt/as/tforum/": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-30",
   "hash": "8871bf1e2ded01a9"
  },
  "https://www.rd.ntt/forum/2023/": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-30",
   "hash": "5fa151ed474ba022"
  },
  "https://www.rd.ntt/forum/2024/": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-30",
   "hash": "03f72e6c51ac3700"
  },
  "https://www.rd.ntt/forum/2025/": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-30",
   "hash": "92e6c0a1ff5de084"
  },
  "https://www.ric.co.jp/expo/local5g2024/": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-30",
   "hash": "57ecc0b43bf1aacb"
  },
  "https://www.s-kumamoto.jp/": {
-  "checked": "2026-11-09",
-  "hash": "45c6ba23fe892949"
+  "checked": "2026-11-30",
+  "hash": "7c3e31e40908421e"
  },
  "https://www.sangyo-koryuten.tokyo/": {
-  "checked": "2026-11-09",
-  "hash": "79d989d61a68dcb4"
+  "checked": "2026-11-30",
+  "hash": "12b8e0b7d447ccf8"
  },
  "https://www.seajapan.ne.jp/aboutseajapan/": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-30",
   "hash": "69e1c58eaf98b447"
  },
  "https://www.seecat.biz/": {
-  "checked": "2026-11-09",
-  "hash": "6c1fa39f3f37b294"
+  "checked": "2026-11-30",
+  "hash": "4919f0638d02b5b5"
  },
  "https://www.semiconjapan.org/jp": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-30",
   "error": "HTTP 403"
  },
  "https://www.sensorexpojapan.com/": {
-  "checked": "2026-11-09",
-  "hash": "1bb8586878b8d1db"
+  "checked": "2026-11-30",
+  "hash": "d15fbe8bb2af5464"
  },
  "https://www.sgrte.jp/": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-30",
   "hash": "d635b7a980d35529"
  },
  "https://www.smart-logistic.jp/hub/ja-jp/exhibit/ldx.html": {
-  "checked": "2026-11-09",
-  "hash": "fc2a7931e870f1a3"
+  "checked": "2026-11-30",
+  "hash": "38a10eed05129c2f"
  },
  "https://www.smart-logistic.jp/nagoya/ja-jp.html": {
-  "checked": "2026-11-09",
-  "hash": "98d6c5c67644ba50"
+  "checked": "2026-11-30",
+  "hash": "7bc7423f3affb617"
  },
  "https://www.smart-logistic.jp/tokyo/ja-jp.html": {
-  "checked": "2026-11-09",
-  "hash": "fabc478fbd4ebbf1"
+  "checked": "2026-11-30",
+  "hash": "756e19cbb83bf197"
  },
  "https://www.smartsensingexpo.com/": {
-  "checked": "2026-11-09",
-  "hash": "7fc3f22743b80cbc"
+  "checked": "2026-11-30",
+  "hash": "18652a5fa96c449e"
  },
  "https://www.sogo-unicom.co.jp/funeral/fair/": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-30",
   "hash": "c3fc4a37b80bedf6"
  },
  "https://www.sogo-unicom.co.jp/lhf/": {
-  "checked": "2026-11-09",
-  "hash": "b1a2ced8038d5c33"
+  "checked": "2026-11-30",
+  "hash": "b7284eea20abdab7"
  },
  "https://www.sogo-unicom.co.jp/lsi/": {
-  "checked": "2026-11-09",
-  "hash": "e5b6d313871d9473"
+  "checked": "2026-11-30",
+  "hash": "a5ef2b9dc8073f69"
  },
  "https://www.spexa.jp/tokyo/ja-jp.html": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-30",
   "hash": "f67f25f24442a802"
  },
  "https://www.sportsexpo.jp/ja-jp.html": {
-  "checked": "2026-11-09",
-  "hash": "67be1fbd53bbfec7"
+  "checked": "2026-11-30",
+  "hash": "dbee7362c7270f18"
  },
  "https://www.srobo.jp/": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-30",
   "hash": "559cdb52a9dfb310"
  },
  "https://www.srobo.jp/index.html": {
-  "checked": "2026-11-09"
+  "checked": "2026-11-30"
  },
  "https://www.surtech.jp/": {
-  "checked": "2026-11-09",
-  "hash": "85de6dbb920180de"
+  "checked": "2026-11-30",
+  "hash": "dad608b0dd0f840a"
  },
  "https://www.t-expo.jp/": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-30",
   "hash": "40c5de5e2c86d65f"
  },
  "https://www.t-expo.jp/biz/travel_solutions": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-30",
   "hash": "83b6333a13a21b11"
  },
  "https://www.t-expo.jp/biz/travel_solutions2026": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-30",
   "hash": "00020c57e8fde198",
   "error": "HTTP 404"
  },
  "https://www.tctjapan.jp/": {
-  "checked": "2026-11-09",
-  "hash": "3a4aabb0b12ffa37"
+  "checked": "2026-11-30",
+  "hash": "80fee6b12795734f"
  },
  "https://www.tech-yokohama.jp/": {
-  "checked": "2026-11-09",
-  "hash": "0d9471457cfb0098"
+  "checked": "2026-11-30",
+  "hash": "b8c603ed4b4906d1"
  },
  "https://www.tech-yokohama.jp/2026/": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-30",
   "hash": "fe1fdb6cec4fb18d"
  },
  "https://www.techbizexpo.com/": {
-  "checked": "2026-11-09",
-  "hash": "e1be660d2863dc1c"
+  "checked": "2026-11-30",
+  "hash": "d7bb8b1335a2fe61"
  },
  "https://www.technofair.jp/about/": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-30",
   "hash": "ab17aaa9efb4a9ed"
  },
  "https://www.technofair.jp/maintenance.html": {
   "hash": "7f8bcd6c5c7f23cc"
  },
  "https://www.this.ne.jp/": {
-  "checked": "2026-11-09",
-  "hash": "dd644621e964ff48"
+  "checked": "2026-11-30",
+  "hash": "97d24ee966e0c1ee"
  },
  "https://www.tokyo-pack.jp/event/13994": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-30",
   "hash": "d0108ebedb6c1c1e"
  },
  "https://www.tooljapan.jp/ja-jp.html": {
-  "checked": "2026-11-09",
-  "hash": "1ba29304cf6b9a7c"
+  "checked": "2026-11-30",
+  "hash": "91ef3d72d1d73ffa"
  },
  "https://www.truckexpo.jp/2024/": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-30",
   "hash": "f6d25024f38f9988"
  },
  "https://www.truckexpo.jp/2025/": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-30",
   "hash": "3bfcf83ee0286de3"
  },
  "https://www.tv-osaka.co.jp/kbe/": {
-  "checked": "2026-11-09",
-  "hash": "6fe4b9b1f0a541d0"
+  "checked": "2026-11-30",
+  "hash": "f04c012f51ed4cf3"
  },
  "https://www.tvoe.co.jp/bmk/": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-30",
   "hash": "7a29beb846fdad02"
  },
  "https://www.wearable-expo.jp/": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-30",
   "error": "ConnectionError"
  },
  "https://www.worldhealthexpo.com/events/healthcare/japan/ja/": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-30",
   "hash": "b0a77c667702b2fa",
   "error": "HTTP 403"
  },
  "https://www.wsew.jp/autumn/ja-jp.html": {
-  "checked": "2026-11-09",
-  "hash": "c760a09312dde72c"
+  "checked": "2026-11-30",
+  "hash": "1e7b4c7ae86cd0be"
  },
  "https://www.wsew.jp/autumn/ja-jp/about/pv.html": {
-  "checked": "2026-11-09"
+  "checked": "2026-11-30"
  },
  "https://www.wsew.jp/autumn/ja-jp/lp/wd.html?gad_source=1&gad_campaignid=23971922391&gbraid=0AAAAACzyvagZ_p0SbJOh9zjq_TwuoKVEO": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-30",
   "hash": "49165c9984366293"
  },
  "https://www.wsew.jp/hub/ja-jp/about/bj.html": {
-  "checked": "2026-11-09",
-  "hash": "85bf49a22742ab34"
+  "checked": "2026-11-30",
+  "hash": "afd7d19e0c5eb3e8"
  },
  "https://www.wsew.jp/hub/ja-jp/about/ccus.html": {
-  "checked": "2026-11-09",
-  "hash": "fcd8e4ef67c2de07"
+  "checked": "2026-11-30",
+  "hash": "f3913d96b6d95de7"
  },
  "https://www.wsew.jp/hub/ja-jp/about/fc.html": {
-  "checked": "2026-11-09",
-  "hash": "d23791b618f3962b"
+  "checked": "2026-11-30",
+  "hash": "4d4c10c9702ab028"
  },
  "https://www.wsew.jp/hub/ja-jp/about/fck.html": {
-  "checked": "2026-11-09",
-  "hash": "3e9a5c81d469e7c7"
+  "checked": "2026-11-30",
+  "hash": "5d75aee8eafa7ab7"
  },
  "https://www.wsew.jp/hub/ja-jp/about/fusion.html": {
-  "checked": "2026-11-09",
-  "hash": "8b5179b31152a118"
+  "checked": "2026-11-30",
+  "hash": "5cf73278fded64ab"
  },
  "https://www.wsew.jp/hub/ja-jp/about/pv.html": {
-  "hash": "b19daa17d321af99"
+  "hash": "4ef13c3f296560c9"
  },
  "https://www.wsew.jp/hub/ja-jp/about/sg.html": {
-  "checked": "2026-11-09",
-  "hash": "d88d27ff59b1b6f0"
+  "checked": "2026-11-30",
+  "hash": "880040aaf73d5242"
  },
  "https://www.wsew.jp/hub/ja-jp/about/tex.html": {
-  "checked": "2026-11-09",
-  "hash": "50b70213cbaa89c7"
+  "checked": "2026-11-30",
+  "hash": "9981dcaab29f809c"
  },
  "https://www.wsew.jp/osaka/ja-jp.html": {
-  "checked": "2026-11-09",
-  "hash": "6f72b4edbe955e68"
+  "checked": "2026-11-30",
+  "hash": "841808487d6ac817"
  },
  "https://www.xr-fair.jp/": {
-  "checked": "2026-11-09"
+  "checked": "2026-11-30"
  },
  "https://www.xr-fair.jp/hub/ja-jp.html": {
-  "checked": "2026-11-09"
+  "checked": "2026-11-30"
  },
  "https://www8.ric.co.jp/expo/wj/": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-30",
   "hash": "8613399960ce6bb6"
  },
  "https://xr-meta-biz.tokyo/": {
-  "checked": "2026-11-09",
-  "hash": "3a7998381c2b1c62"
+  "checked": "2026-11-30",
+  "hash": "6f17027374c77873"
  },
  "https://zenchin-fair.com/": {
-  "checked": "2026-11-09"
+  "checked": "2026-11-30"
  },
  "https://zenchin-fair.com/2026/osaka/": {
-  "hash": "11d571cf19eef618"
+  "hash": "599ae3c78b6c6c83"
  },
  "https://zhejiangfair-osaka.com/jp/": {
-  "checked": "2026-11-09",
-  "hash": "2382810760730a59"
+  "checked": "2026-11-30",
+  "hash": "b0a0b9f03d3faafc"
  },
  "https://zhejiangfair-osaka.com/jp/zhejiang/": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-30",
   "hash": "6fbd9047ac238d9e"
  }
 }

@@ -9550,6 +9550,41 @@
   ]
  },
  {
+  "id": "evt_41ed024d",
+  "event_name": "Security Days Fall 2026",
+  "parent_event_name": "Security Days Fall 2026",
+  "sub_event_name": "",
+  "start_date": "2026-10-07",
+  "end_date": "2026-10-29",
+  "date_status": "fixed",
+  "venue": "ACU札幌",
+  "prefecture": "北海道",
+  "region": "北海道・東北",
+  "categories": [
+   "セキュリティ"
+  ],
+  "summary": "2026年で初開催から14年目を迎える情報セキュリティの専門イベント。春と秋の年2回開催され、セキュリティ対策の最新動向を共有する。",
+  "url": "https://f2ff.jp/event/secd",
+  "source": "既存Excel取込",
+  "source_type": "import",
+  "keywords": [],
+  "confidence": 90,
+  "reason": "既存の展示会イベントリストから取込",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-10-05",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   }
+  ]
+ },
+ {
   "id": "evt_501e75ff",
   "event_name": "クリニックEXPO",
   "parent_event_name": "クリニックEXPO",
@@ -13004,6 +13039,507 @@
    {
     "date": "2026-10-05",
     "change": "既存Excelから取込"
+   }
+  ]
+ },
+ {
+  "id": "evt_04ca5177",
+  "event_name": "ICTチャレンジ実践講座",
+  "parent_event_name": "ICTチャレンジ実践講座",
+  "sub_event_name": "",
+  "start_date": "2026-10-26",
+  "end_date": "2026-10-26",
+  "date_status": "fixed",
+  "venue": "広島県立広島産業会館",
+  "prefecture": "広島県",
+  "region": "中国・四国",
+  "categories": [
+   "AI・DX",
+   "IoT・センサ"
+  ],
+  "summary": "広島デジフラ構想の取組の一つであるICT活用工事の更なる普及拡大に向け、経験の少ない建設事業者などを対象としたICTチャレンジ実践講座が広島県立広島産業会館で開催されます。建設業におけるデジタル化や最新のICT施工技術について実践的に学ぶことができる貴重な機会となっており、地域のインフラ整備の高度化に貢献します。",
+  "url": "https://sangyoukaikan.jp/event/",
+  "source": "展示会場HP：広島県立広島産業会館",
+  "source_type": "venue",
+  "keywords": [
+   "Wi-Fi",
+   "ICT"
+  ],
+  "confidence": 90,
+  "reason": "ICT活用工事をテーマにした講習会であり、AI・DXおよびIoT・センサのカテゴリに該当する。開催日は2026年10月26日で指定の対象期間内である。",
+  "status": "unchanged",
+  "first_seen": "2026-10-25",
+  "last_updated": "2026-10-25",
+  "last_checked": "2026-10-25",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-25",
+    "change": "新規検出（展示会場HP：広島県立広島産業会館）"
+   }
+  ]
+ },
+ {
+  "id": "evt_501ff050",
+  "event_name": "15th IEEE Global Conference on Consumer Electronics",
+  "parent_event_name": "15th IEEE Global Conference on Consumer Electronics",
+  "sub_event_name": "",
+  "start_date": "2026-10-26",
+  "end_date": "2026-10-29",
+  "date_status": "fixed",
+  "venue": "神戸国際会議場",
+  "prefecture": "兵庫県",
+  "region": "近畿",
+  "categories": [
+   "無線・通信"
+  ],
+  "summary": "15th IEEE Global Conference on Consumer Electronics（IEEE GCCE 2026）は、家電やコンシューマエレクトロニクス分野における最新の技術動向や研究成果を発表・議論するための国際会議です。世界中から研究者や技術者が集まり、通信技術、IoT、AI、デバイスなど幅広い最先端テーマについて活発な意見交換を行います。",
+  "url": "https://kobe-cc.jp/ja/visitors/upcoming-events/",
+  "source": "展示会場HP：神戸国際展示場",
+  "source_type": "venue",
+  "keywords": [
+   "Wi-Fi",
+   "通信"
+  ],
+  "confidence": 90,
+  "reason": "IEEE主催の家電・コンシューマエレクトロニクス分野の国際会議であり、IT関連のテーマを多く含むため対象となります。対象期間内の2026年10月26日から29日まで神戸国際会議場で開催されます。",
+  "status": "unchanged",
+  "first_seen": "2026-10-19",
+  "last_updated": "2026-10-19",
+  "last_checked": "2026-10-25",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-19",
+    "change": "新規検出（展示会場HP：神戸国際展示場）"
+   }
+  ]
+ },
+ {
+  "id": "evt_c312bf1b",
+  "event_name": "ICTステップアップ実践講座",
+  "parent_event_name": "ICTステップアップ実践講座",
+  "sub_event_name": "",
+  "start_date": "2026-10-26",
+  "end_date": "2026-10-26",
+  "date_status": "fixed",
+  "venue": "広島県立広島産業会館",
+  "prefecture": "広島県",
+  "region": "中国・四国",
+  "categories": [
+   "AI・DX",
+   "IoT・センサ"
+  ],
+  "summary": "広島デジフラ構想を背景に、ICT活用工事の普及拡大を目指して開催されるステップアップ向けの講習会です。建設事業者などを対象としてより高度な技術や知識の習得を目的としており、現場での実践力向上をサポートします。最新のデジタル技術を活用した施工管理や業務効率化の手法について深く学ぶことが可能です。",
+  "url": "https://sangyoukaikan.jp/event/",
+  "source": "展示会場HP：広島県立広島産業会館",
+  "source_type": "venue",
+  "keywords": [
+   "Wi-Fi",
+   "ICT"
+  ],
+  "confidence": 90,
+  "reason": "ICT活用工事関連のステップアップ講座であり、AI・DXおよびIoT・センサに関連する。開催日は2026年10月26日で対象期間内。",
+  "status": "unchanged",
+  "first_seen": "2026-10-25",
+  "last_updated": "2026-10-25",
+  "last_checked": "2026-10-25",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-25",
+    "change": "新規検出（展示会場HP：広島県立広島産業会館）"
+   }
+  ]
+ },
+ {
+  "id": "evt_96b221a7",
+  "event_name": "地方自治情報化推進フェア2026",
+  "parent_event_name": "地方自治情報化推進フェア2026",
+  "sub_event_name": "",
+  "start_date": "2026-10-27",
+  "end_date": "2026-10-28",
+  "date_status": "fixed",
+  "venue": "幕張メッセ",
+  "prefecture": "千葉県",
+  "region": "関東",
+  "categories": [
+   "無線・通信",
+   "AI・DX",
+   "セキュリティ",
+   "スマートシティ・自治体DX"
+  ],
+  "summary": "自治体の情報システム、行政DX、デジタルガバメント分野に関する展示会。自治体向けICTソリューションや情報セキュリティ、行政サービス高度化に関する製品・サービスが集まる。",
+  "url": "https://fair.j-lis.go.jp/",
+  "source": "主催者HP（既知URL）：地方自治情報化推進フェア2026",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "クラウド",
+   "セキュリティ",
+   "生成AI",
+   "自治体"
+  ],
+  "confidence": 100,
+  "reason": "提供されたページの情報に基づき、2026年10月27日〜28日に開催される「地方自治情報化推進フェア 2026」の正確な日程と会場、概要を抽出しました。",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-10-19",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   }
+  ]
+ },
+ {
+  "id": "evt_00e6e233",
+  "event_name": "第8回 九州・沖縄・宿泊外食産業展／第2回 アジア輸出食品展",
+  "parent_event_name": "第8回 九州・沖縄・宿泊外食産業展／第2回 アジア輸出食品展",
+  "sub_event_name": "",
+  "start_date": "2026-10-28",
+  "end_date": "2026-10-29",
+  "date_status": "fixed",
+  "venue": "マリンメッセ福岡",
+  "prefecture": "福岡県",
+  "region": "九州・沖縄",
+  "categories": [
+   "AI・DX",
+   "スマートシティ・自治体DX"
+  ],
+  "summary": "九州・沖縄地域の宿泊・観光・外食産業向け商談展示会。宿泊施設向けシステム、業務効率化ソリューション、食品流通・輸出関連サービスなどが紹介される。",
+  "url": "https://ksh.jma.or.jp/",
+  "source": "既存Excel取込",
+  "source_type": "import",
+  "keywords": [],
+  "confidence": 90,
+  "reason": "既存の展示会イベントリストから取込",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-10-05",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   }
+  ]
+ },
+ {
+  "id": "evt_1c6cdc55",
+  "event_name": "Security Days Fall 2026 名古屋",
+  "parent_event_name": "Security Days Fall 2026 名古屋",
+  "sub_event_name": "",
+  "start_date": "2026-10-28",
+  "end_date": "2026-10-29",
+  "date_status": "fixed",
+  "venue": "JPタワー名古屋 ホール＆カンファレンス",
+  "prefecture": "愛知県",
+  "region": "中部",
+  "categories": [
+   "AI・DX",
+   "セキュリティ"
+  ],
+  "summary": "情報セキュリティ分野の専門イベント。サイバー攻撃対策、ゼロトラスト、生成AI時代のセキュリティ運用など最新の実践事例や技術動向を扱う。",
+  "url": "https://f2ff.jp/event/secd",
+  "source": "主催者HP（既知URL）：Security Days Fall 2026",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "ICT",
+   "IT",
+   "IoT",
+   "クラウド",
+   "サイバーセキュリティ",
+   "セキュリティ",
+   "ネットワーク",
+   "情報セキュリティ",
+   "情報通信",
+   "通信"
+  ],
+  "confidence": 95,
+  "reason": "公式サイトの開催概要に名古屋会場の日程と会場が明確に記載されているため。",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-19",
+  "last_checked": "2026-10-19",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   },
+   {
+    "date": "2026-10-19",
+    "change": "更新：URL：https://f2ff.jp/event/secd/2026-fall/nagoya/session→https://f2ff.jp/event/secd"
+   }
+  ]
+ },
+ {
+  "id": "evt_1f1fea87",
+  "event_name": "第12回 九州アグロ・イノベーション ― 九州みどりの食料システムEXPO 2026 ―",
+  "parent_event_name": "第12回 九州アグロ・イノベーション ― 九州みどりの食料システムEXPO 2026 ―",
+  "sub_event_name": "",
+  "start_date": "2026-10-28",
+  "end_date": "2026-10-29",
+  "date_status": "fixed",
+  "venue": "マリンメッセ福岡",
+  "prefecture": "福岡県",
+  "region": "九州・沖縄",
+  "categories": [
+   "AI・DX",
+   "IoT・センサ",
+   "ドローン・ロボット"
+  ],
+  "summary": "農業生産の効率化・省力化・スマート農業をテーマとする専門展示会。農業機械、環境制御技術、センシング技術、ICT・IoT活用ソリューションなどが対象となる。",
+  "url": "https://agri-food.jma.or.jp/kyushu/index.php",
+  "source": "既存Excel取込",
+  "source_type": "import",
+  "keywords": [],
+  "confidence": 90,
+  "reason": "既存の展示会イベントリストから取込",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-10-05",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   }
+  ]
+ },
+ {
+  "id": "evt_6ebedeb3",
+  "event_name": "第8回 九州・沖縄 宿泊外食産業展 2026 - 厨房機器・DX",
+  "parent_event_name": "第8回 九州・沖縄 宿泊外食産業展 2026",
+  "sub_event_name": "厨房機器・DX",
+  "start_date": "2026-10-28",
+  "end_date": "2026-10-29",
+  "date_status": "fixed",
+  "venue": "マリンメッセ福岡",
+  "prefecture": "福岡県",
+  "region": "九州・沖縄",
+  "categories": [
+   "AI・DX",
+   "IoT・センサ"
+  ],
+  "summary": "九州・沖縄地域の宿泊・外食産業に向けた最新のソリューションやサービスが一堂に会する専門展示会です。深刻化する人手不足を解消するための自動チェックイン機や配膳・清掃ロボット、各種DXツールなど、業務効率化や省人化に貢献する最先端のテクノロジーや機器が出展され、地場のホテルや飲食店との新たなビジネスチャンスを創出します。",
+  "url": "https://ksh.jma.or.jp/",
+  "source": "主催者HP（既知URL）：第8回 九州・沖縄・宿泊外食産業展／第2回 アジア輸出食品展",
+  "source_type": "known_url",
+  "keywords": [
+   "ネットワーク",
+   "AI",
+   "DX",
+   "ロボット",
+   "自治体",
+   "テクノロジー"
+  ],
+  "confidence": 90,
+  "reason": "宿泊・外食産業向けDXや自動化関連のソリューションが出展されるため抽出しました。",
+  "status": "unchanged",
+  "first_seen": "2026-10-19",
+  "last_updated": "2026-10-19",
+  "last_checked": "2026-10-19",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-19",
+    "change": "新規検出（主催者HP（既知URL）：第8回 九州・沖縄・宿泊外食産業展／第2回 アジア輸出食品展）"
+   }
+  ]
+ },
+ {
+  "id": "evt_afbadbd9",
+  "event_name": "第14回 国際宝飾展 秋（秋のIJT）2026",
+  "parent_event_name": "第14回 国際宝飾展 秋（秋のIJT）2026",
+  "sub_event_name": "",
+  "start_date": "2026-10-28",
+  "end_date": "2026-10-30",
+  "date_status": "fixed",
+  "venue": "パシフィコ横浜",
+  "prefecture": "神奈川県",
+  "region": "関東",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "宝飾業界向けの大規模商談見本市。デジタル販売支援や流通高度化を含む業界向けソリューションも出展対象となるBtoB展示会。",
+  "url": "https://www.ijt.jp/autumn/ja-jp.html",
+  "source": "既存Excel取込",
+  "source_type": "import",
+  "keywords": [],
+  "confidence": 90,
+  "reason": "既存の展示会イベントリストから取込",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-10-05",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   }
+  ]
+ },
+ {
+  "id": "evt_d4c38da9",
+  "event_name": "Security Days Fall 2026 - 名古屋会場",
+  "parent_event_name": "Security Days Fall 2026",
+  "sub_event_name": "名古屋会場",
+  "start_date": "2026-10-28",
+  "end_date": "2026-10-29",
+  "date_status": "fixed",
+  "venue": "名古屋",
+  "prefecture": "愛知県",
+  "region": "中部",
+  "categories": [
+   "AI・DX",
+   "IoT・センサ",
+   "セキュリティ"
+  ],
+  "summary": "Security Days Fall 2026の名古屋会場では、サイバーセキュリティ、ゼロトラスト、AIを活用したセキュリティ対策、ランサムウェア対策など、現代の企業活動に不可欠な最新のセキュリティ脅威と防御策に関する多数のセッションや展示が行われます。重要インフラやサプライチェーンセキュリティに関する実務的な課題についても深く掘り下げられます。",
+  "url": "https://f2ff.jp/event/secd/2026-fall/nagoya/session",
+  "source": "主催者HP（既知URL）：Security Days Fall 2026 名古屋",
+  "source_type": "known_url",
+  "keywords": [
+   "ネットワーク",
+   "AI",
+   "デジタルトランスフォーメーション",
+   "クラウド",
+   "IoT",
+   "エッジ",
+   "サイバーセキュリティ",
+   "セキュリティ",
+   "ゼロトラスト",
+   "自動運転",
+   "IT",
+   "テクノロジー"
+  ],
+  "confidence": 95,
+  "reason": "Provided text clearly shows Security Days Fall 2026 Nagoya session details with fixed dates in October 2026, matching the criteria for IT and security exhibitions in Japan.",
+  "status": "unchanged",
+  "first_seen": "2026-10-19",
+  "last_updated": "2026-10-19",
+  "last_checked": "2026-10-19",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-19",
+    "change": "新規検出（主催者HP（既知URL）：Security Days Fall 2026 名古屋）"
+   },
+   {
+    "date": "2026-10-28",
+    "change": "要確認の理由がなくなったため自動で解除"
+   }
+  ]
+ },
+ {
+  "id": "evt_4a9cc578",
+  "event_name": "ODEX 大阪（デジタル化・DX推進展）",
+  "parent_event_name": "ODEX 大阪（デジタル化・DX推進展）",
+  "sub_event_name": "",
+  "start_date": "2026-10-29",
+  "end_date": "2026-10-30",
+  "date_status": "fixed",
+  "venue": "インテックス大阪",
+  "prefecture": "大阪府",
+  "region": "近畿",
+  "categories": [
+   "AI・DX",
+   "IoT・センサ"
+  ],
+  "summary": "業務・産業分野のデジタル化、DX推進ソリューションを対象とする展示会。 ※9/29時点では公式サイトは更新されておらず、インテックス大阪のサイトには同日での開催と記載あり",
+  "url": "https://odex-telex.jp/",
+  "source": "既存Excel取込",
+  "source_type": "import",
+  "keywords": [],
+  "confidence": 90,
+  "reason": "既存の展示会イベントリストから取込",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-10-05",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   }
+  ]
+ },
+ {
+  "id": "evt_7af88fb8",
+  "event_name": "住まい・建築・不動産の総合展［BREX関西］2026",
+  "parent_event_name": "住まい・建築・不動産の総合展［BREX関西］2026",
+  "sub_event_name": "",
+  "start_date": "2026-10-29",
+  "end_date": "2026-10-30",
+  "date_status": "fixed",
+  "venue": "インテックス大阪",
+  "prefecture": "大阪府",
+  "region": "近畿",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "住宅、非住宅木造建築、マンション、賃貸住宅、建築・不動産DXを対象とした専門展示会。AI活用・DX企画も実施され、建設・不動産業界のデジタル化や業務効率化をテーマとする。",
+  "url": "https://housing-biz.jp/kansai/",
+  "source": "主催者HP（既知URL）：住まい・建築・不動産の総合展［BREX関西］2026",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "ドローン"
+  ],
+  "confidence": 95,
+  "reason": "指定された対象期間内（2026-10-29〜30）にインテックス大阪で開催されるBREX関西内のAI・DX関連の特別企画であり、条件を満たしているため。",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-10-19",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   },
+   {
+    "date": "2026-11-23",
+    "change": "新規検出（主催者HP（既知URL）：住まい・建築・不動産の総合展 関西 マンション総合EXPO 2025）"
+   },
+   {
+    "date": "2026-11-23",
+    "change": "統合：evt_85f5f531「住まい・建築・不動産の総合展 BREX関西」を統合"
    }
   ]
  }
