@@ -14378,5 +14378,1023 @@
     "change": "新規検出（主催者HP（既知URL）：ビジネスEXPO「第39回北海道 技術・ビジネス交流会」）"
    }
   ]
+ },
+ {
+  "id": "evt_79222f9d",
+  "event_name": "東北大学 電気・情報系／応物専攻 企業フォーラム",
+  "parent_event_name": "東北大学 電気・情報系／応物専攻 企業フォーラム",
+  "sub_event_name": "",
+  "start_date": "2026-11-08",
+  "end_date": "2026-11-08",
+  "date_status": "fixed",
+  "venue": "仙台国際センター",
+  "prefecture": "宮城県",
+  "region": "北海道・東北",
+  "categories": [
+   "その他IT"
+  ],
+  "summary": "仙台国際センターで開催される東北大学主催の企業フォーラムです。電気・情報系および応用物理学専攻の学生と企業をつなぐ貴重な場となっており、先端テクノロジーやIT分野に関心を持つ多くの関係者が参加します。業界研究や採用活動を目的とした交流が活発に行われ、東北地域の産業発展と次世代IT人材の育成に貢献する重要なイベントとして位置づけられています。",
+  "url": "https://www.aobayama.jp/event/schedule/",
+  "source": "展示会場HP：仙台国際センター",
+  "source_type": "venue",
+  "keywords": [],
+  "confidence": 85,
+  "reason": "電気・情報系に関連する企業フォーラムであり、IT分野に関連すると判断したため。",
+  "status": "unchanged",
+  "first_seen": "2026-11-02",
+  "last_updated": "2026-11-02",
+  "last_checked": "2026-11-02",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-11-02",
+    "change": "新規検出（展示会場HP：仙台国際センター）"
+   }
+  ]
+ },
+ {
+  "id": "evt_69d2244a",
+  "event_name": "地方銀行フードセレクション2026",
+  "parent_event_name": "地方銀行フードセレクション2026",
+  "sub_event_name": "",
+  "start_date": "2026-11-10",
+  "end_date": "2026-11-11",
+  "date_status": "fixed",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "その他IT"
+  ],
+  "summary": "全国の食品関連事業者と流通・小売バイヤーの商談を目的とした展示会。食品流通や地域産品の販路拡大を支援する商談会として開催される。",
+  "url": "https://www.food-selection.com/",
+  "source": "既存Excel取込",
+  "source_type": "import",
+  "keywords": [],
+  "confidence": 90,
+  "reason": "既存の展示会イベントリストから取込",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-10-05",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   }
+  ]
+ },
+ {
+  "id": "evt_11740db7",
+  "event_name": "AI・人工知能 EXPO",
+  "parent_event_name": "AI・人工知能 EXPO",
+  "sub_event_name": "",
+  "start_date": "2026-11-11",
+  "end_date": "2026-11-13",
+  "date_status": "fixed",
+  "venue": "幕張メッセ",
+  "prefecture": "千葉県",
+  "region": "関東",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "生成AI、機械学習、画像認識、自然言語処理などのAIソリューションが集結。業務効率化や企業DXを推進するための専門展示会。",
+  "url": "https://www.nextech-week.jp/",
+  "source": "主催者HP（既知URL）：AI・人工知能 EXPO",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "IT",
+   "NexTech Week",
+   "エッジ",
+   "クラウド",
+   "セキュリティ",
+   "テクノロジー",
+   "ネットワーク",
+   "ロボット",
+   "人工知能",
+   "放送",
+   "生成AI"
+  ],
+  "confidence": 100,
+  "reason": "提供されたページ内に2026年11月11日から13日に幕張メッセで開催されるAI・人工知能EXPO秋展の正確な日程と詳細情報が記載されているため。",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-11-09",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   },
+   {
+    "date": "2026-11-02",
+    "change": "更新：URL：https://www.nextech-week.jp/hub/ja-jp/about/ai.html→https://www.nextech-week.jp/"
+   }
+  ]
+ },
+ {
+  "id": "evt_14e3e457",
+  "event_name": "FOOD-DX 2026",
+  "parent_event_name": "FOOD-DX 2026",
+  "sub_event_name": "",
+  "start_date": "2026-11-11",
+  "end_date": "2026-11-13",
+  "date_status": "fixed",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "食品産業の複合展におけるDX化を推進",
+  "url": "https://www.food-exhibition.info/",
+  "source": "展示会場HP：東京ビッグサイト",
+  "source_type": "venue",
+  "keywords": [
+   "DX"
+  ],
+  "confidence": 90,
+  "reason": "会場公式のイベント一覧に掲載（東2・3ホール）（Geminiで関連性を確認）",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-11-09",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "新規検出（展示会場HP：東京ビッグサイト）"
+   }
+  ]
+ },
+ {
+  "id": "evt_197c1d19",
+  "event_name": "NexTech Week 2026",
+  "parent_event_name": "NexTech Week 2026",
+  "sub_event_name": "",
+  "start_date": "2026-11-11",
+  "end_date": "2026-11-13",
+  "date_status": "fixed",
+  "venue": "幕張メッセ",
+  "prefecture": "千葉県",
+  "region": "関東",
+  "categories": [
+   "AI・DX",
+   "ドローン・ロボット"
+  ],
+  "summary": "AI・人工知能、ブロックチェーン、量子コンピューティング、XR、ヒューマノイドロボットなどの先端技術を集約したRX Japan主催の総合展示会。企業・製造業・社会インフラ分野のDX推進を目的とした商談型展示会。",
+  "url": "https://www.nextech-week.jp/hub/ja-jp/about/dxh.html",
+  "source": "主催者HP（既知URL）：NexTech Week デジタル人材育成支援EXPO 秋",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "NexTech Week",
+   "エッジ",
+   "テクノロジー",
+   "ロボット",
+   "人工知能",
+   "放送",
+   "生成AI",
+   "自治体"
+  ],
+  "confidence": 100,
+  "reason": "Webページより、開催期間、会場、イベント名が明確に確認できたため。",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-11-09",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   },
+   {
+    "date": "2026-11-02",
+    "change": "更新：URL：https://www.nextech-week.jp/autumn/ja-jp.html→https://www.nextech-week.jp/hub/ja-jp/about/dxh.html"
+   }
+  ]
+ },
+ {
+  "id": "evt_1fce03b0",
+  "event_name": "量子コンピューティング EXPO",
+  "parent_event_name": "量子コンピューティング EXPO",
+  "sub_event_name": "",
+  "start_date": "2026-11-11",
+  "end_date": "2026-11-13",
+  "date_status": "fixed",
+  "venue": "幕張メッセ",
+  "prefecture": "千葉県",
+  "region": "関東",
+  "categories": [
+   "無線・通信",
+   "AI・DX"
+  ],
+  "summary": "量子技術の研究開発と産業活用をテーマとした専門展示会。製造業、金融、社会インフラ、物流など幅広い分野の活用事例を紹介。",
+  "url": "https://www.nextech-week.jp/",
+  "source": "主催者HP（既知URL）：量子コンピューティング EXPO",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "IT",
+   "NexTech Week",
+   "クラウド",
+   "セキュリティ",
+   "テクノロジー",
+   "ロボット",
+   "人工知能",
+   "生成AI",
+   "自動運転"
+  ],
+  "confidence": 100,
+  "reason": "提供されたページURLおよび本文に基づき、2026年11月11日から13日に幕張メッセで開催される「量子コンピューティングEXPO」の情報を正確に抽出しました。NexTech Weekの構成展として明確に記載されており、開催期間、会場、カテゴリも条件に合致しています。",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-11-02",
+  "last_checked": "2026-11-02",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   },
+   {
+    "date": "2026-11-02",
+    "change": "更新：URL：https://www.nextech-week.jp/hub/ja-jp/about/qc.html→https://www.nextech-week.jp/"
+   }
+  ]
+ },
+ {
+  "id": "evt_2eb37a0d",
+  "event_name": "FOOD展2026",
+  "parent_event_name": "FOOD展2026",
+  "sub_event_name": "",
+  "start_date": "2026-11-11",
+  "end_date": "2026-11-13",
+  "date_status": "fixed",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "給食・大量調理、食品衛生、食品工場設備、食品物流など食品産業を対象とした複合専門展示会。食品製造や物流の効率化・DX化に関する技術が集まる。",
+  "url": "https://www.food-exhibition.info/",
+  "source": "既存Excel取込",
+  "source_type": "import",
+  "keywords": [],
+  "confidence": 90,
+  "reason": "既存の展示会イベントリストから取込",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-10-05",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   }
+  ]
+ },
+ {
+  "id": "evt_504001c4",
+  "event_name": "フィジカルAI EXPO",
+  "parent_event_name": "フィジカルAI EXPO",
+  "sub_event_name": "",
+  "start_date": "2026-11-11",
+  "end_date": "2026-11-13",
+  "date_status": "fixed",
+  "venue": "幕張メッセ",
+  "prefecture": "千葉県",
+  "region": "関東",
+  "categories": [
+   "AI・DX",
+   "IoT・センサ",
+   "ドローン・ロボット"
+  ],
+  "summary": "現場でAIを活用するための技術・ソリューションを集めた専門展。製造現場や物流現場における自律制御・認識技術などを対象とする。",
+  "url": "https://www.nextech-week.jp/",
+  "source": "主催者HP（既知URL）：フィジカルAI EXPO",
+  "source_type": "known_url",
+  "keywords": [
+   "5G",
+   "AI",
+   "DX",
+   "IT",
+   "IoT",
+   "NexTech Week",
+   "エッジ",
+   "センサ",
+   "テクノロジー",
+   "ドローン",
+   "ロボット",
+   "ローカル5G",
+   "人工知能",
+   "放送",
+   "生成AI",
+   "自治体"
+  ],
+  "confidence": 100,
+  "reason": "ページ本文にフィジカルAI EXPOの2026年11月開催日程と幕張メッセでの会場情報が明確に記載されており、IT・AI・ロボット分野の条件に合致するため。",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-11-09",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   },
+   {
+    "date": "2026-11-02",
+    "change": "更新：URL：https://www.nextech-week.jp/hub/ja-jp/about/ph.html→https://www.nextech-week.jp/"
+   }
+  ]
+ },
+ {
+  "id": "evt_55f55b41",
+  "event_name": "ブロックチェーン EXPO",
+  "parent_event_name": "ブロックチェーン EXPO",
+  "sub_event_name": "",
+  "start_date": "2026-11-11",
+  "end_date": "2026-11-13",
+  "date_status": "fixed",
+  "venue": "幕張メッセ",
+  "prefecture": "千葉県",
+  "region": "関東",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "ブロックチェーンおよび分散型技術の導入・活用をテーマとした専門展。金融、製造、流通、医療など多様な産業のユースケースが展示される。",
+  "url": "https://www.nextech-week.jp/",
+  "source": "主催者HP（既知URL）：ブロックチェーン EXPO",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "IT",
+   "NexTech Week",
+   "エッジ",
+   "テクノロジー",
+   "ロボット",
+   "人工知能",
+   "放送",
+   "生成AI",
+   "自治体"
+  ],
+  "confidence": 100,
+  "reason": "公式サイトの記載に基づき、イベント名、開催期間、会場を正確に抽出しました。",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-11-02",
+  "last_checked": "2026-11-02",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   },
+   {
+    "date": "2026-11-02",
+    "change": "更新：URL：https://www.nextech-week.jp/hub/ja-jp/about/bc.html→https://www.nextech-week.jp/"
+   }
+  ]
+ },
+ {
+  "id": "evt_5aabd3e7",
+  "event_name": "産業交流展2026",
+  "parent_event_name": "産業交流展2026",
+  "sub_event_name": "",
+  "start_date": "2026-11-11",
+  "end_date": "2026-11-13",
+  "date_status": "fixed",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "AI・DX",
+   "IoT・センサ",
+   "ドローン・ロボット"
+  ],
+  "summary": "中小企業の技術・製品・サービスが集まる総合産業展示会。製造業、情報通信、環境分野を中心にAI・IoT関連企業も多数出展する。",
+  "url": "https://www.sangyo-koryuten.tokyo/",
+  "source": "既存Excel取込",
+  "source_type": "import",
+  "keywords": [],
+  "confidence": 90,
+  "reason": "既存の展示会イベントリストから取込",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-10-05",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   }
+  ]
+ },
+ {
+  "id": "evt_5b6bcbd0",
+  "event_name": "フードファクトリー2026（FF）",
+  "parent_event_name": "フードファクトリー2026（FF）",
+  "sub_event_name": "",
+  "start_date": "2026-11-11",
+  "end_date": "2026-11-13",
+  "date_status": "fixed",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "IoT・センサ",
+   "ドローン・ロボット"
+  ],
+  "summary": "食品工場向け設備・機械の専門展。製造ライン自動化、検査装置、ロボット、計測機器などが展示される。",
+  "url": "https://www.food-exhibition.info/guideline/",
+  "source": "既存Excel取込",
+  "source_type": "import",
+  "keywords": [],
+  "confidence": 90,
+  "reason": "既存の展示会イベントリストから取込",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-10-05",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   }
+  ]
+ },
+ {
+  "id": "evt_5d219ddf",
+  "event_name": "メッセナゴヤ2026",
+  "parent_event_name": "メッセナゴヤ2026",
+  "sub_event_name": "",
+  "start_date": "2026-11-11",
+  "end_date": "2026-11-13",
+  "date_status": "fixed",
+  "venue": "ポートメッセなごや",
+  "prefecture": "愛知県",
+  "region": "中部",
+  "categories": [
+   "AI・DX",
+   "スマートシティ・自治体DX"
+  ],
+  "summary": "日本最大級の異業種交流展示会。製造業、物流、建設、IT、社会インフラなど幅広い業界の企業が参加し、新規販路開拓や技術交流を行う。",
+  "url": "https://www.messenagoya.jp/",
+  "source": "展示会場HP：ポートメッセなごや",
+  "source_type": "venue",
+  "keywords": [],
+  "confidence": 90,
+  "reason": "AI・DXやIoTに関連する技術が多数出展される異業種交流の総合展示会であり、指定された開催期間内にポートメッセなごやで開催されるため。",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-11-09",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   }
+  ]
+ },
+ {
+  "id": "evt_95ad152a",
+  "event_name": "NexTech Week - XR産業活用展",
+  "parent_event_name": "NexTech Week",
+  "sub_event_name": "XR産業活用展",
+  "start_date": "2026-11-11",
+  "end_date": "2026-11-13",
+  "date_status": "fixed",
+  "venue": "幕張メッセ",
+  "prefecture": "千葉県",
+  "region": "関東",
+  "categories": [
+   "AI・DX",
+   "映像・放送"
+  ],
+  "summary": "XR産業活用展は、設計・検証、教育訓練、技術伝承、保守運用など産業活動を支援する仮想と現実を一体化する産業XRの専門展示会です。XRデバイス、VR研修コンテンツ、空間コンピューティング、イマーシブ技術などの最新ソリューションが一堂に会し、製造、建設、物流、インフラなど幅広い産業分野の導入検討者が多数来場します。",
+  "url": "https://www.nextech-week.jp/hub/ja-jp/about/xr.html",
+  "source": "主催者HP（既知URL）：第4回 XR総合展【夏】",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "IT",
+   "NexTech Week",
+   "エッジ",
+   "テクノロジー",
+   "ロボット",
+   "人工知能",
+   "放送",
+   "生成AI",
+   "自治体"
+  ],
+  "confidence": 100,
+  "reason": "ページ内に2026年11月11日から13日までの幕張メッセ開催が明記されており、XR産業活用展の具体的な出展内容や来場対象の詳細が確認できるため。",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-19",
+  "last_checked": "2026-11-09",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-19",
+    "change": "新規検出（主催者HP（既知URL）：第5回 XR・メタバース総合展【秋】）"
+   },
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   },
+   {
+    "date": "2026-10-05",
+    "change": "人手修正：url"
+   },
+   {
+    "date": "2026-10-05",
+    "change": "確認済み"
+   },
+   {
+    "date": "2026-10-28",
+    "change": "統合：evt_63af2be2「XR産業活用展」を統合"
+   }
+  ]
+ },
+ {
+  "id": "evt_a6193c32",
+  "event_name": "AI時代の人材・組織改革EXPO",
+  "parent_event_name": "AI時代の人材・組織改革EXPO",
+  "sub_event_name": "",
+  "start_date": "2026-11-11",
+  "end_date": "2026-11-13",
+  "date_status": "fixed",
+  "venue": "幕張メッセ",
+  "prefecture": "千葉県",
+  "region": "関東",
+  "categories": [
+   "無線・通信",
+   "AI・DX"
+  ],
+  "summary": "AI時代の人材育成・組織改革に特化した国内唯一の展示会です。",
+  "url": "https://www.nextech-week.jp/",
+  "source": "主催者HP（既知URL）：AI時代の人材・組織改革EXPO",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "IT",
+   "NexTech Week",
+   "エッジ",
+   "テクノロジー",
+   "ロボット",
+   "人工知能",
+   "放送",
+   "生成AI",
+   "自治体"
+  ],
+  "confidence": 100,
+  "reason": "ページ内に2026年11月11日から13日まで幕張メッセで開催されることが明確に記載されており、AI・DXに関連する人材育成・組織改革の展示会であるため。",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-11-09",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   },
+   {
+    "date": "2026-11-02",
+    "change": "更新：URL：https://www.nextech-week.jp/hub/ja-jp/about/dxh.html→https://www.nextech-week.jp/"
+   }
+  ]
+ },
+ {
+  "id": "evt_b18895d4",
+  "event_name": "アグリビジネス創出フェア2026",
+  "parent_event_name": "アグリビジネス創出フェア2026",
+  "sub_event_name": "",
+  "start_date": "2026-11-11",
+  "end_date": "2026-11-13",
+  "date_status": "fixed",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "AI・DX",
+   "IoT・センサ",
+   "ドローン・ロボット"
+  ],
+  "summary": "農林水産・食品分野の研究成果と実用技術を紹介する展示会。スマート農業、センシング、農業ロボット、データ活用技術などの研究開発成果が集まる。",
+  "url": "https://agribiz.maff.go.jp/",
+  "source": "既存Excel取込",
+  "source_type": "import",
+  "keywords": [],
+  "confidence": 90,
+  "reason": "既存の展示会イベントリストから取込",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-10-05",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   }
+  ]
+ },
+ {
+  "id": "evt_bb8589e8",
+  "event_name": "ヒューマノイドロボット EXPO",
+  "parent_event_name": "ヒューマノイドロボット EXPO",
+  "sub_event_name": "",
+  "start_date": "2026-11-11",
+  "end_date": "2026-11-13",
+  "date_status": "fixed",
+  "venue": "幕張メッセ",
+  "prefecture": "千葉県",
+  "region": "関東",
+  "categories": [
+   "AI・DX",
+   "ドローン・ロボット"
+  ],
+  "summary": "ヒューマノイドロボットの完成品や関連技術を集めた専門展。労働力不足や産業現場の自動化課題への対応をテーマとしている。",
+  "url": "https://www.nextech-week.jp/",
+  "source": "主催者HP（既知URL）：ヒューマノイドロボット EXPO",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "IT",
+   "NexTech Week",
+   "エッジ",
+   "テクノロジー",
+   "ロボット",
+   "人工知能",
+   "放送",
+   "生成AI",
+   "自治体"
+  ],
+  "confidence": 100,
+  "reason": "指定されたページからヒューマノイドロボットEXPOの開催日、会場、概要などの詳細情報を正確に取得できたため。",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-11-09",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   },
+   {
+    "date": "2026-11-02",
+    "change": "更新：URL：https://www.nextech-week.jp/hub/ja-jp/about/hr.html→https://www.nextech-week.jp/"
+   }
+  ]
+ },
+ {
+  "id": "evt_c452b2a4",
+  "event_name": "FOOD-DX 2026 (FOOD展2026内特別展)",
+  "parent_event_name": "FOOD-DX 2026 (FOOD展2026内特別展)",
+  "sub_event_name": "",
+  "start_date": "2026-11-11",
+  "end_date": "2026-11-13",
+  "date_status": "fixed",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "AI・DX",
+   "IoT・センサ"
+  ],
+  "summary": "FOOD展内で開催される食品産業のDX化に特化した展示企画。生産・物流・品質管理・業務効率化に関するデジタル技術を紹介。",
+  "url": "https://www.food-exhibition.info/common/pdf/2026_FOOD-DX.pdf",
+  "source": "既存Excel取込",
+  "source_type": "import",
+  "keywords": [],
+  "confidence": 90,
+  "reason": "既存の展示会イベントリストから取込",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-10-05",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   }
+  ]
+ },
+ {
+  "id": "evt_cc0fd874",
+  "event_name": "第13回 日本の食品 輸出EXPO WINTER",
+  "parent_event_name": "第13回 日本の食品 輸出EXPO WINTER",
+  "sub_event_name": "",
+  "start_date": "2026-11-11",
+  "end_date": "2026-11-13",
+  "date_status": "fixed",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "日本産食品の海外輸出に特化したBtoB展示会。海外バイヤーや輸出商向けに食品流通・輸出関連サービスが集結する。",
+  "url": "https://www.jfex.jp/jpfood/ja-jp.html",
+  "source": "既存Excel取込",
+  "source_type": "import",
+  "keywords": [],
+  "confidence": 90,
+  "reason": "既存の展示会イベントリストから取込",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-10-05",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   }
+  ]
+ },
+ {
+  "id": "evt_d3bd0e20",
+  "event_name": "フードディストリビューション（FD）2026",
+  "parent_event_name": "フードディストリビューション（FD）2026",
+  "sub_event_name": "",
+  "start_date": "2026-11-11",
+  "end_date": "2026-11-13",
+  "date_status": "fixed",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "食品物流の課題解決をテーマとした専門展示会。保管、搬送、コールドチェーン、物流管理などのソリューションを展示。",
+  "url": "https://www.food-exhibition.info/guideline/",
+  "source": "既存Excel取込",
+  "source_type": "import",
+  "keywords": [],
+  "confidence": 90,
+  "reason": "既存の展示会イベントリストから取込",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-10-05",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   }
+  ]
+ },
+ {
+  "id": "evt_d4cf6fd5",
+  "event_name": "JFEX WINTER（国際 食品・飲料 商談Week）",
+  "parent_event_name": "JFEX WINTER（国際 食品・飲料 商談Week）",
+  "sub_event_name": "",
+  "start_date": "2026-11-11",
+  "end_date": "2026-11-13",
+  "date_status": "fixed",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "世界の食品・飲料を対象とする国際商談展示会。食品流通・サプライチェーン関連企業も多数参加する。",
+  "url": "https://www.jfex.jp/jfex/ja-jp.html",
+  "source": "既存Excel取込",
+  "source_type": "import",
+  "keywords": [],
+  "confidence": 90,
+  "reason": "既存の展示会イベントリストから取込",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-10-05",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   }
+  ]
+ },
+ {
+  "id": "evt_d5823c36",
+  "event_name": "エヌプラス（N-Plus）2026 - 製品開発DX展",
+  "parent_event_name": "エヌプラス（N-Plus）2026",
+  "sub_event_name": "製品開発DX展",
+  "start_date": "2026-11-11",
+  "end_date": "2026-11-13",
+  "date_status": "fixed",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "エヌプラス（N-Plus）2026内で開催される製品開発DX展では、ものづくり分野における製品開発プロセスのデジタル変革を加速する最新のDXソリューションやITツールが一堂に会します。開発効率の向上やデータ活用を推進する企業が出展し、製造業の未来を切り拓く技術やサービスを提案します。",
+  "url": "https://www.n-plus.biz/outline/",
+  "source": "主催者HP（既知URL）：エヌプラス(N-Plus)2025 N＋Sustainability",
+  "source_type": "known_url",
+  "keywords": [
+   "DX",
+   "ロボット"
+  ],
+  "confidence": 100,
+  "reason": "指定された対象期間内で東京ビッグサイトで開催される総合展の構成展であり、AI・DX、IoT関連の技術を扱うため。",
+  "status": "unchanged",
+  "first_seen": "2026-11-02",
+  "last_updated": "2026-11-02",
+  "last_checked": "2026-11-02",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-11-02",
+    "change": "新規検出（主催者HP（既知URL）：エヌプラス(N-Plus)2025 N＋Sustainability）"
+   }
+  ]
+ },
+ {
+  "id": "evt_d7b0c857",
+  "event_name": "N-Plus 2026",
+  "parent_event_name": "N-Plus 2026",
+  "sub_event_name": "",
+  "start_date": "2026-11-11",
+  "end_date": "2026-11-13",
+  "date_status": "fixed",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "AI・DX",
+   "IoT・センサ"
+  ],
+  "summary": "新製品・新技術の創出を目的とした開発技術総合展。高機能材料、軽量化、電動化、DXなど複数の専門分野で構成される。",
+  "url": "https://www.n-plus.biz/",
+  "source": "既存Excel取込",
+  "source_type": "import",
+  "keywords": [],
+  "confidence": 90,
+  "reason": "既存の展示会イベントリストから取込",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-10-05",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   }
+  ]
+ },
+ {
+  "id": "evt_7fa2998e",
+  "event_name": "ビジネスマッチ東北2026",
+  "parent_event_name": "ビジネスマッチ東北2026",
+  "sub_event_name": "",
+  "start_date": "2026-11-12",
+  "end_date": "2026-11-12",
+  "date_status": "fixed",
+  "venue": "夢メッセみやぎ",
+  "prefecture": "宮城県",
+  "region": "北海道・東北",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "ビジネスマッチ東北2026は、情報・ITや電気・機械、環境・くらし、ソリューションビジネスなど多彩な10ジャンルが一堂に会する大規模な展示商談会です。東北地域を中心とした企業のビジネスチャンス拡大や、新たなパートナーシップ構築を目的として開催されます。",
+  "url": "https://www.bmtohoku.jp/",
+  "source": "展示会場HP：夢メッセみやぎ",
+  "source_type": "venue",
+  "keywords": [
+   "IT",
+   "ロボット"
+  ],
+  "confidence": 100,
+  "reason": "情報・ITジャンルを含む総合的なビジネス展示商談会であり、対象期間内の日本国内開催であるため抽出しました。",
+  "status": "unchanged",
+  "first_seen": "2026-11-02",
+  "last_updated": "2026-11-02",
+  "last_checked": "2026-11-09",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-11-02",
+    "change": "新規検出（展示会場HP：夢メッセみやぎ）"
+   }
+  ]
+ },
+ {
+  "id": "evt_b590426e",
+  "event_name": "地域×Tech 関西",
+  "parent_event_name": "地域×Tech 関西",
+  "sub_event_name": "",
+  "start_date": "2026-11-12",
+  "end_date": "2026-11-13",
+  "date_status": "fixed",
+  "venue": "京都市勧業館みやこめっせ",
+  "prefecture": "京都府",
+  "region": "近畿",
+  "categories": [
+   "AI・DX",
+   "セキュリティ",
+   "スマートシティ・自治体DX"
+  ],
+  "summary": "地域×Tech関西は、自治体と企業が出会い、地域の課題を解決するための専門展です。自治体DX、防災、AI活用、セキュリティなど、持続可能な地域づくりに必要な最新テクノロジーやサービスが一堂に会します。関西近隣の自治体関係者などが多数来場し、課題解決の糸口となる製品・サービスの導入や、先頭に立つトップによるセミナーを通じて地域活性化に貢献します。",
+  "url": "https://localtech.jp/kyoto/",
+  "source": "主催者HP（既知URL）：第4回地域×Tech関西",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "セキュリティ",
+   "自治体DX",
+   "自治体",
+   "テクノロジー"
+  ],
+  "confidence": 100,
+  "reason": "指定された期間内かつ国内開催であり、自治体DXやAI活用に関連する展示会情報を正確に抽出しました。",
+  "status": "unchanged",
+  "first_seen": "2026-10-25",
+  "last_updated": "2026-10-25",
+  "last_checked": "2026-10-25",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-25",
+    "change": "新規検出（主催者HP（既知URL）：第4回地域×Tech関西）"
+   }
+  ]
  }
 ]

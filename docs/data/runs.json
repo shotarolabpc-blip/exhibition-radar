@@ -1,5 +1,57 @@
 [
  {
+  "run_at": "2026-12-14T18:28:02+09:00",
+  "type": "collect",
+  "period": {
+   "from": "2026-12-14",
+   "to": "2027-05-31"
+  },
+  "sources_total": 20,
+  "sources_failed": 1,
+  "pages_fetched": 241,
+  "gemini_requests": 186,
+  "llm_usage": {
+   "gemini:gemini-3.5-flash-lite": 108,
+   "groq:openai/gpt-oss-120b": 78
+  },
+  "gemini_pending": 15,
+  "new": 39,
+  "updated": 1,
+  "needs_review": 24,
+  "total": 419,
+  "archived": 24,
+  "consolidated": 5,
+  "review_resolved": 1,
+  "estimated": 16,
+  "source_counts": {
+   "bigsight": 157,
+   "makuhari": 16,
+   "portmesse": 1,
+   "gymex": 6,
+   "tif": 1,
+   "sanbo_hamamatsucho": 1,
+   "aichiskyexpo": 1,
+   "pulseplaza": 1,
+   "kobe": 1,
+   "atc": 1,
+   "sapporo_cc": 1,
+   "yumemesse": 1,
+   "sendai_ic": 1,
+   "tokimesse": 1,
+   "ishikawa": 0,
+   "hiroshima": 1,
+   "okinawa_cc": 1,
+   "twinmesse": 1,
+   "interop": 1,
+   "known_urls": 134
+  },
+  "errors": [
+   "ishikawa: HTTP 503 (https://ishikawa-odekake.jp/westpark/events/?f=11)",
+   "ishikawa: パース0件（前回 1件）。サイト構造変更の可能性",
+   "gemini: 時間上限（time_budget_minutes）に到達（https://www.automotiveworld.jp/nagoya/ja-jp.html）"
+  ]
+ },
+ {
   "run_at": "2026-12-07T10:45:31+09:00",
   "type": "collect",
   "period": {
