@@ -1,3173 +1,5 @@
 [
  {
-  "id": "evt_c41d7d21",
-  "event_name": "第46回医療情報学連合大会（第27回日本医療情報学会学術大会）",
-  "parent_event_name": "第46回医療情報学連合大会（第27回日本医療情報学会学術大会）",
-  "sub_event_name": "",
-  "start_date": "2026-11-12",
-  "end_date": "2026-11-15",
-  "date_status": "fixed",
-  "venue": "札幌コンベンションセンター",
-  "prefecture": "北海道",
-  "region": "北海道・東北",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "第46回医療情報学連合大会は、医療分野における情報技術の活用、DX推進、AIやセキュリティなどの最新動向を議論する国内最大級の学術大会です。医療情報の標準化や電子カルテ、遠隔医療など、医療とITが融合した先進的なテーマについて研究発表や企業展示が行われ、医療情報の未来と発展に寄与する貴重な情報交換のプラットフォームを提供します。",
-  "url": "https://www.sora-scc.jp/event/",
-  "source": "展示会場HP：札幌コンベンションセンター",
-  "source_type": "venue",
-  "keywords": [],
-  "confidence": 85,
-  "reason": "医療情報学連合大会は医療分野のIT・DX・情報システムに関連するイベントであり、指定期間内に開催されるため抽出しました。",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-10-05",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "新規検出（展示会場HP：札幌コンベンションセンター）"
-   }
-  ]
- },
- {
-  "id": "evt_6d80ddff",
-  "event_name": "PHPカンファレンス新潟2026",
-  "parent_event_name": "PHPカンファレンス新潟2026",
-  "sub_event_name": "",
-  "start_date": "2026-11-14",
-  "end_date": "2026-11-14",
-  "date_status": "fixed",
-  "venue": "朱鷺メッセ",
-  "prefecture": "新潟県",
-  "region": "中部",
-  "categories": [
-   "その他IT"
-  ],
-  "summary": "PHPカンファレンス新潟2026は、プログラミング言語PHPを中心としたWeb開発技術や最新のトレンドについて学ぶことができる新潟で開催される地域最大級のITエンジニア向けカンファレンスイベントです。",
-  "url": "https://www.tokimesse.com/visitor/event/index",
-  "source": "展示会場HP：朱鷺メッセ",
-  "source_type": "venue",
-  "keywords": [
-   "ネットワーク"
-  ],
-  "confidence": 95,
-  "reason": "PHPに関するIT技術系カンファレンスであり、指定された開催期間内および会場であるため抽出対象としました。",
-  "status": "unchanged",
-  "first_seen": "2026-11-02",
-  "last_updated": "2026-11-02",
-  "last_checked": "2026-11-09",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-11-02",
-    "change": "新規検出（展示会場HP：朱鷺メッセ）"
-   }
-  ]
- },
- {
-  "id": "evt_ce94a7cf",
-  "event_name": "2026 BICSI Japan Conference & Exhibition",
-  "parent_event_name": "2026 BICSI Japan Conference & Exhibition",
-  "sub_event_name": "",
-  "start_date": "2026-11-17",
-  "end_date": "2026-11-18",
-  "date_status": "fixed",
-  "venue": "TODA HALL & CONFERENCE",
-  "prefecture": "東京都",
-  "region": "関東",
-  "categories": [
-   "無線・通信"
-  ],
-  "summary": "ICT情報伝送システム、構造化配線、データセンター、Wi-Fiなどの通信インフラ技術に特化した専門カンファレンス・展示会。ネットワーク基盤や最新通信技術を扱う。",
-  "url": "https://www.bicsi.jp/conference/2026.php",
-  "source": "既存Excel取込",
-  "source_type": "import",
-  "keywords": [],
-  "confidence": 90,
-  "reason": "既存の展示会イベントリストから取込",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-10-05",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   }
-  ]
- },
- {
-  "id": "evt_e5f67378",
-  "event_name": "2026 BICSI Japan Conference & Exhibition",
-  "parent_event_name": "2026 BICSI Japan Conference & Exhibition",
-  "sub_event_name": "",
-  "start_date": "2026-11-17",
-  "end_date": "2026-11-18",
-  "date_status": "fixed",
-  "venue": "TODAホール＆カンファレンス東京",
-  "prefecture": "",
-  "region": "",
-  "categories": [
-   "無線・通信"
-  ],
-  "summary": "BICSI日本支部が主催するICT情報伝送システム技術にフォーカスした国内最大級のイベントです。2026年11月17日と18日の2日間にわたり、東京都中央区のTODAホール＆カンファレンス東京で開催されます。最先端のネットワークインフラ、通信ケーブル、データセンター関連技術などの展示や講演が行われ、多くのICT・通信分野の専門家や関連企業が参加して情報共有やビジネス交流を図る重要な場となっています。",
-  "url": "https://www.bicsi.jp/conference/2026.php",
-  "source": "主催者HP（既知URL）：2026 BICSI Japan Conference & Exhibition",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "ICT",
-   "クラウド",
-   "テクノロジー",
-   "ネットワーク",
-   "情報通信",
-   "生成AI",
-   "通信"
-  ],
-  "confidence": 100,
-  "reason": "指定された開催期間内であり、日本国内開催のICT・データセンター関連展示会として正確な日程や会場情報が確認できたため。",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-10-25",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "新規検出（主催者HP（既知URL）：2026 BICSI Japan Conference & Exhibition）"
-   },
-   {
-    "date": "2026-10-28",
-    "change": "要確認の理由がなくなったため自動で解除"
-   }
-  ]
- },
- {
-  "id": "evt_74db5271",
-  "event_name": "第1回 【管理部門】AIエージェントDXPO東京’26【秋】",
-  "parent_event_name": "第1回 【管理部門】AIエージェントDXPO東京’26【秋】",
-  "sub_event_name": "",
-  "start_date": "2026-11-17",
-  "end_date": "2026-11-18",
-  "date_status": "fixed",
-  "venue": "有明GYM-EX",
-  "prefecture": "東京都",
-  "region": "関東",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "管理部門の業務効率化・DX推進のための展示会。",
-  "url": "https://dxpo.jp/real/box/tokyo2/aiagent/",
-  "source": "展示会場HP：有明GYM-EX",
-  "source_type": "venue",
-  "keywords": [
-   "AI",
-   "DXPO"
-  ],
-  "confidence": 90,
-  "reason": "会場公式のイベント一覧に掲載（Geminiで関連性を確認）",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-11-16",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   }
-  ]
- },
- {
-  "id": "evt_1ce5b424",
-  "event_name": "第3回 バックオフィスDXPO東京’26【秋】",
-  "parent_event_name": "第3回 バックオフィスDXPO東京’26【秋】",
-  "sub_event_name": "",
-  "start_date": "2026-11-17",
-  "end_date": "2026-11-18",
-  "date_status": "fixed",
-  "venue": "有明GYM-EX",
-  "prefecture": "東京都",
-  "region": "関東",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "管理部門の定型業務を自動化する最新AIソリューションが集う展示会。",
-  "url": "https://dxpo.jp/real/box/tokyo2/",
-  "source": "展示会場HP：有明GYM-EX",
-  "source_type": "venue",
-  "keywords": [
-   "DX",
-   "DXPO"
-  ],
-  "confidence": 90,
-  "reason": "会場公式のイベント一覧に掲載（Geminiで関連性を確認）",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-11-16",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   }
-  ]
- },
- {
-  "id": "evt_0bd1c5be",
-  "event_name": "2026洗浄総合展",
-  "parent_event_name": "2026洗浄総合展",
-  "sub_event_name": "",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "東京ビッグサイト",
-  "prefecture": "東京都",
-  "region": "関東",
-  "categories": [
-   "IoT・センサ"
-  ],
-  "summary": "工業洗浄技術に特化した専門展示会。自動車、電子部品、精密機器向け洗浄・評価・乾燥技術を紹介する。",
-  "url": "https://biz.nikkan.co.jp/eve/senjyo/",
-  "source": "既存Excel取込",
-  "source_type": "import",
-  "keywords": [],
-  "confidence": 90,
-  "reason": "既存の展示会イベントリストから取込",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-10-05",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   }
-  ]
- },
- {
-  "id": "evt_14091e83",
-  "event_name": "BATTERY JAPAN 関西 2026",
-  "parent_event_name": "BATTERY JAPAN 関西 2026",
-  "sub_event_name": "",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "IoT・センサ"
-  ],
-  "summary": "二次電池技術専門展。EV・蓄電池・エネルギーマネジメント向け材料、製造装置、評価設備が出展される。",
-  "url": "https://www.wsew.jp/hub/ja-jp/about/bj.html",
-  "source": "主催者HP（既知URL）：BATTERY JAPAN（国際二次電池展）",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "センサ",
-   "テクノロジー",
-   "ネットワーク"
-  ],
-  "confidence": 100,
-  "reason": "指定された対象期間内に日本国内で開催される二次電池展の関西展であり、公式ページから正確な日程と会場が確認できるため。",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-11-09",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   }
-  ]
- },
- {
-  "id": "evt_c479b132",
-  "event_name": "EC・店舗 Week - 関西",
-  "parent_event_name": "EC・店舗 Week",
-  "sub_event_name": "関西",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "EC・店舗 Week 関西は、ECサイト構築、運営支援、店舗向けDX、キャッシュレス決済、オムニチャネルソリューションなど、ネット通販およびリアル店舗の売上向上や業務効率化に特化した専門展示会です。小売業やEC事業者のキーパーソンが多数来場し、最新のトレンドやサービスを直接比較・検討できる重要なビジネスの場となっています。",
-  "url": "https://www.japan-it.jp/hub/ja-jp.html",
-  "source": "主催者HP（既知URL）：Japan DX Week 関西 2025",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "DX",
-   "Japan IT Week",
-   "IT"
-  ],
-  "confidence": 100,
-  "reason": "公式ウェブサイトの関西展の開催概要に基づき、指定された期間および条件に合致するため。",
-  "status": "unchanged",
-  "first_seen": "2026-10-26",
-  "last_updated": "2026-10-26",
-  "last_checked": "2026-10-26",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-26",
-    "change": "新規検出（主催者HP（既知URL）：Japan DX Week 関西 2025）"
-   }
-  ]
- },
- {
-  "id": "evt_75e6d60d",
-  "event_name": "EdgeTech+ 2026",
-  "parent_event_name": "EdgeTech+ 2026",
-  "sub_event_name": "",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "パシフィコ横浜",
-  "prefecture": "神奈川県",
-  "region": "関東",
-  "categories": [
-   "無線・通信",
-   "AI・DX",
-   "IoT・センサ",
-   "セキュリティ",
-   "ドローン・ロボット"
-  ],
-  "summary": "組込みシステム、エッジコンピューティング、AI・IoTの総合技術展。5G／ローカル5G、半導体、スマートセンシング、ロボティクスなどを扱う。",
-  "url": "https://www.jasa.or.jp/expo/",
-  "source": "主催者HP（既知URL）：EdgeTech+ 2026",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "DX",
-   "エッジ",
-   "クラウド",
-   "サイバーセキュリティ",
-   "セキュリティ",
-   "テクノロジー",
-   "ロボット",
-   "生成AI",
-   "組込",
-   "組込み",
-   "自動運転",
-   "通信"
-  ],
-  "confidence": 95,
-  "reason": "ページ内に2026年11月18日から20日までの開催日時とパシフィコ横浜での開催が明記されており、総合展のメイン構成展として抽出。",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-11-16",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   }
-  ]
- },
- {
-  "id": "evt_7ec43a81",
-  "event_name": "EdgeTech+ 2026 - オートモーティブ ソフトウエア エキスポ",
-  "parent_event_name": "EdgeTech+ 2026",
-  "sub_event_name": "オートモーティブ ソフトウエア エキスポ",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "パシフィコ横浜",
-  "prefecture": "神奈川県",
-  "region": "関東",
-  "categories": [
-   "AI・DX",
-   "セキュリティ"
-  ],
-  "summary": "オートモーティブ ソフトウエア エキスポは、SDV時代に向けた自動車開発とソフトウェア技術に特化した専門イベントです。自動運転のAIモデルやモデルベース開発、自動車サイバーセキュリティなど、モビリティのソフトウェア化に欠かせない最新技術が集まります。",
-  "url": "https://www.jasa.or.jp/expo/",
-  "source": "主催者HP（既知URL）：EdgeTech+ 2026",
-  "source_type": "known_url",
-  "keywords": [
-   "通信",
-   "生成AI",
-   "AI",
-   "DX",
-   "クラウド",
-   "エッジ",
-   "組込み",
-   "組込",
-   "サイバーセキュリティ",
-   "セキュリティ",
-   "ロボット",
-   "自動運転",
-   "テクノロジー"
-  ],
-  "confidence": 95,
-  "reason": "EdgeTech+ 2026の構成展として開催され、日程や会場情報が明確に記載されているため。",
-  "status": "unchanged",
-  "first_seen": "2026-11-16",
-  "last_updated": "2026-11-16",
-  "last_checked": "2026-11-16",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-11-16",
-    "change": "新規検出（主催者HP（既知URL）：EdgeTech+ 2026）"
-   }
-  ]
- },
- {
-  "id": "evt_4b779afd",
-  "event_name": "FOOD STYLE JAPAN 2026＜九州＞",
-  "parent_event_name": "FOOD STYLE JAPAN 2026＜九州＞",
-  "sub_event_name": "",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-19",
-  "date_status": "fixed",
-  "venue": "マリンメッセ福岡",
-  "prefecture": "福岡県",
-  "region": "九州・沖縄",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "外食・小売・中食業界向けの商談展示会。店舗運営効率化や流通・物流関連ソリューションも出展対象となる。",
-  "url": "https://foodstyle.jp/kyushu/",
-  "source": "既存Excel取込",
-  "source_type": "import",
-  "keywords": [],
-  "confidence": 90,
-  "reason": "既存の展示会イベントリストから取込",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-10-05",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   }
-  ]
- },
- {
-  "id": "evt_8d6e5f15",
-  "event_name": "H2 POWER WORLD OSAKA",
-  "parent_event_name": "H2 POWER WORLD OSAKA",
-  "sub_event_name": "",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "AI・DX",
-   "スマートシティ・自治体DX"
-  ],
-  "summary": "水素・燃料電池関連技術に特化した専門展示会。製造設備、供給システム、インフラ技術などが紹介される。",
-  "url": "https://www.wsew.jp/hub/ja-jp/about/fck.html",
-  "source": "既存Excel取込",
-  "source_type": "import",
-  "keywords": [],
-  "confidence": 90,
-  "reason": "既存の展示会イベントリストから取込",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-10-05",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   }
-  ]
- },
- {
-  "id": "evt_4f10971e",
-  "event_name": "HOSPEX Japan - デジタル・DX・AI",
-  "parent_event_name": "HOSPEX Japan",
-  "sub_event_name": "デジタル・DX・AI",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "東京ビッグサイト",
-  "prefecture": "東京都",
-  "region": "関東",
-  "categories": [
-   "AI・DX",
-   "IoT・センサ",
-   "セキュリティ"
-  ],
-  "summary": "医療・福祉施設のための設備・機器・DXの総合展示会であるHOSPEX Japan内のデジタル・DX・AIゾーン。映像管理システム、業務用無線機、電子カルテ、ITセキュリティ、遠隔医療製品、画像診断AI、生成AI・音声AIなど、医療現場のDXや業務効率化を推進する最新のITソリューションが一堂に会する専門展示エリアです。",
-  "url": "https://hospex.jma.or.jp/",
-  "source": "主催者HP（既知URL）：HOSPEX Japan 2026",
-  "source_type": "known_url",
-  "keywords": [
-   "無線",
-   "生成AI",
-   "AI",
-   "DX",
-   "センサ",
-   "セキュリティ",
-   "ドローン",
-   "ロボット",
-   "映像",
-   "IT",
-   "ICT",
-   "テクノロジー"
-  ],
-  "confidence": 95,
-  "reason": "医療・福祉分野に特化した総合展示会HOSPEX Japanの構成展であり、2026年11月18日〜20日開催の確定日程、会場が明確に記載されているため。",
-  "status": "unchanged",
-  "first_seen": "2026-10-19",
-  "last_updated": "2026-10-19",
-  "last_checked": "2026-10-19",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-19",
-    "change": "新規検出（主催者HP（既知URL）：HOSPEX Japan 2026）"
-   }
-  ]
- },
- {
-  "id": "evt_d7b14910",
-  "event_name": "HOSPEX Japan 2026",
-  "parent_event_name": "HOSPEX Japan 2026",
-  "sub_event_name": "",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "東京ビッグサイト",
-  "prefecture": "東京都",
-  "region": "関東",
-  "categories": [
-   "AI・DX",
-   "ドローン・ロボット"
-  ],
-  "summary": "病院・医療・福祉施設向け設備・機器の専門展示会。医療DX、スマートホスピタル、医療ロボット関連技術も扱う。",
-  "url": "https://hospex.jma.or.jp/",
-  "source": "主催者HP（既知URL）：HOSPEX Japan 2026",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "DX",
-   "ICT",
-   "IT",
-   "セキュリティ",
-   "センサ",
-   "テクノロジー",
-   "ドローン",
-   "ロボット",
-   "映像",
-   "無線",
-   "生成AI"
-  ],
-  "confidence": 95,
-  "reason": "日本国内開催であり、2026年11月18日から20日までの日程が明記されている医療・福祉分野の設備・DX関連展示会のため。",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-11-02",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   }
-  ]
- },
- {
-  "id": "evt_18c16c40",
-  "event_name": "HR EXPO(人事労務・教育・採用) - 大阪展",
-  "parent_event_name": "HR EXPO(人事労務・教育・採用)",
-  "sub_event_name": "大阪展",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "人事DX、採用支援、教育・研修、従業員エンゲージメント向上、人的資本経営推進など、HR向けサービスが日本全国から集結する国内最大級の展示会です。労務管理システムやタレントマネジメント、AIを活用した人事変革ソリューションなどが多数出展し、バックオフィス部門の課題解決に貢献します。",
-  "url": "https://www.office-expo.jp/hub/ja-jp/about/hr.html",
-  "source": "主催者HP（既知URL）：第24回 総務・人事・経理 Week HR EXPO",
-  "source_type": "known_url",
-  "keywords": [
-   "生成AI",
-   "AI",
-   "DX",
-   "クラウド",
-   "データ活用",
-   "IT",
-   "テクノロジー"
-  ],
-  "confidence": 90,
-  "reason": "AIやDXに関連する人事システム（HRテック等）が出展対象に含まれており、指定された対象期間内の開催であるため。",
-  "status": "unchanged",
-  "first_seen": "2026-11-02",
-  "last_updated": "2026-11-02",
-  "last_checked": "2026-11-02",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-11-02",
-    "change": "新規検出（主催者HP（既知URL）：第24回 総務・人事・経理 Week HR EXPO）"
-   }
-  ]
- },
- {
-  "id": "evt_d8b3fe99",
-  "event_name": "Inter BEE 2026",
-  "parent_event_name": "Inter BEE 2026",
-  "sub_event_name": "",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "幕張メッセ",
-  "prefecture": "千葉県",
-  "region": "関東",
-  "categories": [
-   "無線・通信",
-   "AI・DX",
-   "映像・放送"
-  ],
-  "summary": "音響・映像・放送・通信分野のプロフェッショナル向け総合展示会。メディアソリューション、IP伝送、コンテンツ制作、先端コンテンツ技術などが集結する。",
-  "url": "https://www.inter-bee.com/ja/",
-  "source": "主催者HP（既知URL）：Inter BEE 2026",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "Inter BEE",
-   "放送",
-   "映像"
-  ],
-  "confidence": 95,
-  "reason": "本文中にInter BEE 2026の開催実績や各種企画の記載があるものの、対象期間2026-11-30〜2027-04-30に合致する具体的な次回開催日（年月）が本文中から明確に読み取れないため、日付は空欄としつつイベント情報を抽出しました。",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-11-30",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   }
-  ]
- },
- {
-  "id": "evt_cbc67ae1",
-  "event_name": "JAPANTEX 2026",
-  "parent_event_name": "JAPANTEX 2026",
-  "sub_event_name": "",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "東京ビッグサイト",
-  "prefecture": "東京都",
-  "region": "関東",
-  "categories": [
-   "AI・DX",
-   "IoT・センサ"
-  ],
-  "summary": "日本最大級のインテリア国際見本市。IoTやデジタル施工技術を含む住宅・商業空間向けソリューションを展示する。",
-  "url": "https://japantex.jp/",
-  "source": "既存Excel取込",
-  "source_type": "import",
-  "keywords": [],
-  "confidence": 90,
-  "reason": "既存の展示会イベントリストから取込",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-10-05",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   }
-  ]
- },
- {
-  "id": "evt_23fc6c32",
-  "event_name": "Japan DX & AX Week",
-  "parent_event_name": "Japan DX & AX Week",
-  "sub_event_name": "",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "DX推進、AI活用、データ活用、業務自動化をテーマとした関西最大級クラスのDX展示会。",
-  "url": "https://www.japan-it.jp/hub/ja-jp.html",
-  "source": "主催者HP（既知URL）：Japan DX Week 関西 2025",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "DX",
-   "IT",
-   "Japan IT Week"
-  ],
-  "confidence": 100,
-  "reason": "公式ウェブサイトの関西展の開催期間と会場情報に基づき、対象期間内に該当するため。",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-26",
-  "last_checked": "2026-10-26",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   },
-   {
-    "date": "2026-10-26",
-    "change": "更新：URL：https://www.japan-it.jp/dx/ja-jp.html→https://www.japan-it.jp/hub/ja-jp.html"
-   }
-  ]
- },
- {
-  "id": "evt_87013517",
-  "event_name": "Japan DX & AX Week - AI・業務自動化 展",
-  "parent_event_name": "Japan DX & AX Week",
-  "sub_event_name": "AI・業務自動化 展",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "AI・業務自動化 展は、人間が行っていた業務をAIを活用して自動化するソフトウェアやサービスが出展する日本国内有数の展示会です。生成AI、AIエージェント、RPA、チャットボット、AI-OCRなどの最新ソリューションが一堂に会し、業務効率化やコスト削減を目指す企業にとって最適な情報収集とパートナー探しの場となります。",
-  "url": "https://www.japan-it.jp/dx/ja-jp/visit/ai.html",
-  "source": "主催者HP（既知URL）：AI・業務自動化 展【秋】",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "DX",
-   "IT",
-   "Japan IT Week",
-   "デジタルトランスフォーメーション",
-   "データ活用",
-   "生成AI"
-  ],
-  "confidence": 100,
-  "reason": "日本国内開催であり、対象期間内の2026年11月にインテックス大阪で開催されるため。構成展名として正式に分解して抽出。",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-11-16",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "新規検出（主催者HP（既知URL）：AI・業務自動化 展【秋】）"
-   },
-   {
-    "date": "2026-10-05",
-    "change": "新規検出（主催者HP（既知URL）：Japan IT Week秋 AI・業務自動化 展）"
-   },
-   {
-    "date": "2026-10-28",
-    "change": "統合：evt_6d4a931c「Japan DX & AX Week 関西展 - AI・業務自動化 展」を統合"
-   },
-   {
-    "date": "2026-10-28",
-    "change": "要確認の理由がなくなったため自動で解除"
-   }
-  ]
- },
- {
-  "id": "evt_d56cfaac",
-  "event_name": "Japan DX & AX Week - AI時代の経営変革 EXPO",
-  "parent_event_name": "Japan DX & AX Week",
-  "sub_event_name": "AI時代の経営変革 EXPO",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "社内外のあらゆるデータを経営に生かすためのソリューションが集まる専門展です。データ分析・BIツールや外部データ、経営管理・予実管理クラウドなどの最新ツールが一堂に会し、データドリブン経営を学ぶことができます。経営層やDX推進部門にとって最適な商談・ネットワーキングの場となります。",
-  "url": "https://www.japan-it.jp/dx/ja-jp/exhibit/data.html",
-  "source": "主催者HP（既知URL）：AI時代の経営変革 EXPO（EC・店舗 Week 秋 内）",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "DX",
-   "IT",
-   "Japan IT Week",
-   "クラウド",
-   "デジタルトランスフォーメーション",
-   "データ活用",
-   "放送",
-   "生成AI"
-  ],
-  "confidence": 100,
-  "reason": "日本国内で開催される指定期間内のIT・DX関連展示会であり、ページ情報から関西展の日程が明確に判明しているため。",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-11-16",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "新規検出（主催者HP（既知URL）：AI時代の経営変革 EXPO（EC・店舗 Week 秋 内））"
-   },
-   {
-    "date": "2026-10-05",
-    "change": "新規検出（主催者HP（既知URL）：Japan DX Week）"
-   },
-   {
-    "date": "2026-10-28",
-    "change": "統合：evt_aa8f4054「Japan DX & AX Week 関西展 - AI時代の経営変革 EXPO」を統合"
-   },
-   {
-    "date": "2026-10-28",
-    "change": "要確認の理由がなくなったため自動で解除"
-   }
-  ]
- },
- {
-  "id": "evt_62f319f0",
-  "event_name": "Japan DX & AX Week - 社内業務DX EXPO",
-  "parent_event_name": "Japan DX & AX Week",
-  "sub_event_name": "社内業務DX EXPO",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "現代のビジネス環境における社内業務のデジタルトランスフォーメーションを支援する総合展示会。企業の生産性向上や業務効率化を目指し、クラウドERP、バックオフィスDX、ワークフローなどの最先端技術が一堂に会する。関西地域におけるバックオフィス業務のDX推進や実践的な知識を得る絶好の場となる。",
-  "url": "https://www.japan-it.jp/dx/ja-jp/visit/office.html",
-  "source": "主催者HP（既知URL）：社内業務DX EXPO",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "DX",
-   "IT",
-   "Japan IT Week",
-   "クラウド",
-   "テクノロジー",
-   "デジタルトランスフォーメーション",
-   "データ活用",
-   "生成AI"
-  ],
-  "confidence": 100,
-  "reason": "インテックス大阪で開催されるJapan DX & AX Week内の社内業務DX EXPO関西展であり、対象期間内のため抽出。",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-11-16",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "新規検出（主催者HP（既知URL）：社内業務DX EXPO）"
-   },
-   {
-    "date": "2026-10-05",
-    "change": "新規検出（主催者HP（既知URL）：Japan DX Week）"
-   },
-   {
-    "date": "2026-10-28",
-    "change": "統合：evt_3051f09a「Japan DX & AX Week 関西展 - 社内業務DX EXPO」を統合"
-   },
-   {
-    "date": "2026-10-28",
-    "change": "要確認の理由がなくなったため自動で解除"
-   }
-  ]
- },
- {
-  "id": "evt_155ae798",
-  "event_name": "Japan DX & AX Week 関西展 - BtoB EC・受発注DX EXPO",
-  "parent_event_name": "Japan DX & AX Week 関西展",
-  "sub_event_name": "BtoB EC・受発注DX EXPO",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "BtoB EC・受発注DX EXPO（関西展）は、Japan DX & AX Week 関西展を構成する企業間取引のデジタル化に特化した専門展です。企業間の受発注や請求業務、決済プロセスなどを効率化・自動化するシステムやプラットフォームが一堂に出展します。関西圏の企業間取引における商習慣のデジタルシフトを加速させ、業務コスト削減や新たな販路拡大を実現するための最新情報が集まります。",
-  "url": "https://www.japan-it.jp/dx/ja-jp.html",
-  "source": "主催者HP（既知URL）：Japan DX Week",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "DX",
-   "IT",
-   "Japan IT Week",
-   "デジタルトランスフォーメーション",
-   "データ活用",
-   "生成AI"
-  ],
-  "confidence": 100,
-  "reason": "インテックス大阪で開催される関西展のうち、対象期間に合致するBtoB EC・受発注DX EXPOの情報を正確に抽出しました。",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-10-26",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "新規検出（主催者HP（既知URL）：Japan DX & AX Week【秋】2026）"
-   },
-   {
-    "date": "2026-10-26",
-    "change": "新規検出（主催者HP（既知URL）：Japan DX & AX Week【秋】2026）"
-   },
-   {
-    "date": "2026-10-28",
-    "change": "統合：evt_526eef6d「Japan DX & AX Week - BtoB EC・受発注DX EXPO」を統合"
-   },
-   {
-    "date": "2026-10-28",
-    "change": "要確認の理由がなくなったため自動で解除"
-   }
-  ]
- },
- {
-  "id": "evt_540bf45b",
-  "event_name": "Japan DX & AX Week 関西展 - 現場DX EXPO",
-  "parent_event_name": "Japan DX & AX Week 関西展",
-  "sub_event_name": "現場DX EXPO",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "AI・DX",
-   "IoT・センサ"
-  ],
-  "summary": "Japan DX & AX Week関西展の構成展である現場DX EXPOは、製造業や建設業、インフラなどの現場における業務効率化や安全確保のためのDXソリューションを集めた展示会です。関西地域の工場や倉庫などの現場が直面する労働力不足や技術継承などの課題に対し、IoTやデジタル技術を活用した解決策を提案します。",
-  "url": "https://www.japan-it.jp/dx/ja-jp/about.html",
-  "source": "主催者HP（既知URL）：現場DX EXPO",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "DX",
-   "IT",
-   "Japan IT Week",
-   "デジタルトランスフォーメーション",
-   "データ活用",
-   "生成AI"
-  ],
-  "confidence": 100,
-  "reason": "日本国内で開催されるJapan DX & AX Week内の現場DX EXPO関西展であり、対象期間内かつ明確な日程が記載されているため。",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-11-16",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "新規検出（主催者HP（既知URL）：Japan DX Week）"
-   },
-   {
-    "date": "2026-10-26",
-    "change": "新規検出（主催者HP（既知URL）：Japan DX & AX Week【秋】2026）"
-   },
-   {
-    "date": "2026-10-28",
-    "change": "統合：evt_55ff1316「Japan DX & AX Week - 現場DX EXPO」を統合"
-   },
-   {
-    "date": "2026-10-28",
-    "change": "要確認の理由がなくなったため自動で解除"
-   }
-  ]
- },
- {
-  "id": "evt_bd24e5ef",
-  "event_name": "Japan Home Show & Building Show 2026",
-  "parent_event_name": "Japan Home Show & Building Show 2026",
-  "sub_event_name": "",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "東京ビッグサイト",
-  "prefecture": "東京都",
-  "region": "関東",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "建築・住宅・設備分野の日本最大級展示会。建設DX、スマートハウス、建材・設備ソリューションが集結する。",
-  "url": "https://www.jma.or.jp/homeshow/tokyo/",
-  "source": "既存Excel取込",
-  "source_type": "import",
-  "keywords": [],
-  "confidence": 90,
-  "reason": "既存の展示会イベントリストから取込",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-10-05",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   }
-  ]
- },
- {
-  "id": "evt_b4903710",
-  "event_name": "Japan IT Week 関西 - \"AI時代の\"情報セキュリティ EXPO",
-  "parent_event_name": "Japan IT Week 関西",
-  "sub_event_name": "\"AI時代の\"情報セキュリティ EXPO",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "セキュリティ"
-  ],
-  "summary": "情報セキュリティに関する製品や技術、サービスが一堂に出展する日本国内最大級の専門展です。サイバー攻撃やランサムウェア対策、ゼロトラスト、AIセキュリティなどの最新動向が集結し、企業の情報システムやセキュリティ部門担当者と活発な商談が行われます。",
-  "url": "https://www.japan-it.jp/it/ja-jp/visit/ist.html",
-  "source": "主催者HP（既知URL）：\"AI時代の\" 情報セキュリティEXPO",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "DX",
-   "IT",
-   "IoT",
-   "Japan IT Week",
-   "エッジ",
-   "クラウド",
-   "サイバーセキュリティ",
-   "セキュリティ",
-   "センサ",
-   "ゼロトラスト",
-   "ネットワーク",
-   "情報セキュリティ",
-   "生成AI",
-   "組込",
-   "組込み",
-   "通信"
-  ],
-  "confidence": 100,
-  "reason": "日本国内で開催されるJapan IT Week 関西の構成展であり、指定された対象期間内（2026年11月18日～20日）に開催される情報セキュリティ分野の展示会であるため。",
-  "status": "unchanged",
-  "first_seen": "2026-10-26",
-  "last_updated": "2026-10-26",
-  "last_checked": "2026-11-16",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-26",
-    "change": "新規検出（主催者HP（既知URL）：IT・DX・AI総合展 Japan IT Week 秋 2025 情報セキュリティ EXPO 秋）"
-   }
-  ]
- },
- {
-  "id": "evt_2dd3958c",
-  "event_name": "Japan IT Week 関西 - AIインフラ・データセンターEXPO",
-  "parent_event_name": "Japan IT Week 関西",
-  "sub_event_name": "AIインフラ・データセンターEXPO",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "AI・DX",
-   "IoT・センサ"
-  ],
-  "summary": "AIインフラ・データセンターEXPOは、生成AIや大規模計算を支えるデータセンターの中核設備や最新の商材が一堂に会する専門展示会です。冷却装置、電源、空調システムなどのファシリティから、サーバー、ストレージ、ネットワーク監視、生成AI向け半導体まで多様な技術が出展。データセンターの設計者や事業者、企業のIT運用担当者が多数来場し、活発な商談や情報収集が行われる重要なビジネスプラットフォームです。",
-  "url": "https://www.japan-it.jp/it/ja-jp/visit/dse.html",
-  "source": "主催者HP（既知URL）：Japan IT Week【秋】2026",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "DX",
-   "IT",
-   "IoT",
-   "Japan IT Week",
-   "エッジ",
-   "サイバーセキュリティ",
-   "セキュリティ",
-   "ネットワーク",
-   "情報セキュリティ",
-   "生成AI",
-   "組込",
-   "組込み"
-  ],
-  "confidence": 100,
-  "reason": "公式ページに記載のある関西展の構成展で、正確な会期が公開されているため。",
-  "status": "unchanged",
-  "first_seen": "2026-10-26",
-  "last_updated": "2026-10-26",
-  "last_checked": "2026-11-16",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-26",
-    "change": "新規検出（主催者HP（既知URL）：AIインフラ・データセンターEXPO【秋】）"
-   }
-  ]
- },
- {
-  "id": "evt_0812feea",
-  "event_name": "Japan IT Week 関西 - ITエンジニア派遣・育成 EXPO",
-  "parent_event_name": "Japan IT Week 関西",
-  "sub_event_name": "ITエンジニア派遣・育成 EXPO",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "ITエンジニア派遣・育成 EXPOは、IT人材不足の解決に特化した専門展示会です。IT人材派遣や採用サービス、リスキリング、フリーランスマッチング、アウトソーシングなどの最新サービスやソリューションが一堂に会します。情報システム部門や人事・採用担当者、経営者などが多数来場し、活発な商談が行われる重要なビジネスプラットフォームとなっています。",
-  "url": "https://www.japan-it.jp/it/ja-jp/visit/ith.html",
-  "source": "主催者HP（既知URL）：Japan IT Week【秋】2026",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "DX",
-   "IT",
-   "IoT",
-   "Japan IT Week",
-   "エッジ",
-   "サイバーセキュリティ",
-   "セキュリティ",
-   "情報セキュリティ",
-   "生成AI",
-   "組込",
-   "組込み"
-  ],
-  "confidence": 100,
-  "reason": "公式サイトの関西展における構成展一覧に記載されており、会期が確定しているため。",
-  "status": "unchanged",
-  "first_seen": "2026-10-26",
-  "last_updated": "2026-10-26",
-  "last_checked": "2026-11-16",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-26",
-    "change": "新規検出（主催者HP（既知URL）：ITエンジニア派遣・育成 EXPO）"
-   }
-  ]
- },
- {
-  "id": "evt_e1a7024c",
-  "event_name": "Japan IT Week 関西 - IoTシステム開発 EXPO",
-  "parent_event_name": "Japan IT Week 関西",
-  "sub_event_name": "IoTシステム開発 EXPO",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "AI・DX",
-   "IoT・センサ",
-   "スマートシティ・自治体DX"
-  ],
-  "summary": "IoTシステム開発 EXPOは、最先端の技術潮流を背景に、IoTシステムの構築に必要な製品、技術、ソリューションが一堂に会する専門展示会です。センサー、通信モジュール、クラウドサービス、データ分析プラットフォームなど、製造業やインフラ、スマートシティ化に不可欠なIoT関連の最先端技術が出展されます。",
-  "url": "https://www.japan-it.jp/it/ja-jp.html",
-  "source": "主催者HP（既知URL）：IoTシステム開発 EXPO【秋】",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "DX",
-   "IT",
-   "IoT",
-   "Japan IT Week",
-   "エッジ",
-   "サイバーセキュリティ",
-   "セキュリティ",
-   "センサ",
-   "データ活用",
-   "情報セキュリティ",
-   "生成AI",
-   "組込",
-   "組込み",
-   "通信"
-  ],
-  "confidence": 100,
-  "reason": "指定された対象期間内（2026-11-18〜20）にインテックス大阪で開催されるJapan IT Week 関西の構成展であるため。",
-  "status": "unchanged",
-  "first_seen": "2026-10-26",
-  "last_updated": "2026-10-26",
-  "last_checked": "2026-11-16",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-26",
-    "change": "新規検出（主催者HP（既知URL）：Japan IT Week【秋】2026）"
-   }
-  ]
- },
- {
-  "id": "evt_1942966f",
-  "event_name": "Japan IT Week 関西 - Japan IT Week",
-  "parent_event_name": "Japan IT Week 関西",
-  "sub_event_name": "Japan IT Week",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "Japan IT Week 関西は、日本最大級のIT・DX総合展であり、ソフトウェア開発からクラウド、AI、セキュリティまで幅広い分野の最新技術や製品が一堂に会する商談のための重要な展示会です。関西圏の企業における業務効率化、デジタル変革を力強く推進するための絶好の場となっています。",
-  "url": "https://www.japan-it.jp/hub/ja-jp.html",
-  "source": "主催者HP（既知URL）：Japan IT Week【春】",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "DX",
-   "IT",
-   "Japan IT Week"
-  ],
-  "confidence": 100,
-  "reason": "Webページ内に2026年11月18日～20日開催の関西展の日程と会場が明確に記載されているため。",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-26",
-  "last_checked": "2026-11-16",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-26",
-    "change": "新規検出（主催者HP（既知URL）：Japan IT Week【春】）"
-   },
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   },
-   {
-    "date": "2026-10-26",
-    "change": "更新：URL：https://www.japan-it.jp/it/ja-jp.html→https://www.japan-it.jp/hub/ja-jp.html"
-   },
-   {
-    "date": "2026-10-28",
-    "change": "統合：evt_67f671a9「Japan IT Week2026」を統合"
-   }
-  ]
- },
- {
-  "id": "evt_e3a14316",
-  "event_name": "Japan IT Week 関西 - ソフトウェア受託開発・開発支援 展",
-  "parent_event_name": "Japan IT Week 関西",
-  "sub_event_name": "ソフトウェア受託開発・開発支援 展",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "ソフトウェアやアプリの開発、保守、運用、テストなどの製品や技術、サービスが一堂に出展する専門展です。ノーコードやローコード開発、デジタル人材不足対策など、ソフトウェア＆アプリ開発に関わる最新のソリューションが多数出展し、業界関係者にとって効率的な情報収集やパートナーシップ構築の場となります。",
-  "url": "https://www.japan-it.jp/it/ja-jp/visit/sodec.html",
-  "source": "主催者HP（既知URL）：Japan IT Week【秋】2026",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "DX",
-   "IT",
-   "IoT",
-   "Japan IT Week",
-   "エッジ",
-   "サイバーセキュリティ",
-   "セキュリティ",
-   "情報セキュリティ",
-   "生成AI",
-   "組込",
-   "組込み"
-  ],
-  "confidence": 100,
-  "reason": "公式ウェブサイトに掲載されているJapan IT Week関西展の構成展であり、2026年11月18日～20日の日程が明確に記載されているため。",
-  "status": "unchanged",
-  "first_seen": "2026-10-26",
-  "last_updated": "2026-10-26",
-  "last_checked": "2026-11-16",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-26",
-    "change": "新規検出（主催者HP（既知URL）：ソフトウェア受託開発・開発支援展）"
-   }
-  ]
- },
- {
-  "id": "evt_ff573ac0",
-  "event_name": "Japan IT Week 関西 - 営業・デジタルマーケティング Week",
-  "parent_event_name": "Japan IT Week 関西",
-  "sub_event_name": "営業・デジタルマーケティング Week",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "営業・デジタルマーケティング Week 関西は、マーケティングオートメーション、CRM、SFA、営業支援システムなど、売上向上や顧客獲得を支援する最新のITツールやサービスが集結する専門展示会です。企業の営業力強化とデジタル化を強力にバックアップします。",
-  "url": "https://www.japan-it.jp/hub/ja-jp.html",
-  "source": "主催者HP（既知URL）：Japan IT Week【春】",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "DX",
-   "IT",
-   "Japan IT Week"
-  ],
-  "confidence": 100,
-  "reason": "インテックス大阪にて2026年11月18日～20日に開催されるJapan IT Week 関西の構成展としての情報に基づいています。",
-  "status": "unchanged",
-  "first_seen": "2026-10-26",
-  "last_updated": "2026-10-26",
-  "last_checked": "2026-10-26",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-26",
-    "change": "新規検出（主催者HP（既知URL）：Japan IT Week【春】）"
-   },
-   {
-    "date": "2026-10-26",
-    "change": "新規検出（主催者HP（既知URL）：Japan DX Week 関西 2025）"
-   },
-   {
-    "date": "2026-10-28",
-    "change": "統合：evt_29070815「営業・デジタルマーケティング Week - 関西」を統合"
-   }
-  ]
- },
- {
-  "id": "evt_e6616abd",
-  "event_name": "Japan IT Week 関西 - 組込み・エッジAI EXPO",
-  "parent_event_name": "Japan IT Week 関西",
-  "sub_event_name": "組込み・エッジAI EXPO",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "AI・DX",
-   "IoT・センサ"
-  ],
-  "summary": "インテックス大阪で開催されるJapan IT Week 関西内の組込み・エッジAI EXPOは、エッジAIや組込みシステム開発に特化した専門展示会です。製品価値を左右する中核技術であるリアルタイム処理や省電力技術、画像認識AIなどのソリューションが多数出展されます。西日本エリアにおける業界関係者同士の効率的な情報収集やネットワーキング、新たなビジネス構築に大きく貢献します。",
-  "url": "https://www.japan-it.jp/it/ja-jp/visit/esec.html",
-  "source": "主催者HP（既知URL）：組込み・エッジ・IoT開発EXPO（ESEC）",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "DX",
-   "IT",
-   "IoT",
-   "Japan IT Week",
-   "エッジ",
-   "サイバーセキュリティ",
-   "セキュリティ",
-   "情報セキュリティ",
-   "生成AI",
-   "組込",
-   "組込み",
-   "通信"
-  ],
-  "confidence": 100,
-  "reason": "日本国内で開催されるJapan IT Week 関西内の組込み・エッジAI EXPOの関西展情報であり、対象期間内の2026年11月18日から20日までの日程が明記されているため。",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-11-16",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "新規検出（主催者HP（既知URL）：Japan IT Week秋 IoTソリューション展）"
-   },
-   {
-    "date": "2026-10-28",
-    "change": "要確認の理由がなくなったため自動で解除"
-   }
-  ]
- },
- {
-  "id": "evt_b43d4f9f",
-  "event_name": "SAMPE Japan 先端材料技術展 2026",
-  "parent_event_name": "SAMPE Japan 先端材料技術展 2026",
-  "sub_event_name": "",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "東京ビッグサイト",
-  "prefecture": "東京都",
-  "region": "関東",
-  "categories": [
-   "その他IT"
-  ],
-  "summary": "CFRPなどの複合材料や航空宇宙・自動車向け先端材料技術を展示。軽量化や高強度化を実現する製造技術が集まる。",
-  "url": "https://biz.nikkan.co.jp/eve/sampe/",
-  "source": "既存Excel取込",
-  "source_type": "import",
-  "keywords": [],
-  "confidence": 90,
-  "reason": "既存の展示会イベントリストから取込",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-10-05",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   }
-  ]
- },
- {
-  "id": "evt_fde54e0a",
-  "event_name": "SMART ENERGY WEEK [関西] - BATTERY JAPAN 二次電池展",
-  "parent_event_name": "SMART ENERGY WEEK [関西]",
-  "sub_event_name": "BATTERY JAPAN 二次電池展",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "IoT・センサ"
-  ],
-  "summary": "次世代電池や二次電池の開発・製造に必要な技術や材料、装置が一堂に出展する専門展示会。西日本最大級のエネルギー総合展の構成展として、リチウムイオン電池から全固体電池まで幅広い最新動向を網羅し、エネルギー分野や自動車産業の専門家による活発な技術交流や商談が行われる。",
-  "url": "https://www.wsew.jp/osaka/ja-jp.html",
-  "source": "主催者HP（既知URL）：SMART ENERGY WEEK2026",
-  "source_type": "known_url",
-  "keywords": [
-   "スマートシティ",
-   "ネットワーク",
-   "自治体"
-  ],
-  "confidence": 95,
-  "reason": "SMART ENERGY WEEK【関西】の構成展であり、二次電池や蓄電技術に関する展示として日程が固定されているため。",
-  "status": "unchanged",
-  "first_seen": "2026-10-19",
-  "last_updated": "2026-10-19",
-  "last_checked": "2026-11-09",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-19",
-    "change": "新規検出（主催者HP（既知URL）：SMART ENERGY WEEK2026）"
-   }
-  ]
- },
- {
-  "id": "evt_beec856e",
-  "event_name": "SMART ENERGY WEEK [関西] - PV EXPO 太陽光発電展",
-  "parent_event_name": "SMART ENERGY WEEK [関西]",
-  "sub_event_name": "PV EXPO 太陽光発電展",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "IoT・センサ"
-  ],
-  "summary": "西日本最大級の新エネルギー総合展であるスマートエネルギーWeekの構成展として開催される太陽光発電展。太陽光発電に関する最新技術、製品、サービスが一堂に集まり、発電事業者やメーカー、自治体などの専門家が多数来場して活発な商談や情報収集が行われる重要なビジネスプラットフォームである。",
-  "url": "https://www.wsew.jp/osaka/ja-jp.html",
-  "source": "主催者HP（既知URL）：SMART ENERGY WEEK2026",
-  "source_type": "known_url",
-  "keywords": [
-   "スマートシティ",
-   "テクノロジー",
-   "ドローン",
-   "ネットワーク",
-   "ロボット",
-   "自治体"
-  ],
-  "confidence": 95,
-  "reason": "SMART ENERGY WEEK【関西】の構成展であり、再生可能エネルギー分野の重要展示会として日程が固定されているため。",
-  "status": "unchanged",
-  "first_seen": "2026-10-19",
-  "last_updated": "2026-10-19",
-  "last_checked": "2026-11-09",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-19",
-    "change": "新規検出（主催者HP（既知URL）：SMART ENERGY WEEK2026）"
-   },
-   {
-    "date": "2026-10-19",
-    "change": "新規検出（主催者HP（既知URL）：PV EXPO【秋】（国際太陽光発電展））"
-   },
-   {
-    "date": "2026-10-28",
-    "change": "統合：evt_d87685cb「PV EXPO 太陽光発電展 - 関西展」を統合"
-   }
-  ]
- },
- {
-  "id": "evt_e90ba752",
-  "event_name": "SMART ENERGY WEEK [関西] - SMART GRID EXPO スマートグリッド展",
-  "parent_event_name": "SMART ENERGY WEEK [関西]",
-  "sub_event_name": "SMART GRID EXPO スマートグリッド展",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "IoT・センサ",
-   "スマートシティ・自治体DX"
-  ],
-  "summary": "次世代の電力網やエネルギーマネジメント、系統用蓄電池などスマートグリッドに関連する技術やソリューションが出展する専門展。再生可能エネルギーの普及に欠かせない電力システムの最適化やデジタル制御技術が集まり、エネルギー業界や自治体関係者にとって不可欠な情報発信地となっている。",
-  "url": "https://www.wsew.jp/osaka/ja-jp.html",
-  "source": "主催者HP（既知URL）：SMART ENERGY WEEK2026",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "IT",
-   "IoT",
-   "クラウド",
-   "スマートシティ",
-   "センサ",
-   "ネットワーク",
-   "自治体",
-   "通信"
-  ],
-  "confidence": 100,
-  "reason": "SMART ENERGY WEEK【関西】の構成展であり、スマートグリッドやエネルギーマネジメント分野として日程が固定されているため。",
-  "status": "unchanged",
-  "first_seen": "2026-10-19",
-  "last_updated": "2026-10-19",
-  "last_checked": "2026-11-09",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-19",
-    "change": "新規検出（主催者HP（既知URL）：SMART ENERGY WEEK2026）"
-   },
-   {
-    "date": "2026-10-19",
-    "change": "新規検出（主催者HP（既知URL）：SMART GRID EXPO【秋】）"
-   },
-   {
-    "date": "2026-10-28",
-    "change": "統合：evt_48f11d0b「SMART GRID EXPO スマートグリッド展 - 関西展」を統合"
-   }
-  ]
- },
- {
-  "id": "evt_dfb52428",
-  "event_name": "SMART ENERGY WEEK2026",
-  "parent_event_name": "SMART ENERGY WEEK2026",
-  "sub_event_name": "",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "AI・DX",
-   "IoT・センサ"
-  ],
-  "summary": "太陽光発電、二次電池、スマートグリッド、水素エネルギーなどを扱う西日本最大級の新エネルギー総合展。GX・エネルギーインフラ分野の最新技術が集まる。",
-  "url": "https://www.wsew.jp/osaka/ja-jp.html",
-  "source": "既存Excel取込",
-  "source_type": "import",
-  "keywords": [],
-  "confidence": 90,
-  "reason": "既存の展示会イベントリストから取込",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-10-05",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   }
-  ]
- },
- {
-  "id": "evt_641b6958",
-  "event_name": "SMART GRID EXPO2026",
-  "parent_event_name": "SMART GRID EXPO2026",
-  "sub_event_name": "",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "無線・通信",
-   "IoT・センサ",
-   "スマートシティ・自治体DX"
-  ],
-  "summary": "次世代電力ネットワーク、VPP、EMS、蓄電技術などを対象とする専門展。社会インフラ分野のデジタル化を推進する技術が集まる。",
-  "url": "https://www.wsew.jp/hub/ja-jp/about/sg.html",
-  "source": "既存Excel取込",
-  "source_type": "import",
-  "keywords": [],
-  "confidence": 90,
-  "reason": "既存の展示会イベントリストから取込",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-10-05",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   }
-  ]
- },
- {
-  "id": "evt_bb41f0bf",
-  "event_name": "VACUUM 2026 真空展",
-  "parent_event_name": "VACUUM 2026 真空展",
-  "sub_event_name": "",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "東京ビッグサイト",
-  "prefecture": "東京都",
-  "region": "関東",
-  "categories": [
-   "IoT・センサ"
-  ],
-  "summary": "半導体、電子部品、先端材料製造を支える真空技術総合展。真空装置や計測機器、分析技術を展示する。",
-  "url": "https://biz.nikkan.co.jp/eve/vacuum/",
-  "source": "既存Excel取込",
-  "source_type": "import",
-  "keywords": [],
-  "confidence": 90,
-  "reason": "既存の展示会イベントリストから取込",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-10-05",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   }
-  ]
- },
- {
-  "id": "evt_4e844ff1",
-  "event_name": "オフィス防災EXPO 大阪",
-  "parent_event_name": "オフィス防災EXPO 大阪",
-  "sub_event_name": "",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "スマートシティ・自治体DX"
-  ],
-  "summary": "企業・自治体向けの防災、BCP対策、防災設備・サービスの専門展。",
-  "url": "https://www.office-expo.jp/hub/ja-jp/about/bousai.html",
-  "source": "主催者HP（既知URL）：オフィス防災EXPO 大阪",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "DX",
-   "IT",
-   "無線",
-   "通信"
-  ],
-  "confidence": 95,
-  "reason": "日本国内で開催されるオフィス防災に関する展示会であり、指定された対象期間内の日程が明確に記載されているため。",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-11-02",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   }
-  ]
- },
- {
-  "id": "evt_81e7539d",
-  "event_name": "サステナブル経営WEEK2026",
-  "parent_event_name": "サステナブル経営WEEK2026",
-  "sub_event_name": "",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "AI・DX",
-   "スマートシティ・自治体DX"
-  ],
-  "summary": "脱炭素経営、ESG、GHG算定、サプライチェーン管理など企業のサステナブル経営を支援する展示会。GX推進や経営DXに関連するソリューションを展示。",
-  "url": "https://www.decarbonization-expo.jp/osaka/ja-jp.html",
-  "source": "既存Excel取込",
-  "source_type": "import",
-  "keywords": [],
-  "confidence": 90,
-  "reason": "既存の展示会イベントリストから取込",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-10-05",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   }
-  ]
- },
- {
-  "id": "evt_3c58de48",
-  "event_name": "スマートファクトリーJapan 2026",
-  "parent_event_name": "スマートファクトリーJapan 2026",
-  "sub_event_name": "",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "東京ビッグサイト",
-  "prefecture": "東京都",
-  "region": "関東",
-  "categories": [
-   "AI・DX",
-   "IoT・センサ",
-   "ドローン・ロボット"
-  ],
-  "summary": "製造業DXに特化した展示会。AI、IoT、デジタルツイン、ロボット、物流・SCM技術などによるスマート工場化を提案する。",
-  "url": "https://biz.nikkan.co.jp/eve/smart-factory/",
-  "source": "既存Excel取込",
-  "source_type": "import",
-  "keywords": [],
-  "confidence": 90,
-  "reason": "既存の展示会イベントリストから取込",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-10-05",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   }
-  ]
- },
- {
-  "id": "evt_d21d9222",
-  "event_name": "バックオフィスAIエージェントEXPO",
-  "parent_event_name": "バックオフィスAIエージェントEXPO",
-  "sub_event_name": "",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "バックオフィス業務の自動化や高度化を実現するAIソリューションが一堂に集結する専門展です。生成AIやAIエージェント、社内問い合わせAI、AI-OCR、文書処理、AI導入支援などのサービスが出展され、管理部門の効率化やDX推進に向けた情報収集や直接商談が行われます。最新トレンドを学べるセミナーや交流イベントも同時開催されます。",
-  "url": "https://www.office-expo.jp/hub/ja-jp/about/ai.html",
-  "source": "主催者HP（既知URL）：第24回 総務・人事・経理 Week PR EXPO",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "DX",
-   "IT",
-   "クラウド",
-   "テクノロジー",
-   "ネットワーク",
-   "無線",
-   "生成AI",
-   "通信"
-  ],
-  "confidence": 95,
-  "reason": "バックオフィスAIエージェントEXPOはAI・DXカテゴリに合致し、2026年11月18日～20日にインテックス大阪での開催が固定されているため。",
-  "status": "unchanged",
-  "first_seen": "2026-11-02",
-  "last_updated": "2026-11-02",
-  "last_checked": "2026-11-02",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-11-02",
-    "change": "新規検出（主催者HP（既知URL）：バックオフィスAIエージェント EXPO【東京】）"
-   },
-   {
-    "date": "2026-11-02",
-    "change": "新規検出（主催者HP（既知URL）：第24回 総務・人事・経理 Week 働き方改革 EXPO 2025［秋］）"
-   },
-   {
-    "date": "2026-11-02",
-    "change": "更新：日程確定、開始日：（なし）→2026-11-18、終了日：（なし）→2026-11-20、会場：（なし）→インテックス大阪"
-   },
-   {
-    "date": "2026-11-02",
-    "change": "統合：evt_a096a504「バックオフィスAIエージェント EXPO」を統合"
-   }
-  ]
- },
- {
-  "id": "evt_25b172a0",
-  "event_name": "ビルメンヒューマンフェア＆クリーンEXPO 2026",
-  "parent_event_name": "ビルメンヒューマンフェア＆クリーンEXPO 2026",
-  "sub_event_name": "",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "東京ビッグサイト",
-  "prefecture": "東京都",
-  "region": "関東",
-  "categories": [
-   "AI・DX",
-   "ドローン・ロボット"
-  ],
-  "summary": "ビル管理・清掃業界向け専門展示会。清掃ロボット、設備管理システム、省エネ・施設管理ソリューションなどを紹介する。",
-  "url": "https://bmcl.jma.or.jp/",
-  "source": "主催者HP（既知URL）：ビルメンヒューマンフェア＆クリーンEXPO 2026",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "クラウド",
-   "ロボット",
-   "生成AI"
-  ],
-  "confidence": 95,
-  "reason": "指定された開催期間内であり、AIやロボット、IoTに関連するセッションや展示が含まれる日本国内の展示会であるため。",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-26",
-  "last_checked": "2026-11-16",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   },
-   {
-    "date": "2026-10-26",
-    "change": "更新：URL：https://www.jma.or.jp/BMCL/→https://bmcl.jma.or.jp/"
-   }
-  ]
- },
- {
-  "id": "evt_2e746e52",
-  "event_name": "マーケティングWeek 大阪 - 販促 EXPO",
-  "parent_event_name": "マーケティングWeek 大阪",
-  "sub_event_name": "販促 EXPO",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "マーケティングWeek 大阪内で開催される「販促 EXPO」は、販促・ノベルティ・店舗装飾などの製品やサービスが一堂に会する専門展です。日本最大級のマーケティング総合展の構成展として、企業の売上アップや集客力向上を目的とした多様なソリューションが展示され、多くのマーケターや営業推進担当者が来場して活発な商談が行われます。",
-  "url": "https://www.marketing-week.jp/autumn/ja-jp.html",
-  "source": "主催者HP（既知URL）：第19回 デジタルマーケティング強化 EXPO -秋-",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "IT",
-   "ドローン"
-  ],
-  "confidence": 90,
-  "reason": "マーケティングWeek大阪内の構成展で、営業支援システムやDX関連の出展があるため対象としました。",
-  "status": "unchanged",
-  "first_seen": "2026-10-26",
-  "last_updated": "2026-10-26",
-  "last_checked": "2026-10-26",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-26",
-    "change": "新規検出（主催者HP（既知URL）：第19回 デジタルマーケティング強化 EXPO -秋-）"
-   }
-  ]
- },
- {
-  "id": "evt_91d34d7b",
-  "event_name": "マーケティングWeek 大阪 2026",
-  "parent_event_name": "マーケティングWeek 大阪 2026",
-  "sub_event_name": "",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "マーケティング、CRM、EC、デジタル広告、販促支援技術が集まるBtoB展示会。データ活用やAIを用いた顧客分析ソリューションも出展される。",
-  "url": "https://www.marketing-week.jp/osaka/ja-jp.html",
-  "source": "既存Excel取込",
-  "source_type": "import",
-  "keywords": [],
-  "confidence": 90,
-  "reason": "既存の展示会イベントリストから取込",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-10-05",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   }
-  ]
- },
- {
-  "id": "evt_69a8d25f",
-  "event_name": "マーケティングWeek 大阪展 - EC売上アップEXPO",
-  "parent_event_name": "マーケティングWeek 大阪展",
-  "sub_event_name": "EC売上アップEXPO",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "EC売上アップEXPOは、EC事業の成長を総合的に支援する専門展です。ECサイトの構築、運営システム、物流サービス、マーケティング支援など、ネット通販の売上拡大と業務効率化に関するあらゆる課題解決型サービスが一堂に会します。",
-  "url": "https://www.marketing-week.jp/",
-  "source": "主催者HP（既知URL）：マーケティングWeek 大阪 2026",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "DX",
-   "IT",
-   "ドローン"
-  ],
-  "confidence": 90,
-  "reason": "マーケティングWeek大阪展の構成展であり、EC関連のIT・システムソリューションを網羅しているため抽出対象とした。",
-  "status": "unchanged",
-  "first_seen": "2026-10-26",
-  "last_updated": "2026-10-26",
-  "last_checked": "2026-10-26",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-26",
-    "change": "新規検出（主催者HP（既知URL）：マーケティングWeek【秋】）"
-   }
-  ]
- },
- {
-  "id": "evt_bfd46890",
-  "event_name": "マーケティングWeek 大阪展 - SNS・インフルエンサー活用EXPO",
-  "parent_event_name": "マーケティングWeek 大阪展",
-  "sub_event_name": "SNS・インフルエンサー活用EXPO",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "その他IT"
-  ],
-  "summary": "SNS・インフルエンサー活用EXPOは、SNSを活用したブランド浸透や購買促進を支援する専門展です。運用支援ツールやUGC活用サービスなど、現代のマーケティングに欠かせないSNS施策に関連する企業と担当者が多数集まります。",
-  "url": "https://www.marketing-week.jp/",
-  "source": "主催者HP（既知URL）：マーケティングWeek【秋】",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "DX",
-   "ドローン",
-   "IT"
-  ],
-  "confidence": 85,
-  "reason": "マーケティングWeek 大阪展の構成展であり、ITを活用したSNSマーケティングツールや運用支援システムが出展するため。",
-  "status": "unchanged",
-  "first_seen": "2026-10-26",
-  "last_updated": "2026-10-26",
-  "last_checked": "2026-10-26",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-26",
-    "change": "新規検出（主催者HP（既知URL）：マーケティングWeek【秋】）"
-   }
-  ]
- },
- {
-  "id": "evt_0c21a286",
-  "event_name": "マーケティングWeek 大阪展 - デジタルマーケティング強化EXPO",
-  "parent_event_name": "マーケティングWeek 大阪展",
-  "sub_event_name": "デジタルマーケティング強化EXPO",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "マーケティングWeek 大阪展内で開催されるデジタルマーケティング強化EXPOは、広告運用からCRM・UI改善までデジタル施策強化を支援する専門展です。売上拡大とCV向上を実現するための最新ソリューションが一堂に集結し、企業のデジタル化やDX推進を力強くバックアップします。",
-  "url": "https://www.marketing-week.jp/",
-  "source": "主催者HP（既知URL）：マーケティングWeek 大阪 2026",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "DX",
-   "IT",
-   "ドローン"
-  ],
-  "confidence": 95,
-  "reason": "マーケティングWeek大阪展の構成展であり、デジタルマーケティングやIT活用に関連するため抽出対象とした。",
-  "status": "unchanged",
-  "first_seen": "2026-10-26",
-  "last_updated": "2026-10-26",
-  "last_checked": "2026-10-26",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-26",
-    "change": "新規検出（主催者HP（既知URL）：マーケティングWeek【秋】）"
-   }
-  ]
- },
- {
-  "id": "evt_0d032a97",
-  "event_name": "マーケティングWeek 大阪展 - 営業支援 EXPO",
-  "parent_event_name": "マーケティングWeek 大阪展",
-  "sub_event_name": "営業支援 EXPO",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "営業支援 EXPOは、SFA、MA、CRM、営業DXツール、インサイドセールス支援など営業力を高めるソリューションが一堂に集まる専門展です。大阪展ではインテックス大阪を開催会場とし、業務効率化や成果改善につながる最新手法や営業×AIサービスなどの最新トレンドに触れ、自社の営業活動を強化する具体的なヒントを得ることができます。",
-  "url": "https://www.marketing-week.jp/hub/ja-jp/about/sse.html",
-  "source": "主催者HP（既知URL）：マーケティングWeek 大阪 2026",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "DX",
-   "IT",
-   "クラウド",
-   "データ活用",
-   "ドローン"
-  ],
-  "confidence": 100,
-  "reason": "マーケティングWeek大阪展の構成展であり、営業DX関連のITツールを扱うため抽出対象とした。",
-  "status": "unchanged",
-  "first_seen": "2026-10-26",
-  "last_updated": "2026-10-26",
-  "last_checked": "2026-10-26",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-26",
-    "change": "新規検出（主催者HP（既知URL）：第6回 マーケティング Week大阪2025 営業支援 EXPO 大阪）"
-   }
-  ]
- },
- {
-  "id": "evt_17763c68",
-  "event_name": "国際熱エネルギー展（I-TEX JAPAN）",
-  "parent_event_name": "国際熱エネルギー展（I-TEX JAPAN）",
-  "sub_event_name": "",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "スマートシティ・自治体DX"
-  ],
-  "summary": "産業用熱利用の脱炭素化をテーマとした新設展示会。熱の生成・回収・制御に関する設備やソリューションを対象とする。",
-  "url": "https://www.wsew.jp/hub/ja-jp/about/tex.html",
-  "source": "既存Excel取込",
-  "source_type": "import",
-  "keywords": [],
-  "confidence": 90,
-  "reason": "既存の展示会イベントリストから取込",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-10-05",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   }
-  ]
- },
- {
-  "id": "evt_65d15468",
-  "event_name": "法務・コンプライアンス EXPO",
-  "parent_event_name": "法務・コンプライアンス EXPO",
-  "sub_event_name": "",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "法務・コンプライアンス EXPOは、法務DXやリーガルテック、電子契約サービス、コンプライアンス強化支援などの最新サービスが一堂に集結する日本国内の専門展示会です。企業の法務や総務、経営層が来場し、業務効率化や組織体制の見直しに向けた直接の商談や情報収集が行われます。",
-  "url": "https://www.office-expo.jp/hub/ja-jp/about/legal.html",
-  "source": "主催者HP（既知URL）：第24回 総務・人事・経理 Week 法務・コンプライアンス EXPO",
-  "source_type": "known_url",
-  "keywords": [
-   "生成AI",
-   "AI",
-   "DX",
-   "IT"
-  ],
-  "confidence": 90,
-  "reason": "法務DXやリーガルテックに関連するバックオフィス向けの展示会情報であり、指定期間内に日本国内で開催される日程が明記されているため。",
-  "status": "unchanged",
-  "first_seen": "2026-11-02",
-  "last_updated": "2026-11-02",
-  "last_checked": "2026-11-02",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-11-02",
-    "change": "新規検出（主催者HP（既知URL）：第24回 総務・人事・経理 Week 法務・コンプライアンス EXPO）"
-   }
-  ]
- },
- {
-  "id": "evt_8b9e9933",
-  "event_name": "第11回 アジア・ファニシング・フェア 2026",
-  "parent_event_name": "第11回 アジア・ファニシング・フェア 2026",
-  "sub_event_name": "",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "東京ビッグサイト",
-  "prefecture": "東京都",
-  "region": "関東",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "アジアの家具・インテリアメーカーが集う専門見本市。建築・商業施設向け空間提案や家具ソリューションを紹介する。",
-  "url": "https://www.aff-fair.com/",
-  "source": "既存Excel取込",
-  "source_type": "import",
-  "keywords": [],
-  "confidence": 90,
-  "reason": "既存の展示会イベントリストから取込",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-10-05",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   }
-  ]
- },
- {
-  "id": "evt_af4adb6d",
-  "event_name": "第11回 ドリンク ジャパン",
-  "parent_event_name": "第11回 ドリンク ジャパン",
-  "sub_event_name": "",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "東京ビッグサイト",
-  "prefecture": "東京都",
-  "region": "関東",
-  "categories": [
-   "IoT・センサ"
-  ],
-  "summary": "飲料・液状食品の研究開発・製造技術専門展。検査装置、充填設備、包装技術などが出展される。",
-  "url": "https://www.drinkjapan.jp/ja-jp.html",
-  "source": "既存Excel取込",
-  "source_type": "import",
-  "keywords": [],
-  "confidence": 90,
-  "reason": "既存の展示会イベントリストから取込",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-10-05",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   }
-  ]
- },
- {
-  "id": "evt_3b7fc175",
-  "event_name": "第3回 建築ソフト・DX・業務サポート展",
-  "parent_event_name": "第3回 建築ソフト・DX・業務サポート展",
-  "sub_event_name": "",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "東京ビッグサイト",
-  "prefecture": "東京都",
-  "region": "関東",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "建築の現場と業務を支える、デジタルとAIの活用提案製品が一堂に会する展示会",
-  "url": "https://www.jma.or.jp/homeshow/tokyo/",
-  "source": "展示会場HP：東京ビッグサイト",
-  "source_type": "venue",
-  "keywords": [
-   "AI",
-   "DX"
-  ],
-  "confidence": 90,
-  "reason": "会場公式のイベント一覧に掲載（西1-3ホール）（Geminiで関連性を確認）",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-11-16",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "新規検出（展示会場HP：東京ビッグサイト）"
-   }
-  ]
- },
- {
-  "id": "evt_9fd4b5af",
-  "event_name": "第7回 食品工場の自動化・DX 展",
-  "parent_event_name": "第7回 食品工場の自動化・DX 展",
-  "sub_event_name": "",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "東京ビッグサイト",
-  "prefecture": "東京都",
-  "region": "関東",
-  "categories": [
-   "AI・DX",
-   "ドローン・ロボット"
-  ],
-  "summary": "食品工場の生産効率化・省力化、人手不足に繋がる自動化・DXソリューションが出展",
-  "url": "https://www.foodtechjapan.jp/tokyo/ja-jp/about/ftech.html",
-  "source": "展示会場HP：東京ビッグサイト",
-  "source_type": "venue",
-  "keywords": [
-   "DX"
-  ],
-  "confidence": 90,
-  "reason": "会場公式のイベント一覧に掲載（東7・8ホール）（Geminiで関連性を確認）",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-11-16",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "新規検出（展示会場HP：東京ビッグサイト）"
-   }
-  ]
- },
- {
-  "id": "evt_27d513a3",
-  "event_name": "総務・人事・経理Week 大阪展 - 働き方改革 EXPO",
-  "parent_event_name": "総務・人事・経理Week 大阪展",
-  "sub_event_name": "働き方改革 EXPO",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "生産性向上やオフィス業務のDXを支援する専門展です。テレワーク支援ツール、ワークスタイル変革ソリューション、業務効率化システムなどが多数出展され、多様化する働き方の実現やオフィスのデジタル化を推進するための最新情報と出会える場です。",
-  "url": "https://www.office-expo.jp/hub/ja-jp.html",
-  "source": "主催者HP（既知URL）：総務・人事・経理Week（RX Japan）",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "DX",
-   "IT",
-   "クラウド",
-   "テクノロジー",
-   "ネットワーク",
-   "生成AI"
-  ],
-  "confidence": 100,
-  "reason": "DXやIT推進に関連する構成展であり、開催期間・会場情報が正確に取得できるため。",
-  "status": "unchanged",
-  "first_seen": "2026-11-02",
-  "last_updated": "2026-11-02",
-  "last_checked": "2026-11-02",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-11-02",
-    "change": "新規検出（主催者HP（既知URL）：第24回 総務・人事・経理 Week PR EXPO）"
-   }
-  ]
- },
- {
-  "id": "evt_1b1614b2",
-  "event_name": "総務・人事・経理Week（RX Japan）",
-  "parent_event_name": "総務・人事・経理Week（RX Japan）",
-  "sub_event_name": "",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "バックオフィス部門向けのDX、業務効率化サービスを集めた展示会。経営課題や働き方改革に対応する。",
-  "url": "https://www.office-expo.jp/kansai/ja-jp.html",
-  "source": "既存Excel取込",
-  "source_type": "import",
-  "keywords": [],
-  "confidence": 90,
-  "reason": "既存の展示会イベントリストから取込",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-10-05",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   }
-  ]
- },
- {
-  "id": "evt_f3cfc2ce",
-  "event_name": "脱炭素経営 EXPO - 関西展",
-  "parent_event_name": "脱炭素経営 EXPO",
-  "sub_event_name": "関西展",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "インテックス大阪",
-  "prefecture": "大阪府",
-  "region": "近畿",
-  "categories": [
-   "IoT・センサ"
-  ],
-  "summary": "脱炭素経営を実現するための専門展であり、ゼロカーボンコンサルやGHG排出量見える化、コーポレートPPA、省エネソリューションなどあらゆる脱炭素ソリューションが出展する日本最大の展示会です。企業の経営者や経営企画、ESG・サステナブル部門などが多数来場し、ビジネスを加速させるプラットフォームとなっています。",
-  "url": "https://www.decarbonization-expo.jp/hub/ja-jp/about/dcm.html",
-  "source": "主催者HP（既知URL）：GX経営 WEEK 脱炭素経営 EXPO",
-  "source_type": "known_url",
-  "keywords": [
-   "IoT",
-   "エッジ",
-   "ネットワーク",
-   "自治体"
-  ],
-  "confidence": 95,
-  "reason": "日本国内開催の対象期間内であり、正確な日程と会場が明記されているため。",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-11-16",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "新規検出（主催者HP（既知URL）：GX経営 WEEK 脱炭素経営 EXPO）"
-   }
-  ]
- },
- {
-  "id": "evt_ea8b8811",
-  "event_name": "食品工場 Week 東京 - 安全対策・作業環境改善",
-  "parent_event_name": "食品工場 Week 東京",
-  "sub_event_name": "安全対策・作業環境改善",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "東京ビッグサイト",
-  "prefecture": "東京都",
-  "region": "関東",
-  "categories": [
-   "AI・DX",
-   "ドローン・ロボット"
-  ],
-  "summary": "食品工場の安全対策や労働環境の改善に特化した専門展です。安全装置や保護具に加え、AI監視カメラ、アシストスーツ、各種デジタルツールなど、現場の労働災害防止や従業員の安全・健康を守りつつ業務効率を高める革新的な製品やサービスが出展されます。",
-  "url": "https://www.foodtechjapan.jp/tokyo/ja-jp.html",
-  "source": "主催者HP（既知URL）：食品工場 Week 東京 2026",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "DX",
-   "IoT",
-   "ロボット"
-  ],
-  "confidence": 90,
-  "reason": "食品工場 Week 東京内の安全対策・作業環境改善に関する構成展であり、AI監視カメラやデジタルツールなどのIT関連技術が含まれるため。",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-10-05",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "新規検出（主催者HP（既知URL）：食品工場 Week 東京 2026）"
-   }
-  ]
- },
- {
-  "id": "evt_40ac89c6",
-  "event_name": "食品工場 Week 東京 - 工場の自動化・DX",
-  "parent_event_name": "食品工場 Week 東京",
-  "sub_event_name": "工場の自動化・DX",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "東京ビッグサイト",
-  "prefecture": "東京都",
-  "region": "関東",
-  "categories": [
-   "AI・DX",
-   "IoT・センサ",
-   "ドローン・ロボット"
-  ],
-  "summary": "食品工場の自動化やDXをテーマにした専門展です。AIやIoT、FAシステム、産業ロボット、省力機器・マテハン、AGV、充填・包装機械など、生産現場の課題解決や効率化に貢献する最新の技術や製品が一堂に出展し、食品・飲料メーカーの導入検討や商談を強力にサポートします。",
-  "url": "https://www.foodtechjapan.jp/tokyo/ja-jp.html",
-  "source": "主催者HP（既知URL）：食品工場 Week 東京 2026",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "DX",
-   "IoT",
-   "ロボット"
-  ],
-  "confidence": 95,
-  "reason": "食品工場の自動化やロボット活用、DX関連の技術が出展されるため抽出。総合展の構成展として展開されているためイベント名を分解して記述。",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-10-25",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "新規検出（主催者HP（既知URL）：食品工場 Week 東京 2026）"
-   }
-  ]
- },
- {
-  "id": "evt_29edeba3",
-  "event_name": "食品工場 Week 東京 - 衛生管理・HACCP",
-  "parent_event_name": "食品工場 Week 東京",
-  "sub_event_name": "衛生管理・HACCP",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "東京ビッグサイト",
-  "prefecture": "東京都",
-  "region": "関東",
-  "categories": [
-   "AI・DX",
-   "セキュリティ"
-  ],
-  "summary": "食品工場の衛生管理やHACCP対応に特化した専門展です。AIを活用した外観検査をはじめ、クリーンウェア、監視カメラ、洗浄・殺菌技術、防虫対策など、安全・安心な食品製造を実現するための最先端の技術や設備が多数出展し、関連企業の課題解決ニーズに対応します。",
-  "url": "https://www.foodtechjapan.jp/tokyo/ja-jp.html",
-  "source": "主催者HP（既知URL）：食品工場 Week 東京 2026",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "DX",
-   "IoT",
-   "ロボット"
-  ],
-  "confidence": 90,
-  "reason": "食品工場 Week 東京内の衛生管理・HACCPに関する構成展であり、AI外観検査や監視カメラなどのセキュリティ・AI関連技術が含まれるため。",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-10-05",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "新規検出（主催者HP（既知URL）：食品工場 Week 東京 2026）"
-   }
-  ]
- },
- {
-  "id": "evt_666dbc9d",
-  "event_name": "食品工場 Week 東京 2026",
-  "parent_event_name": "食品工場 Week 東京 2026",
-  "sub_event_name": "",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "東京ビッグサイト",
-  "prefecture": "東京都",
-  "region": "関東",
-  "categories": [
-   "AI・DX",
-   "IoT・センサ",
-   "ドローン・ロボット"
-  ],
-  "summary": "食品工場向け自動化・DX・衛生管理・冷凍物流技術を展示する専門展。AGVやロボット、食品物流DXなど製造現場の効率化技術が集結する。",
-  "url": "https://www.foodtechjapan.jp/tokyo/ja-jp.html",
-  "source": "主催者HP（既知URL）：食品工場 Week 東京 2026",
-  "source_type": "known_url",
-  "keywords": [
-   "DX",
-   "ロボット"
-  ],
-  "confidence": 90,
-  "reason": "食品製造の自動化・DXおよびロボット活用に関する展示会であり、対象期間内の2026年11月18日～20日に東京ビッグサイトで開催されることが明確であるため。",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-11-16",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   }
-  ]
- },
- {
-  "id": "evt_fb1e1b40",
-  "event_name": "高精度・難加工技術展／表面改質展2026",
-  "parent_event_name": "高精度・難加工技術展／表面改質展2026",
-  "sub_event_name": "",
-  "start_date": "2026-11-18",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "東京ビッグサイト",
-  "prefecture": "東京都",
-  "region": "関東",
-  "categories": [
-   "IoT・センサ"
-  ],
-  "summary": "高精度加工、難削材加工、表面処理技術を扱う専門展示会。自動車・航空宇宙・医療機器製造向け技術を紹介する。",
-  "url": "https://biz.nikkan.co.jp/eve/hds/",
-  "source": "既存Excel取込",
-  "source_type": "import",
-  "keywords": [],
-  "confidence": 90,
-  "reason": "既存の展示会イベントリストから取込",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-10-05",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   }
-  ]
- },
- {
-  "id": "evt_0dc45dcc",
-  "event_name": "TECH Biz EXPO 2026（次世代ものづくり基盤技術産業展）",
-  "parent_event_name": "TECH Biz EXPO 2026（次世代ものづくり基盤技術産業展）",
-  "sub_event_name": "",
-  "start_date": "2026-11-19",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "ポートメッセなごや",
-  "prefecture": "愛知県",
-  "region": "中部",
-  "categories": [
-   "IoT・センサ",
-   "ドローン・ロボット"
-  ],
-  "summary": "次世代製造技術や産業機器を扱う中部地区の産業展示会。ロボット、計測、先端製造技術分野の企業が出展する。",
-  "url": "https://www.techbizexpo.com/",
-  "source": "既存Excel取込",
-  "source_type": "import",
-  "keywords": [],
-  "confidence": 90,
-  "reason": "既存の展示会イベントリストから取込",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-10-05",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   }
-  ]
- },
- {
-  "id": "evt_2f261a6f",
-  "event_name": "保育博",
-  "parent_event_name": "保育博",
-  "sub_event_name": "",
-  "start_date": "2026-11-19",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "東京都立産業貿易センター浜松町館",
-  "prefecture": "東京都",
-  "region": "関東",
-  "categories": [
-   "無線・通信"
-  ],
-  "summary": "保育園・幼稚園・こども園の経営者、理事長、園長と直接商談できる「保育博」。",
-  "url": "https://hoikuhaku.jp.messefrankfurt.com/tokyo/ja.html",
-  "source": "既存Excel取込",
-  "source_type": "import",
-  "keywords": [],
-  "confidence": 90,
-  "reason": "既存の展示会イベントリストから取込",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-10-05",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   }
-  ]
- },
- {
-  "id": "evt_5d8527ab",
-  "event_name": "建設技術フェア2026 in 中部",
-  "parent_event_name": "建設技術フェア2026 in 中部",
-  "sub_event_name": "",
-  "start_date": "2026-11-19",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "ポートメッセなごや",
-  "prefecture": "愛知県",
-  "region": "中部",
-  "categories": [
-   "無線・通信",
-   "AI・DX"
-  ],
-  "summary": "建設・土木分野の最新技術を紹介する専門展示会。ICT施工、インフラ維持管理、建設DXなどの技術展示が中心。",
-  "url": "https://www.kgf-chubu.com/",
-  "source": "主催者HP（既知URL）：建設技術フェア2026 in 中部",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "DX",
-   "ICT",
-   "放送",
-   "通信"
-  ],
-  "confidence": 95,
-  "reason": "建設技術フェア2026in中部におけるAIやIoT関連のDX展示・講演内容が条件に合致するため抽出しました。",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-19",
-  "last_checked": "2026-11-02",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   },
-   {
-    "date": "2026-10-19",
-    "change": "更新：URL：https://kgf-chubu.com/→https://www.kgf-chubu.com/"
-   }
-  ]
- },
- {
-  "id": "evt_4fd1f7f6",
-  "event_name": "次世代ものづくり基盤技術産業展―TECH Biz EXPO 2026―",
-  "parent_event_name": "次世代ものづくり基盤技術産業展―TECH Biz EXPO 2026―",
-  "sub_event_name": "",
-  "start_date": "2026-11-19",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "ポートメッセなごや",
-  "prefecture": "愛知県",
-  "region": "中部",
-  "categories": [
-   "AI・DX",
-   "IoT・センサ",
-   "ドローン・ロボット"
-  ],
-  "summary": "未来を創る技術が集うものづくり展示会であり、独自の加工技術、特殊素材、高精度部品など、ニッチで高度な技術力を有する中小・零細製造業の優れた技術を広く発信し、新たなビジネス機会を創出することを目的として開催される。ロボットやAIに関するシンポジウムや、多彩な出展者によるピッチ情報、バイヤー商談会なども同時展開され、製造業の最新トレンドや課題解決につながる情報が集結する。",
-  "url": "https://www.techbizexpo.com/",
-  "source": "主催者HP（既知URL）：TECH Biz EXPO 2026（次世代ものづくり基盤技術産業展）",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "テクノロジー",
-   "ロボット"
-  ],
-  "confidence": 90,
-  "reason": "指定された対象期間内（2026年11月19日〜20日）に日本国内（名古屋）で開催されるため。",
-  "status": "unchanged",
-  "first_seen": "2026-10-19",
-  "last_updated": "2026-10-19",
-  "last_checked": "2026-11-09",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-19",
-    "change": "新規検出（主催者HP（既知URL）：TECH Biz EXPO 2026（次世代ものづくり基盤技術産業展））"
-   }
-  ]
- },
- {
-  "id": "evt_29a6fae7",
-  "event_name": "第14回中部ライフガードTEC2026",
-  "parent_event_name": "第14回中部ライフガードTEC2026",
-  "sub_event_name": "",
-  "start_date": "2026-11-19",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "ポートメッセなごや",
-  "prefecture": "愛知県",
-  "region": "中部",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "防災・減災に関する最新技術や製品、サービスを紹介する専門展示会です。",
-  "url": "https://lifeguardtec.com/",
-  "source": "展示会場HP：ポートメッセなごや",
-  "source_type": "venue",
-  "keywords": [],
-  "confidence": 90,
-  "reason": "ポートメッセなごやにて2026年11月19日〜20日に開催される防災・セキュリティ関連の展示会であるため。",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-11-02",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   }
-  ]
- },
- {
-  "id": "evt_f3605e63",
-  "event_name": "第15回次世代ものづくり基盤技術産業展2026",
-  "parent_event_name": "第15回次世代ものづくり基盤技術産業展2026",
-  "sub_event_name": "",
-  "start_date": "2026-11-19",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "ポートメッセなごや",
-  "prefecture": "愛知県",
-  "region": "中部",
-  "categories": [
-   "AI・DX",
-   "IoT・センサ"
-  ],
-  "summary": "次世代ものづくり基盤技術産業展2026は、製造業の未来を支える先端技術やものづくり基盤技術が一堂に会する展示会です。IoTやAI、ロボットをはじめとする最新ソリューションが集結し、中部地域の産業界の発展とモノづくりの高度化、DX推進を強力にサポートします。技術革新や生産性向上を目指す多くのビジネス関係者が訪れ、新たなパートナーシップやビジネスマッチングが生まれる重要な場となっています。",
-  "url": "https://www.techbizexpo.com/",
-  "source": "展示会場HP：ポートメッセなごや",
-  "source_type": "venue",
-  "keywords": [],
-  "confidence": 90,
-  "reason": "ものづくり分野におけるIoTやAIなどの先端技術を取り扱う展示会であり、2026年11月19日から20日までポートメッセなごやで開催されるため。",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-11-09",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "新規検出（展示会場HP：ポートメッセなごや）"
-   }
-  ]
- },
- {
-  "id": "evt_7b8889fb",
-  "event_name": "第1回 【営業・マーケ・DX推進】AIエージェントDXPO東京’26【秋】",
-  "parent_event_name": "第1回 【営業・マーケ・DX推進】AIエージェントDXPO東京’26【秋】",
-  "sub_event_name": "",
-  "start_date": "2026-11-19",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "有明GYM-EX",
-  "prefecture": "東京都",
-  "region": "関東",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "営業・マーケティング部門の属人化解消や業務効率化を推進する最新AIエージェントに特化した展示会です。AIを活用したソリューションが紹介されます。",
-  "url": "https://dxpo.jp/real/fox/tokyo2/aiagent/",
-  "source": "展示会場HP：有明GYM-EX",
-  "source_type": "venue",
-  "keywords": [
-   "AI",
-   "DX",
-   "DXPO"
-  ],
-  "confidence": 90,
-  "reason": "会場公式のイベント一覧に掲載（Geminiで関連性を確認）",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-11-16",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   }
-  ]
- },
- {
-  "id": "evt_339f8e40",
-  "event_name": "第2回 IT・情シスDXPO東京’26【秋】",
-  "parent_event_name": "第2回 IT・情シスDXPO東京’26【秋】",
-  "sub_event_name": "",
-  "start_date": "2026-11-19",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "有明GYM-EX",
-  "prefecture": "東京都",
-  "region": "関東",
-  "categories": [
-   "AI・DX",
-   "セキュリティ"
-  ],
-  "summary": "システム開発、セキュリティ対策、IT人材育成など、IT部門や情報システム部門のDX推進を支援する展示会です。関連する最新技術やサービスが集まります。",
-  "url": "https://dxpo.jp/real/fox/tokyo2/system/",
-  "source": "展示会場HP：有明GYM-EX",
-  "source_type": "venue",
-  "keywords": [
-   "DXPO",
-   "IT",
-   "セキュリティ"
-  ],
-  "confidence": 90,
-  "reason": "会場公式のイベント一覧に掲載（Geminiで関連性を確認）",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-11-16",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   }
-  ]
- },
- {
-  "id": "evt_aafe99c4",
-  "event_name": "第3回 EC・通販DXPO東京’26【秋】",
-  "parent_event_name": "第3回 EC・通販DXPO東京’26【秋】",
-  "sub_event_name": "",
-  "start_date": "2026-11-19",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "有明GYM-EX",
-  "prefecture": "東京都",
-  "region": "関東",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "EC・通販事業のビジネス拡大と業務効率化を支援するための展示会です。最新のECプラットフォーム、物流ソリューション、マーケティングツールなどが紹介されます。",
-  "url": "https://dxpo.jp/real/fox/tokyo2/store/",
-  "source": "展示会場HP：有明GYM-EX",
-  "source_type": "venue",
-  "keywords": [
-   "DXPO"
-  ],
-  "confidence": 90,
-  "reason": "会場公式のイベント一覧に掲載（Geminiで関連性を確認）",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-11-16",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "既存Excelから取込"
-   }
-  ]
- },
- {
-  "id": "evt_b1b2fc28",
-  "event_name": "第3回 営業・マーケDXPO東京’26【秋】",
-  "parent_event_name": "第3回 営業・マーケDXPO東京’26【秋】",
-  "sub_event_name": "",
-  "start_date": "2026-11-19",
-  "end_date": "2026-11-20",
-  "date_status": "fixed",
-  "venue": "有明GYM-EX",
-  "prefecture": "東京都",
-  "region": "関東",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "第3回 営業・マーケDXPO東京’26【秋】は、売上アップ・販売促進・DX推進のための展示会です。",
-  "url": "https://dxpo.jp/real/fox/tokyo2/sales/",
-  "source": "展示会場HP：有明GYM-EX",
-  "source_type": "venue",
-  "keywords": [
-   "DX",
-   "DXPO"
-  ],
-  "confidence": 90,
-  "reason": "会場公式のイベント一覧に掲載（Geminiで関連性を確認）",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-11-16",
-  "year": "2026",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "新規検出（展示会場HP：有明GYM-EX）"
-   },
-   {
-    "date": "2026-10-28",
-    "change": "要確認の理由がなくなったため自動で解除"
-   }
-  ]
- },
- {
   "id": "evt_c1a06869",
   "event_name": "第40回日本泌尿器内視鏡・ロボティクス学会総会",
   "parent_event_name": "第40回日本泌尿器内視鏡・ロボティクス学会総会",
@@ -5370,6 +2202,14 @@
    {
     "date": "2026-11-30",
     "change": "統合：evt_05dbb83f「JAPAN BUILD 建築・土木・不動産の先端技術展 - 建物の脱炭素 EXPO」を統合"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：ビルメンテナンス EXPO［大阪］）"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "統合：evt_05dbb83f「JAPAN BUILD－建築・土木・不動産の先端技術展－ - 建物の脱炭素 EXPO」を統合"
    }
   ]
  },
@@ -5525,6 +2365,14 @@
    {
     "date": "2026-11-30",
     "change": "統合：evt_d8f1f460「JAPAN BUILD－建築・土木・不動産の先端技術展－ - スマートビルディング EXPO」を統合"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：第11回 JAPAN BUILD TOKYO）"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "統合：evt_b164e694「JAPAN BUILD－建築・土木・不動産の先端技術展 - スマートビルディング EXPO」を統合"
    }
   ]
  },
@@ -5657,6 +2505,18 @@
    {
     "date": "2026-11-30",
     "change": "統合：evt_2d01f9bd「JAPAN BUILD 建築・土木・不動産の先端技術展 - 建物リニューアル EXPO」を統合"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：ビルメンテナンス EXPO［大阪］）"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "更新：会場：（なし）→東京ビッグサイト"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "統合：evt_2d01f9bd「JAPAN BUILD－建築・土木・不動産の先端技術展－ - 建物リニューアル EXPO」を統合"
    }
   ]
  },
@@ -8981,7 +5841,7 @@
   ],
   "confidence": 95,
   "reason": "指定された開催期間内であり、無線関連の講習会であるため抽出対象としました。",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -9035,6 +5895,41 @@
   ]
  },
  {
+  "id": "evt_4bee82c9",
+  "event_name": "広域連泊周遊促進モデルルート形成事業 デジタル対応セミナー/商談会",
+  "parent_event_name": "広域連泊周遊促進モデルルート形成事業 デジタル対応セミナー/商談会",
+  "sub_event_name": "",
+  "start_date": "2026-12-21",
+  "end_date": "2026-12-21",
+  "date_status": "fixed",
+  "venue": "会議室",
+  "prefecture": "",
+  "region": "",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "広域連泊周遊促進モデルルート形成事業におけるデジタル対応をテーマとしたセミナーおよび商談会です。東北地方の観光振興や地域活性化を目指し、デジタル技術の活用方法について関係者間で情報共有や商談が行われます。",
+  "url": "https://www.aobayama.jp/event/schedule/",
+  "source": "展示会場HP：仙台国際センター",
+  "source_type": "venue",
+  "keywords": [],
+  "confidence": 85,
+  "reason": "仙台国際センターにて2026年12月21日に開催される、デジタル対応に関連するセミナーおよび商談会であるため。",
+  "status": "new",
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（展示会場HP：仙台国際センター）"
+   }
+  ]
+ },
+ {
   "id": "evt_dc6ed7d6",
   "event_name": "コミックマーケット109（企業ブース）",
   "parent_event_name": "コミックマーケット109（企業ブース）",
@@ -9071,6 +5966,134 @@
   ]
  },
  {
+  "id": "evt_5639d023",
+  "event_name": "AI・人工知能EXPO NEO - AI・人工知能 EXPO",
+  "parent_event_name": "AI・人工知能EXPO NEO",
+  "sub_event_name": "AI・人工知能 EXPO",
+  "start_date": "2027-01-07",
+  "end_date": "2027-01-08",
+  "date_status": "fixed",
+  "venue": "東京国際フォーラム",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "AI・人工知能EXPO NEO内で開催される、AIの導入・実装を本気で進める企業のための専門展です。最新のAIソリューションを幅広く比較し、具体的な商談や相談を行うことができる日本国内の重要な展示会イベントとなっています。",
+  "url": "https://www.nextech-week.jp/hub/ja-jp.html",
+  "source": "主催者HP（既知URL）：NexTech Week 2024【秋】",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "IT",
+   "NexTech Week",
+   "テクノロジー",
+   "ロボット",
+   "人工知能"
+  ],
+  "confidence": 95,
+  "reason": "Webページ内の構成展として2027年1月開催が確認できるため。",
+  "status": "new",
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "2027",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：NexTech Week 2024【秋】）"
+   }
+  ]
+ },
+ {
+  "id": "evt_fab348da",
+  "event_name": "AI・人工知能EXPO NEO - XR産業活用展",
+  "parent_event_name": "AI・人工知能EXPO NEO",
+  "sub_event_name": "XR産業活用展",
+  "start_date": "2027-01-07",
+  "end_date": "2027-01-08",
+  "date_status": "fixed",
+  "venue": "東京国際フォーラム",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "AI・DX",
+   "映像・放送"
+  ],
+  "summary": "XRの導入・実装を本気で進める企業のための専門展です。最新のVR・AR・MRソリューションを比較し、具体的な商談や相談を行うことができる国内の先端技術展示会イベントとして開催されます。",
+  "url": "https://www.nextech-week.jp/hub/ja-jp.html",
+  "source": "主催者HP（既知URL）：NexTech Week 2024【秋】",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "人工知能",
+   "ロボット",
+   "NexTech Week",
+   "IT",
+   "テクノロジー"
+  ],
+  "confidence": 95,
+  "reason": "Webページ内の構成展として2027年1月開催が確認できるため。",
+  "status": "new",
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "2027",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：NexTech Week 2024【秋】）"
+   }
+  ]
+ },
+ {
+  "id": "evt_869a01bb",
+  "event_name": "AI・人工知能EXPO NEO - ヒューマノイドロボットEXPO",
+  "parent_event_name": "AI・人工知能EXPO NEO",
+  "sub_event_name": "ヒューマノイドロボットEXPO",
+  "start_date": "2027-01-07",
+  "end_date": "2027-01-08",
+  "date_status": "fixed",
+  "venue": "東京国際フォーラム",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "AI・DX",
+   "ドローン・ロボット"
+  ],
+  "summary": "ヒューマノイドロボットの導入・実装を本気で進める企業のための専門展です。最新モデルや関連技術を比較し、具体的な商談や相談を行うことができる国内注目の展示会イベントとなっています。",
+  "url": "https://www.nextech-week.jp/hub/ja-jp.html",
+  "source": "主催者HP（既知URL）：NexTech Week 2024【秋】",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "人工知能",
+   "ロボット",
+   "NexTech Week",
+   "IT",
+   "テクノロジー"
+  ],
+  "confidence": 95,
+  "reason": "Webページ内の構成展として2027年1月開催が確認できるため。",
+  "status": "new",
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "2027",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：NexTech Week 2024【秋】）"
+   }
+  ]
+ },
+ {
   "id": "evt_25d8adde",
   "event_name": "AI・人工知能EXPO NEO 2027",
   "parent_event_name": "AI・人工知能EXPO NEO 2027",
@@ -9086,7 +6109,7 @@
   ],
   "summary": "AI・人工知能EXPO NEO 2027は、AXフェーズに応じた次の一手を提案する専門展示会です。AIの導入が広がる中で企業の多様化する検討目的に合わせ、特定の一歩先を行く課題解決や先進的なAI活用事例を一堂に集めて開催されます。",
   "url": "https://www.nextech-week.jp/hub/ja-jp/about/ai.html",
-  "source": "主催者HP（既知URL）：第5回 AI・人工知能 EXPO【秋】",
+  "source": "主催者HP（既知URL）：AI・人工知能 EXPO",
   "source_type": "known_url",
   "keywords": [
    "AI",
@@ -9104,11 +6127,11 @@
    "生成AI"
   ],
   "confidence": 100,
-  "reason": "ページ本文に「AI・人工知能EXPO NEO 会期：2027/1/7(木) - 8(金) 会場：東京国際フォーラム」と記載されているため。",
+  "reason": "日本国内で開催されるAI特化型の展示会であり、指定された対象期間（2026-12-21〜2027-05-31）に完全に一致する確実な日程と会場が明記されているため。",
   "status": "unchanged",
   "first_seen": "2026-11-02",
   "last_updated": "2026-11-02",
-  "last_checked": "2026-11-25",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -9120,10 +6143,10 @@
   ]
  },
  {
-  "id": "evt_34ec2240",
-  "event_name": "ブロックチェーンEXPO",
-  "parent_event_name": "ブロックチェーンEXPO",
-  "sub_event_name": "",
+  "id": "evt_6b344644",
+  "event_name": "NexTech Week - ブロックチェーンEXPO",
+  "parent_event_name": "NexTech Week",
+  "sub_event_name": "ブロックチェーンEXPO",
   "start_date": "2027-01-07",
   "end_date": "2027-01-08",
   "date_status": "fixed",
@@ -9133,9 +6156,9 @@
   "categories": [
    "AI・DX"
   ],
-  "summary": "国内最大規模のブロックチェーン専門展示会。DXに活用できるブロックチェーンサービスやWeb3・NFT関連プロダクトが一堂に集結し、企業の導入検討や商談が活発に行われる。カンファレンスで最新事例や実装ノウハウも学べる。",
+  "summary": "ブロックチェーンEXPOは、トレーサビリティ、スマートコントラクト、Web3、NFTなど、企業のDX推進に活用できる最新のブロックチェーン技術やサービスが一堂に集結する日本最大級の専門展示会です。様々な業界の企業が来場し、導入や実装に向けた具体的な商談や情報収集が行われます。",
   "url": "https://www.nextech-week.jp/hub/ja-jp/about/bc.html",
-  "source": "主催者HP（既知URL）：第6回 ブロックチェーンEXPO【春】",
+  "source": "主催者HP（既知URL）：ブロックチェーン EXPO",
   "source_type": "known_url",
   "keywords": [
    "AI",
@@ -9148,19 +6171,93 @@
    "放送",
    "自治体"
   ],
+  "confidence": 100,
+  "reason": "指定されたWebページから2027年1月7日～8日に東京国際フォーラムで開催されるブロックチェーンEXPOの正確な日程と詳細情報を抽出しました。",
+  "status": "new",
+  "first_seen": "2026-11-25",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "2027",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：第6回 ブロックチェーンEXPO【春】）"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "更新：日程確定、開始日：（なし）→2027-01-07、終了日：（なし）→2027-01-08、会場：（なし）→東京国際フォーラム"
+   },
+   {
+    "date": "2026-11-25",
+    "change": "新規検出（主催者HP（既知URL）：ブロックチェーン EXPO）"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "統合：evt_34ec2240「ブロックチェーンEXPO」を統合"
+   }
+  ]
+ },
+ {
+  "id": "evt_307efa26",
+  "event_name": "NexTech Week - 量子コンピューティング EXPO",
+  "parent_event_name": "NexTech Week",
+  "sub_event_name": "量子コンピューティング EXPO",
+  "start_date": "2027-01-07",
+  "end_date": "2027-01-08",
+  "date_status": "fixed",
+  "venue": "東京国際フォーラム",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "量子技術の導入・研究活用を目的とした専門展示会。量子コンピュータ関連のハード・ソフト・サービスが集まり、産業・金融・研究分野の企業が商談や情報交換を行う。",
+  "url": "https://www.nextech-week.jp/hub/ja-jp/about/qc.html",
+  "source": "主催者HP（既知URL）：フィジカルAI EXPO",
+  "source_type": "known_url",
+  "keywords": [
+   "5G",
+   "AI",
+   "DX",
+   "IT",
+   "IoT",
+   "NexTech Week",
+   "エッジ",
+   "クラウド",
+   "セキュリティ",
+   "センサ",
+   "テクノロジー",
+   "ドローン",
+   "ロボット",
+   "ローカル5G",
+   "人工知能",
+   "放送",
+   "自動運転",
+   "自治体"
+  ],
   "confidence": 95,
-  "reason": "ページ本文に開催日（2027/1/7‑1/8）と会場（東京国際フォーラム）が明記されており、DX関連技術としてブロックチェーンが記載されているため",
+  "reason": "NexTech Weekの構成展として公式サイトに記載されているため。",
   "status": "unchanged",
   "first_seen": "2026-11-25",
-  "last_updated": "2026-11-25",
-  "last_checked": "2026-11-25",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
   "history": [
    {
     "date": "2026-11-25",
-    "change": "新規検出（主催者HP（既知URL）：ブロックチェーン EXPO）"
+    "change": "新規検出（主催者HP（既知URL）：量子コンピューティング EXPO）"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "更新：日程確定、開始日：（なし）→2027-01-07、終了日：（なし）→2027-01-08、会場：（なし）→東京国際フォーラム"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "要確認の理由がなくなったため自動で解除"
    }
   ]
  },
@@ -9270,11 +6367,11 @@
   "source_type": "venue",
   "keywords": [],
   "confidence": 95,
-  "reason": "札幌コンベンションセンターで開催される農業と最新技術・IoTに関連するフォーラムであり、指定された条件（日本国内、対象期間内）に合致するため。",
+  "reason": "札幌コンベンションセンターで開催される農林水産省や道総研などが共催するスマート農業関連のフォーラムであり、指定された条件および対象期間内のため抽出しました。",
   "status": "unchanged",
   "first_seen": "2026-10-25",
   "last_updated": "2026-10-25",
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -9394,7 +6491,7 @@
   ],
   "confidence": 100,
   "reason": "公式ページに記載されている構成展情報を基に抽出しました。",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -9439,7 +6536,7 @@
   ],
   "confidence": 100,
   "reason": "公式ページに記載されている構成展情報を基に抽出しました。",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -9484,7 +6581,7 @@
   ],
   "confidence": 100,
   "reason": "公式ページに記載されている構成展情報を基に抽出しました。",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -9530,7 +6627,7 @@
   ],
   "confidence": 100,
   "reason": "公式ページに記載されている構成展情報を基に抽出しました。",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -9575,7 +6672,7 @@
   ],
   "confidence": 100,
   "reason": "公式ページに記載されている構成展情報を基に抽出しました。",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -9653,7 +6750,7 @@
   "status": "unchanged",
   "first_seen": "2026-11-25",
   "last_updated": "2026-11-25",
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -9939,7 +7036,7 @@
   ],
   "confidence": 95,
   "reason": "ページ内に記載された2027年2月開催の東京ビッグサイトでの開催情報と構成展示会の名称に基づく",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -9979,7 +7076,7 @@
   ],
   "confidence": 95,
   "reason": "ページ内に記載された2027年2月開催の東京ビッグサイトでの開催情報と構成展示会の名称に基づく",
-  "status": "updated",
+  "status": "unchanged",
   "first_seen": "2026-10-05",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -10031,11 +7128,11 @@
    "生成AI"
   ],
   "confidence": 100,
-  "reason": "公式Webページに記載されている2027年2月開催のスマート工場 EXPOの情報に基づき抽出しました。",
+  "reason": "ファクトリーイノベーション Week内の構成展であるスマート工場 EXPOの2027年2月東京開催について、公式ページから正確な日程と会場情報を取得しました。",
   "status": "unchanged",
   "first_seen": "2026-10-05",
   "last_updated": "2026-10-05",
-  "last_checked": "2026-11-30",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -10075,11 +7172,11 @@
    "生成AI"
   ],
   "confidence": 100,
-  "reason": "公式Webページ内の同時開催展（構成展）情報に基づき抽出しました。",
+  "reason": "ファクトリーイノベーション Weekの同時開催展（構成展）としてロボデックスが明記されており、日程と会場は共通です。",
   "status": "unchanged",
   "first_seen": "2026-10-05",
   "last_updated": "2026-10-05",
-  "last_checked": "2026-11-30",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -10148,7 +7245,7 @@
   ],
   "summary": "工場 安全・環境改善 EXPOは、ヘルメットや標識などの現場の安全対策から、シーリングファンや重量サポートといった労働環境改善のための製品・サービスが出展する新規開催の専門展です。働く人にとって安全で快適な工場環境を実現するための技術が集まります。",
   "url": "https://www.fiweek.jp/tokyo/ja-jp/about/sfe.html",
-  "source": "主催者HP（既知URL）：Factory Innovation Week 2026 第10回 スマート工場EXPO",
+  "source": "主催者HP（既知URL）：Factory Innovation Week 2024",
   "source_type": "known_url",
   "keywords": [
    "AI",
@@ -10161,11 +7258,11 @@
    "生成AI"
   ],
   "confidence": 100,
-  "reason": "公式Webページ内の同時開催展（構成展）情報に基づき抽出しました。",
+  "reason": "公式ウェブサイトに記載されている2027年2月の東京展における構成展の情報を正確に抽出し、指定された命名規則とカテゴリに従って整理しました。",
   "status": "unchanged",
   "first_seen": "2026-10-05",
   "last_updated": "2026-10-05",
-  "last_checked": "2026-11-30",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -10205,11 +7302,11 @@
    "生成AI"
   ],
   "confidence": 100,
-  "reason": "公式Webページ内の同時開催展（構成展）情報に基づき抽出しました。",
+  "reason": "ファクトリーイノベーション Weekの同時開催展（構成展）として記載されており、日程と会場は共通です。",
   "status": "unchanged",
   "first_seen": "2026-10-05",
   "last_updated": "2026-10-05",
-  "last_checked": "2026-11-30",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -10238,7 +7335,7 @@
   ],
   "summary": "製造業カーボンニュートラル展は、FEMS、CO2やエネルギーの見える化システム、再エネ、省エネ機器など、工場のカーボンニュートラルを実現するための最先端技術が出展する専門展です。環境負荷低減や持続可能な工場運営を目指す製造業関係者にとって不可欠なソリューションが一堂に会します。",
   "url": "https://www.fiweek.jp/tokyo/ja-jp/about/sfe.html",
-  "source": "主催者HP（既知URL）：Factory Innovation Week 2026 第10回 スマート工場EXPO",
+  "source": "主催者HP（既知URL）：Factory Innovation Week 2024",
   "source_type": "known_url",
   "keywords": [
    "AI",
@@ -10251,11 +7348,11 @@
    "生成AI"
   ],
   "confidence": 100,
-  "reason": "公式Webページ内の同時開催展（構成展）情報に基づき抽出しました。",
+  "reason": "公式ウェブサイトに記載されている2027年2月の東京展における構成展の情報を正確に抽出し、指定された命名規則とカテゴリに従って整理しました。",
   "status": "unchanged",
   "first_seen": "2026-10-05",
   "last_updated": "2026-10-05",
-  "last_checked": "2026-11-30",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -10263,6 +7360,49 @@
    {
     "date": "2026-10-05",
     "change": "新規検出（主催者HP（既知URL）：Factory Innovation Week 2026 第10回 スマート工場EXPO）"
+   }
+  ]
+ },
+ {
+  "id": "evt_3a0ca70e",
+  "event_name": "ファクトリーイノベーション Week [2月] - ロボデックス [2月]",
+  "parent_event_name": "ファクトリーイノベーション Week [2月]",
+  "sub_event_name": "ロボデックス [2月]",
+  "start_date": "2027-02-17",
+  "end_date": "2027-02-19",
+  "date_status": "fixed",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "AI・DX",
+   "ドローン・ロボット"
+  ],
+  "summary": "東京ビッグサイトで開催されるロボデックスは、製造・搬送プロセスの自動化・省人化に特化した専門展示会です。産業用ロボットやAGV・AMR、人型ロボット、フィジカルAI、マシンビジョンなど、最先端のロボット技術や自動化ソリューションが集結し、深刻化する製造業の人手不足や効率化の課題解決を強力にサポートします。",
+  "url": "https://www.fiweek.jp/autumn/ja-jp.html",
+  "source": "主催者HP（既知URL）：ファクトリーイノベーションWeek【秋】2026",
+  "source_type": "known_url",
+  "keywords": [
+   "生成AI",
+   "AI",
+   "DX",
+   "IoT",
+   "ロボット",
+   "IT"
+  ],
+  "confidence": 95,
+  "reason": "ファクトリーイノベーション Weekの2月開催（東京展）における主要な構成展として確認できるため。／要確認：重複疑い：evt_ab163fed「ファクトリーイノベーション Week - ロボデックス」",
+  "status": "needs_review",
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "2027",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：ファクトリーイノベーションWeek【秋】2026）"
    }
   ]
  },
@@ -10382,7 +7522,7 @@
   ],
   "confidence": 90,
   "reason": "指定された期間内の日本国内での開催であり、公式サイトに基づく正確な日程と会場情報が確認できるため。",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -10462,7 +7602,7 @@
   ],
   "confidence": 95,
   "reason": "ページ内の『マテリアルDX展』が高機能素材 Week の構成展として記載され、開催日が2027年2月17日～19日（名古屋）であり、DX に関する展示であるため抽出",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -10544,7 +7684,7 @@
   ],
   "confidence": 95,
   "reason": "ページ内に記載されている次回展の開催日程（2027-02-24〜2027-02-26）が、指定された対象期間（2026-12-14〜2027-05-31）に完全に合致しているため。",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -10998,7 +8138,7 @@
   ],
   "confidence": 90,
   "reason": "同様に同時開催の構成展としてビルメンCONNECTが記載され、日程・会場が親展と同一と判断",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -11237,7 +8377,7 @@
   ],
   "confidence": 90,
   "reason": "ページ内に2027年3月2日～5日の開催情報があり、DX・IoT・ドローン・ロボット等の出展分野が記載されているため",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -11269,7 +8409,7 @@
   ],
   "summary": "建設DX展＋（プラス）は、建築・土木・不動産の先端技術展であるJAPAN BUILDの構成展として新たに開催される展示会です。建設業界のDX化を推進する最新のITツール、AI、BIM/CIM、ロボット、IoT技術などが集結し、現場の課題解決や生産性向上を目指す多くの関連企業や専門家が来場して活発な商談や情報交換を行います。",
   "url": "https://www.japan-build.jp/hub/ja-jp/about/kdx.html",
-  "source": "主催者HP（既知URL）：建設DX展",
+  "source": "主催者HP（既知URL）：建設DX展＋ ※ものづくり ワールド [東京]と同時開催",
   "source_type": "known_url",
   "keywords": [
    "AI",
@@ -11287,11 +8427,11 @@
    "通信"
   ],
   "confidence": 100,
-  "reason": "The page lists the specific dates and venue for the 2027 spring edition of Construction DX Exhibition Plus.",
+  "reason": "公式ウェブサイトに2027年3月17日から19日までの日程が明記されており、対象期間内かつ日本国内開催のIT・DX関連展示会であるため。",
   "status": "unchanged",
   "first_seen": "2026-10-05",
   "last_updated": "2026-10-05",
-  "last_checked": "2026-11-30",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -11327,6 +8467,69 @@
    {
     "date": "2026-11-16",
     "change": "統合：evt_0702d6d2「建設DX展＋（プラス）」を統合"
+   }
+  ]
+ },
+ {
+  "id": "evt_b8d3f4e0",
+  "event_name": "JAPAN BUILD－建築・土木・不動産の先端技術展－ - 建設DX展",
+  "parent_event_name": "JAPAN BUILD－建築・土木・不動産の先端技術展－",
+  "sub_event_name": "建設DX展",
+  "start_date": "2027-03-17",
+  "end_date": "2027-03-19",
+  "date_status": "fixed",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "AI・DX",
+   "IoT・センサ",
+   "ドローン・ロボット"
+  ],
+  "summary": "建設DX展は、BIM、CIM、CAD、ICT建機、現場管理・工程管理システム、測量機器、建設ロボットなどが出展するJAPAN BUILDの構成展です。建設業界の生産性向上や働き方改革を推進するための最先端のデジタル技術やロボティクス、測量ソリューションが一堂に会します。",
+  "url": "https://www.japan-build.jp/hub/ja-jp/about/bmt.html",
+  "source": "主催者HP（既知URL）：スマートビルディング EXPO",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "ICT",
+   "IT",
+   "IoT",
+   "クラウド",
+   "セキュリティ",
+   "デジタルトランスフォーメーション",
+   "ドローン",
+   "ネットワーク",
+   "ロボット",
+   "自治体",
+   "通信"
+  ],
+  "confidence": 100,
+  "reason": "JAPAN BUILDの構成展であり、DX、ロボット、ICT関連の要素を多く含むため抽出した。",
+  "status": "new",
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "2027",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：ビルメンテナンス EXPO［大阪］）"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "更新：会場：（なし）→日本国内"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "更新：日程確定、開始日：（なし）→2027-03-17、終了日：（なし）→2027-03-19、会場：日本国内→東京ビッグサイト"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "要確認の理由がなくなったため自動で解除"
    }
   ]
  },
@@ -11630,11 +8833,11 @@
    "ネットワーク"
   ],
   "confidence": 90,
-  "reason": "指定されたURLのページから、2027年3月に東京ビッグサイトで開催されるサーキュラー・エコノミーEXPOの春展情報を抽出しました。IT分野（AI/IoT/ブロックチェーン活用など）を含む循環型経済の展示会です。",
+  "reason": "指定された期間内（2027年3月24日～26日）に日本国内（東京ビッグサイト）で開催されるサーキュラー・エコノミーに関する展示会であり、条件に合致しています。",
   "status": "unchanged",
   "first_seen": "2026-11-16",
   "last_updated": "2026-11-16",
-  "last_checked": "2026-11-30",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -11753,11 +8956,11 @@
    "テクノロジー"
   ],
   "confidence": 100,
-  "reason": "日本国内で開催されるIT・DX関連の展示会であり、対象期間内（2027年4月）に固定された日程で実施されるため。",
+  "reason": "日本国内で開催されるEC・店舗 Weekの構成展であり、対象期間内の2027年4月7日〜9日に東京ビッグサイトで開催されることが明記されているため。",
   "status": "unchanged",
   "first_seen": "2026-10-26",
   "last_updated": "2026-11-16",
-  "last_checked": "2026-11-30",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -11803,11 +9006,11 @@
    "データ活用"
   ],
   "confidence": 100,
-  "reason": "日本国内で開催されるIT・DX関連の展示会であり、対象期間内（2027年4月）に固定された日程で実施されるため。",
+  "reason": "日本国内で開催されるEC・店舗 Weekの構成展であり、対象期間内の2027年4月7日〜9日に東京ビッグサイトで開催されることが明記されているため。",
   "status": "unchanged",
   "first_seen": "2026-10-26",
   "last_updated": "2026-11-16",
-  "last_checked": "2026-11-30",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -11853,11 +9056,11 @@
    "データ活用"
   ],
   "confidence": 100,
-  "reason": "日本国内の東京ビッグサイトで開催され、対象期間内の2027年4月7日から9日まで日程が固定されている「売れる店舗づくり EXPO」の情報を抽出しました。総合展「EC・店舗 Week」の構成展として分解して記載しています。",
+  "reason": "日本国内で開催される2027年4月7日から9日までの展示会であり、EC・店舗 Weekの構成展として明確に日程と会場が記載されているため。",
   "status": "unchanged",
   "first_seen": "2026-10-26",
   "last_updated": "2026-11-16",
-  "last_checked": "2026-11-30",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -11904,11 +9107,11 @@
    "ロボット"
   ],
   "confidence": 100,
-  "reason": "日本国内で開催されるIT・DX関連の展示会であり、対象期間内（2027年4月）に固定された日程で実施されるため。",
+  "reason": "日本国内で開催されるEC・店舗 Weekの構成展であり、対象期間内の2027年4月7日〜9日に東京ビッグサイトで開催されることが明記されているため。",
   "status": "unchanged",
   "first_seen": "2026-10-26",
   "last_updated": "2026-11-16",
-  "last_checked": "2026-11-30",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -11954,11 +9157,11 @@
    "生成AI"
   ],
   "confidence": 100,
-  "reason": "指定された期間内である2027年4月7日〜9日に東京ビッグサイトで開催されることが明確であり、IT・DX関連の構成展であるため。",
+  "reason": "日本国内開催であり、対象期間内の2027年4月7日〜9日の開催日程が明記されているため。総合展と構成展の関係やカテゴリ、要件に合致する概要を作成。",
   "status": "unchanged",
   "first_seen": "2026-11-16",
   "last_updated": "2026-11-16",
-  "last_checked": "2026-11-30",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -11997,11 +9200,11 @@
    "生成AI"
   ],
   "confidence": 100,
-  "reason": "指定されたページから2027年4月に東京ビッグサイトで開催されるAI・業務自動化展の正確な日程と会場情報を取得できたため。",
+  "reason": "指定された対象期間内（2027-04-07〜2027-04-09）に日本国内（東京ビッグサイト）で開催されるJapan DX & AX Weekの構成展「AI・業務自動化 展」の情報が正確に確認できるため。",
   "status": "unchanged",
   "first_seen": "2026-11-16",
   "last_updated": "2026-11-16",
-  "last_checked": "2026-11-30",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -12040,11 +9243,11 @@
    "生成AI"
   ],
   "confidence": 100,
-  "reason": "公式ページに記載されている2027年4月開催のJapan DX & AX Week春展の構成展であり、対象期間内のため抽出。",
+  "reason": "指定された開催期間内（2027年4月7日〜9日）に東京ビッグサイトで開催されるJapan DX & AX Weekの構成展であり、情報が公式ページに明確に記載されているため。",
   "status": "unchanged",
   "first_seen": "2026-11-30",
   "last_updated": "2026-11-30",
-  "last_checked": "2026-11-30",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -12085,11 +9288,11 @@
    "生成AI"
   ],
   "confidence": 100,
-  "reason": "指定されたWebページから2027年4月に東京ビッグサイトで開催される「現場DX EXPO」（Japan DX & AX Weekの構成展）の正確な日程と会場情報を取得できたため。",
+  "reason": "指定された開催期間内（2027-04-07〜2027-04-09）の東京開催のイベント情報を正確に抽出しました。名古屋展、秋展、関西展については期間外であるため除外しています。",
   "status": "unchanged",
   "first_seen": "2026-11-16",
   "last_updated": "2026-11-16",
-  "last_checked": "2026-11-30",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -12130,11 +9333,11 @@
    "生成AI"
   ],
   "confidence": 100,
-  "reason": "指定されたURLのページから、2027年4月に開催される社内業務DX EXPOの正確な日程と会場情報を抽出しました。",
+  "reason": "指定されたイベント情報ページから、2027年4月7日から9日まで東京ビッグサイトで開催される「社内業務DX EXPO（Japan DX & AX Week 内）」の日程・会場情報を正確に取得しました。",
   "status": "unchanged",
   "first_seen": "2026-11-16",
   "last_updated": "2026-11-16",
-  "last_checked": "2026-11-30",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -12177,7 +9380,7 @@
   "status": "unchanged",
   "first_seen": "2026-11-09",
   "last_updated": "2026-11-09",
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -12218,11 +9421,11 @@
    "生成AI"
   ],
   "confidence": 100,
-  "reason": "指定されたページからJapan DX & AX Weekの構成展である「AI時代の経営変革 EXPO」の東京開催（2027年4月7日〜9日）の情報を正確に抽出しました。",
+  "reason": "指定されたページから2027年4月開催のAI時代の経営変革 EXPOの情報を正確に抽出し、条件に合致させたため。",
   "status": "unchanged",
   "first_seen": "2026-11-16",
   "last_updated": "2026-11-16",
-  "last_checked": "2026-11-30",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -12261,11 +9464,11 @@
    "生成AI"
   ],
   "confidence": 100,
-  "reason": "公式ページに記載されている2027年4月開催のJapan DX & AX Week春展の構成展であり、対象期間内のため抽出。",
+  "reason": "指定された開催期間内（2027年4月7日〜9日）に東京ビッグサイトで開催されるJapan DX & AX Weekの構成展であり、情報が公式ページに明確に記載されているため。",
   "status": "unchanged",
   "first_seen": "2026-11-16",
   "last_updated": "2026-11-16",
-  "last_checked": "2026-11-30",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -12315,11 +9518,11 @@
    "通信"
   ],
   "confidence": 100,
-  "reason": "対象期間内（2027-04-07～09）かつ日本国内で開催されるJapan IT Weekの構成展であり、セキュリティ分野に合致するため。",
+  "reason": "Japan IT Weekの構成展である「情報セキュリティ EXPO」の2027年4月開催分であり、対象期間内かつ日本国内での開催情報が明確に記載されているため。",
   "status": "unchanged",
   "first_seen": "2026-11-16",
   "last_updated": "2026-11-16",
-  "last_checked": "2026-11-30",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -12363,11 +9566,11 @@
    "組込み"
   ],
   "confidence": 100,
-  "reason": "日本国内で開催されるJapan IT Week春展の構成展であり、対象期間内かつAI分野に合致するため。",
+  "reason": "日本国内で開催されるJapan IT Week春展の構成展であり、対象期間内の確実な日程が記載されているため。",
   "status": "unchanged",
   "first_seen": "2026-11-30",
   "last_updated": "2026-11-30",
-  "last_checked": "2026-11-30",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -12394,21 +9597,28 @@
   ],
   "summary": "ITエンジニア派遣・育成 EXPO（旧称：IT人材不足 対策 EXPO）は、IT人材派遣や採用サービス、リスキリング、フリーランスマッチングなどのIT人材不足を解決するサービスや製品が集まる専門展です。情報システムや人事・採用担当者、経営者などが多数来場し、活発な商談や情報収集が行われる日本国内最大級の展示会の一つです。",
   "url": "https://www.japan-it.jp/it/ja-jp/visit/ith.html",
-  "source": "主催者HP（既知URL）：ITエンジニア派遣・育成 EXPO",
+  "source": "主催者HP（既知URL）：Japan IT Week【秋】2026",
   "source_type": "known_url",
   "keywords": [
    "AI",
    "DX",
    "IT",
+   "IoT",
    "Japan IT Week",
-   "セキュリティ"
+   "エッジ",
+   "サイバーセキュリティ",
+   "セキュリティ",
+   "情報セキュリティ",
+   "生成AI",
+   "組込",
+   "組込み"
   ],
   "confidence": 100,
-  "reason": "Japan IT Weekの構成展「ITエンジニア派遣・育成 EXPO」の2027年4月開催分（東京ビッグサイト）が対象期間内であり、正確な日程と会場情報がページ内に明確に記載されているため。",
+  "reason": "日本国内で開催されるJapan IT Week春展の構成展であり、対象期間内の確実な日程が記載されているため。",
   "status": "unchanged",
   "first_seen": "2026-11-16",
   "last_updated": "2026-11-16",
-  "last_checked": "2026-11-30",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -12491,7 +9701,7 @@
   "status": "unchanged",
   "first_seen": "2026-11-09",
   "last_updated": "2026-11-09",
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -12503,6 +9713,54 @@
    {
     "date": "2026-11-16",
     "change": "更新：URL：https://www.japan-it.jp/it/ja-jp.html→https://www.japan-it.jp/hub/ja-jp.html"
+   }
+  ]
+ },
+ {
+  "id": "evt_e42865d1",
+  "event_name": "Japan IT Week 春展 - 情シス応援 EXPO",
+  "parent_event_name": "Japan IT Week 春展",
+  "sub_event_name": "情シス応援 EXPO",
+  "start_date": "2027-04-07",
+  "end_date": "2027-04-09",
+  "date_status": "fixed",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "情報システム部門の業務を支え、効率化するための製品やサービスに特化した専門展示会です。ひとり情シスや兼任情シス、CIOなど情シスの仕事に関わる全ての来場者を対象に、日々の業務負担を軽減し社内IT環境を最適化するソリューションが多数紹介されます。",
+  "url": "https://www.japan-it.jp/it/ja-jp.html",
+  "source": "主催者HP（既知URL）：Japan IT Week【秋】2026",
+  "source_type": "known_url",
+  "keywords": [
+   "生成AI",
+   "AI",
+   "DX",
+   "IoT",
+   "エッジ",
+   "組込み",
+   "組込",
+   "情報セキュリティ",
+   "サイバーセキュリティ",
+   "セキュリティ",
+   "Japan IT Week",
+   "IT"
+  ],
+  "confidence": 100,
+  "reason": "日本国内で開催されるJapan IT Week春展の構成展であり、対象期間内の確実な日程が記載されているため。",
+  "status": "new",
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "2027",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：Japan IT Week【秋】2026）"
    }
   ]
  },
@@ -12536,7 +9794,7 @@
   ],
   "confidence": 95,
   "reason": "ページ内の開催スケジュールに名古屋開催日が記載されており、対象期間内であるため抽出",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -13063,7 +10321,7 @@
   ],
   "confidence": 95,
   "reason": "開催日が対象期間内で、AIロボティクス・ドローン等が出展されカテゴリに合致するため",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -13108,7 +10366,7 @@
   ],
   "confidence": 95,
   "reason": "ページに明示された情報に基づく",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -13153,7 +10411,7 @@
   ],
   "confidence": 95,
   "reason": "ページに明示された情報に基づく",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -13198,7 +10456,7 @@
   ],
   "confidence": 95,
   "reason": "ページに明示された情報に基づく",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -13243,7 +10501,7 @@
   ],
   "confidence": 95,
   "reason": "ページに明示された情報に基づく",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -13288,7 +10546,7 @@
   ],
   "confidence": 95,
   "reason": "ページに明示された情報に基づく",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -13318,7 +10576,7 @@
   ],
   "summary": "デジタルマーケティング EXPOは、MAツール、SNS活用、Web作成などのデジタルマーケティングソリューションが一堂に集結する日本最大級の専門展です。営業・デジタルマーケティング Weekの構成展として開催され、企業におけるマーケティング活動の効率化や売上向上、新規顧客獲得に向けた最新のサービスやツールを比較検討できる絶好の場となっています。",
   "url": "https://www.japan-it.jp/sales-marketing/ja-jp/visit/web.html",
-  "source": "主催者HP（既知URL）：デジタルマーケティング EXPO",
+  "source": "主催者HP（既知URL）：IT・DX・AI総合展 営業・デジタルマーケティング Week 秋 2025 デジタルマーケティング EXPO 秋",
   "source_type": "known_url",
   "keywords": [
    "AI",
@@ -13327,11 +10585,11 @@
    "Japan IT Week"
   ],
   "confidence": 100,
-  "reason": "日本国内で開催されるIT・DX関連の展示会であり、指定された2027年4月の会期情報が正確に記載されているため。",
+  "reason": "指定された対象期間内である2027年4月7日から9日に東京ビッグサイトで開催される営業・デジタルマーケティング Weekの構成展「デジタルマーケティング EXPO」の正確な日程と会場情報がページ内に記載されているため。",
   "status": "unchanged",
   "first_seen": "2026-11-16",
   "last_updated": "2026-11-16",
-  "last_checked": "2026-12-07",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -13358,7 +10616,7 @@
   ],
   "summary": "営業DX EXPOは、日々の営業活動を効率化するSFAやCRM、営業支援システム、インサイドセールスなど様々なソリューションが一堂に集まる専門展です。リード不足や属人化といった営業現場の課題解決に向け、AI営業支援やMA・CRM高度化など、企業の営業成果に直結する最新のAI・DXソリューションが出展し、来場者との活発な商談やネットワーキングが行われる国内有数の重要イベントです。",
   "url": "https://www.japan-it.jp/sales-marketing/ja-jp/visit/sdx.html",
-  "source": "主催者HP（既知URL）：営業DX EXPO",
+  "source": "主催者HP（既知URL）：IT・DX・AI総合展 営業・デジタルマーケティング Week 秋 2025 営業DX EXPO 秋",
   "source_type": "known_url",
   "keywords": [
    "AI",
@@ -13367,11 +10625,11 @@
    "Japan IT Week"
   ],
   "confidence": 100,
-  "reason": "日本国内で2027年4月7日から9日に東京ビッグサイトで開催される営業DX EXPOの公式情報であり、AI・DX分野に関連するため抽出しました。",
+  "reason": "営業・デジタルマーケティング Weekの構成展である「営業DX EXPO」の東京春展について、2027年4月7日から9日までの開催日程が明確に記載されているため抽出しました。",
   "status": "unchanged",
   "first_seen": "2026-10-26",
   "last_updated": "2026-11-16",
-  "last_checked": "2026-12-07",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -13420,7 +10678,7 @@
   ],
   "confidence": 95,
   "reason": "『ものづくりODM/EMS展』がIT・製造受託関連として記載され、名古屋展開催期間内であるため抽出。",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -13464,7 +10722,7 @@
   ],
   "confidence": 95,
   "reason": "『製造業DX展』がDX・AI関連展示会として記載され、名古屋展開催期間と一致するため。",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -13508,7 +10766,7 @@
   ],
   "confidence": 95,
   "reason": "『製造業サイバーセキュリティ展』がセキュリティ系展示会として明示され、名古屋開催日と合致するため抽出。",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -13552,7 +10810,7 @@
   ],
   "confidence": 95,
   "reason": "『計測・検査・センサ展』がセンサ系展示会として明示され、名古屋開催日と同期間であるため抽出。",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -13596,7 +10854,7 @@
   ],
   "confidence": 95,
   "reason": "ページ内の『設計・製造ソリューション展』がIT系ソリューションとして記載されており、開催日が名古屋展（2027/04/07-09）と同一と判断したため。",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -13646,11 +10904,11 @@
    "通信"
   ],
   "confidence": 100,
-  "reason": "指定された期間内（2027-04-07〜2027-04-09）に東京ビッグサイトで開催されるJapan IT Week 春の構成展である「IoTシステム開発 EXPO」の情報が正確に掲載されているため。",
+  "reason": "Japan IT Week内のIoTシステム開発 EXPO（春展）の正確な日程、会場、カテゴリ情報をページ本文から直接取得しました。対象期間内の2027年4月開催分に合致します。",
   "status": "unchanged",
   "first_seen": "2026-11-09",
   "last_updated": "2026-11-09",
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -13688,7 +10946,7 @@
   "status": "unchanged",
   "first_seen": "2026-11-09",
   "last_updated": "2026-11-09",
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -13734,11 +10992,11 @@
    "通信"
   ],
   "confidence": 100,
-  "reason": "日本国内で開催されるJapan IT Week 春の構成展である組込み・エッジAI EXPOについて、2027年4月7日から9日までの確実な日程と会場情報が公式ページに記載されているため。",
+  "reason": "Japan IT Week内の組込み・エッジAI EXPOの2027年4月開催分についての公式情報であり、条件を満たしているため。",
   "status": "unchanged",
   "first_seen": "2026-11-09",
   "last_updated": "2026-11-09",
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -13783,11 +11041,11 @@
    "組込み"
   ],
   "confidence": 100,
-  "reason": "日本国内で開催されるJapan IT Week春展の構成展であり、対象期間内かつAIインフラ分野に合致するため。",
+  "reason": "日本国内で開催されるJapan IT Week春展の構成展であり、対象期間内の確実な日程が記載されているため。",
   "status": "unchanged",
   "first_seen": "2026-11-09",
   "last_updated": "2026-11-09",
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -13834,13 +11092,60 @@
   "status": "unchanged",
   "first_seen": "2026-11-25",
   "last_updated": "2026-11-25",
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
   "history": [
    {
     "date": "2026-11-25",
+    "change": "新規検出（主催者HP（既知URL）：第10回 AI・人工知能 EXPO【春】）"
+   }
+  ]
+ },
+ {
+  "id": "evt_06a2e26f",
+  "event_name": "AI・人工知能EXPO - 春展",
+  "parent_event_name": "AI・人工知能EXPO",
+  "sub_event_name": "春展",
+  "start_date": "2027-04-21",
+  "end_date": "2027-04-23",
+  "date_status": "fixed",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "AI・人工知能EXPO春展は、次世代テクノロジーが集結するNexTech Week内で開催される日本最大級のAI専門展示会です。幅広いAI製品やサービスとの出会いを提供し、生成AIからデータインフラ、導入コンサルティングまで企業の課題解決に直結する商談やセミナーを多数展開します。",
+  "url": "https://www.nextech-week.jp/hub/ja-jp/about/ai.html",
+  "source": "主催者HP（既知URL）：第10回 AI・人工知能 EXPO【春】",
+  "source_type": "known_url",
+  "keywords": [
+   "ネットワーク",
+   "生成AI",
+   "AI",
+   "人工知能",
+   "DX",
+   "クラウド",
+   "エッジ",
+   "セキュリティ",
+   "放送",
+   "NexTech Week",
+   "テクノロジー"
+  ],
+  "confidence": 95,
+  "reason": "対象期間内に開催されるAI・人工知能EXPOの春展に関する具体的な日程と会場が明記されているため。／要確認：重複疑い：evt_7af361a6「AI・人工知能EXPO - 春」",
+  "status": "needs_review",
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "2027",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-12-21",
     "change": "新規検出（主催者HP（既知URL）：第10回 AI・人工知能 EXPO【春】）"
    }
   ]
@@ -13872,7 +11177,7 @@
   "status": "unchanged",
   "first_seen": "2026-11-25",
   "last_updated": "2026-11-25",
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -13902,15 +11207,20 @@
   "source": "主催者HP（既知URL）：Nextech Week 【春】",
   "source_type": "known_url",
   "keywords": [
+   "5G",
    "AI",
    "DX",
    "IT",
+   "IoT",
    "NexTech Week",
    "エッジ",
    "クラウド",
    "セキュリティ",
+   "センサ",
    "テクノロジー",
+   "ドローン",
    "ロボット",
+   "ローカル5G",
    "人工知能",
    "放送",
    "生成AI",
@@ -13918,11 +11228,11 @@
    "自治体"
   ],
   "confidence": 100,
-  "reason": "公式サイトの記述に基づき、2027年4月21日～23日に東京ビッグサイトで開催されることが確実であるため。",
+  "reason": "公式ウェブサイトに2027年4月21日〜23日開催の「AI時代の人材・組織改革EXPO」として明確に記載されているため。",
   "status": "unchanged",
   "first_seen": "2026-11-02",
   "last_updated": "2026-11-02",
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -13941,6 +11251,18 @@
    },
    {
     "date": "2026-11-25",
+    "change": "統合：evt_817d392d「NexTech Week - AI時代の人材・組織改革EXPO」を統合"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：フィジカルAI EXPO）"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "更新：日程確定、開始日：（なし）→2027-04-21、終了日：（なし）→2027-04-23、会場：（なし）→東京ビッグサイト"
+   },
+   {
+    "date": "2026-12-21",
     "change": "統合：evt_817d392d「NexTech Week - AI時代の人材・組織改革EXPO」を統合"
    }
   ]
@@ -13962,27 +11284,32 @@
   ],
   "summary": "NexTech Week 2027 春の構成展である「XR産業活用展」は、XRの導入・実装を本気で進める企業のための専門展です。最新のVR、AR、MRソリューションを比較し、具体的な商談・相談を行うことができます。製造業、建設業、エンターテインメントなどあらゆる産業におけるXR技術の活用法を提示します。",
   "url": "https://www.nextech-week.jp/spring/ja-jp.html",
-  "source": "主催者HP（既知URL）：第4回 XR総合展【夏】",
+  "source": "主催者HP（既知URL）：Nextech Week 【春】",
   "source_type": "known_url",
   "keywords": [
+   "5G",
    "AI",
    "DX",
    "IT",
+   "IoT",
    "NexTech Week",
    "エッジ",
+   "センサ",
    "テクノロジー",
+   "ドローン",
    "ロボット",
+   "ローカル5G",
    "人工知能",
    "放送",
    "生成AI",
    "自治体"
   ],
   "confidence": 100,
-  "reason": "指定されたページ内に2027年4月21日から4月23日まで東京ビッグサイトで開催されるXR産業活用展の正確な日程と詳細情報が記載されているため。",
+  "reason": "公式ウェブサイトに2027年4月21日〜23日開催の「XR産業活用展」として明確に記載されているため。",
   "status": "unchanged",
   "first_seen": "2026-11-02",
   "last_updated": "2026-11-02",
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -13990,6 +11317,18 @@
    {
     "date": "2026-11-02",
     "change": "新規検出（主催者HP（既知URL）：Nextech Week 【春】）"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：フィジカルAI EXPO）"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "更新：日程確定、開始日：（なし）→2027-04-21、終了日：（なし）→2027-04-23、会場：（なし）→東京ビッグサイト"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "統合：evt_53adccab「NexTech Week - XR産業活用展」を統合"
    }
   ]
  },
@@ -14009,70 +11348,7 @@
   ],
   "summary": "NexTech Week 2027 春の構成展である「ヒューマノイドロボットEXPO」は、ヒューマノイドロボットの導入・実装を本気で進める企業のための専門展です。最新モデルや関連技術を比較検討でき、具体的な商談や相談を行うことができます。人手不足の解消や新たな労働力の確保に向けた次世代ロボット技術が一堂に会します。",
   "url": "https://www.nextech-week.jp/spring/ja-jp.html",
-  "source": "主催者HP（既知URL）：ヒューマノイドロボット EXPO",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "DX",
-   "IT",
-   "NexTech Week",
-   "エッジ",
-   "クラウド",
-   "セキュリティ",
-   "テクノロジー",
-   "ロボット",
-   "人工知能",
-   "放送",
-   "生成AI",
-   "自動運転",
-   "自治体"
-  ],
-  "confidence": 100,
-  "reason": "ページ本文に『ヒューマノイドロボットEXPO』の名称、開催日（2027/4/21-4/23）、会場（東京ビッグサイト）が明記されており、ロボット関連展示会としてカテゴリに合致するため",
-  "status": "unchanged",
-  "first_seen": "2026-11-02",
-  "last_updated": "2026-11-02",
-  "last_checked": "2026-12-14",
-  "year": "2027",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-11-02",
-    "change": "新規検出（主催者HP（既知URL）：Nextech Week 【春】）"
-   },
-   {
-    "date": "2026-11-25",
-    "change": "新規検出（主催者HP（既知URL）：量子コンピューティング EXPO）"
-   },
-   {
-    "date": "2026-11-25",
-    "change": "更新：日程確定、開始日：（なし）→2027-04-21、終了日：（なし）→2027-04-23、会場：（なし）→東京ビッグサイト"
-   },
-   {
-    "date": "2026-11-25",
-    "change": "統合：evt_ad995ab9「NexTech Week - ヒューマノイドロボットEXPO」を統合"
-   }
-  ]
- },
- {
-  "id": "evt_90fdf980",
-  "event_name": "NexTech Week 2027 春 - フィジカルAI EXPO",
-  "parent_event_name": "NexTech Week 2027 春",
-  "sub_event_name": "フィジカルAI EXPO",
-  "start_date": "2027-04-21",
-  "end_date": "2027-04-23",
-  "date_status": "fixed",
-  "venue": "東京ビッグサイト",
-  "prefecture": "東京都",
-  "region": "関東",
-  "categories": [
-   "AI・DX",
-   "IoT・センサ"
-  ],
-  "summary": "NexTech Week 2027 春の構成展である「フィジカルAI EXPO」は、現場へのAI実装を本気で進める企業のための専門展です。現場を「見て、学び、考え、動かす」ための最先端ソリューションが集結し、出展企業と具体的な商談・相談が可能です。リアルな現場におけるAI活用の可能性を大きく広げる展示会です。",
-  "url": "https://www.nextech-week.jp/spring/ja-jp.html",
-  "source": "主催者HP（既知URL）：フィジカルAI EXPO",
+  "source": "主催者HP（既知URL）：Nextech Week 【春】",
   "source_type": "known_url",
   "keywords": [
    "5G",
@@ -14096,11 +11372,91 @@
    "自治体"
   ],
   "confidence": 100,
-  "reason": "ページ本文にイベント名、開催期間（2027/4/21-23）、会場（東京ビッグサイト）が明記されており、対象カテゴリに該当する内容が多数記載されているため",
+  "reason": "公式ウェブサイトに2027年4月21日〜23日開催の「ヒューマノイドロボットEXPO」として明確に記載されているため。",
   "status": "unchanged",
   "first_seen": "2026-11-02",
   "last_updated": "2026-11-02",
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-21",
+  "year": "2027",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-11-02",
+    "change": "新規検出（主催者HP（既知URL）：Nextech Week 【春】）"
+   },
+   {
+    "date": "2026-11-25",
+    "change": "新規検出（主催者HP（既知URL）：量子コンピューティング EXPO）"
+   },
+   {
+    "date": "2026-11-25",
+    "change": "更新：日程確定、開始日：（なし）→2027-04-21、終了日：（なし）→2027-04-23、会場：（なし）→東京ビッグサイト"
+   },
+   {
+    "date": "2026-11-25",
+    "change": "統合：evt_ad995ab9「NexTech Week - ヒューマノイドロボットEXPO」を統合"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：フィジカルAI EXPO）"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "更新：日程確定、開始日：（なし）→2027-04-21、終了日：（なし）→2027-04-23、会場：（なし）→東京ビッグサイト"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "統合：evt_ad995ab9「NexTech Week - ヒューマノイドロボットEXPO」を統合"
+   }
+  ]
+ },
+ {
+  "id": "evt_90fdf980",
+  "event_name": "NexTech Week 2027 春 - フィジカルAI EXPO",
+  "parent_event_name": "NexTech Week 2027 春",
+  "sub_event_name": "フィジカルAI EXPO",
+  "start_date": "2027-04-21",
+  "end_date": "2027-04-23",
+  "date_status": "fixed",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "AI・DX",
+   "IoT・センサ"
+  ],
+  "summary": "NexTech Week 2027 春の構成展である「フィジカルAI EXPO」は、現場へのAI実装を本気で進める企業のための専門展です。現場を「見て、学び、考え、動かす」ための最先端ソリューションが集結し、出展企業と具体的な商談・相談が可能です。リアルな現場におけるAI活用の可能性を大きく広げる展示会です。",
+  "url": "https://www.nextech-week.jp/spring/ja-jp.html",
+  "source": "主催者HP（既知URL）：Nextech Week 【春】",
+  "source_type": "known_url",
+  "keywords": [
+   "5G",
+   "AI",
+   "DX",
+   "IT",
+   "IoT",
+   "NexTech Week",
+   "エッジ",
+   "クラウド",
+   "セキュリティ",
+   "センサ",
+   "テクノロジー",
+   "ドローン",
+   "ロボット",
+   "ローカル5G",
+   "人工知能",
+   "放送",
+   "生成AI",
+   "自動運転",
+   "自治体"
+  ],
+  "confidence": 100,
+  "reason": "公式ウェブサイトに2027年4月21日〜23日開催の「フィジカルAI EXPO」として明確に記載されているため。",
+  "status": "unchanged",
+  "first_seen": "2026-11-02",
+  "last_updated": "2026-11-02",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -14139,11 +11495,11 @@
   "prefecture": "東京都",
   "region": "関東",
   "categories": [
-   "その他IT"
+   "AI・DX"
   ],
   "summary": "NexTech Week 2027 春の構成展である「量子コンピューティング EXPO」は、量子技術の導入や研究活用を本気で進める企業のための専門展です。最先端の量子コンピューティング関連技術やサービスを比較し、具体的な商談や相談を行うことが可能です。次世代の計算科学技術を活用した未来のビジネス創出を促進します。",
   "url": "https://www.nextech-week.jp/spring/ja-jp.html",
-  "source": "主催者HP（既知URL）：量子コンピューティング EXPO",
+  "source": "主催者HP（既知URL）：Nextech Week 【春】",
   "source_type": "known_url",
   "keywords": [
    "AI",
@@ -14159,11 +11515,11 @@
    "自動運転"
   ],
   "confidence": 100,
-  "reason": "開催日程・会場が本文に明示されているため高い確信度",
+  "reason": "公式ウェブサイトに2027年4月21日〜23日開催の「量子コンピューティング EXPO」として明確に記載されているため。",
   "status": "unchanged",
   "first_seen": "2026-11-02",
   "last_updated": "2026-11-02",
-  "last_checked": "2026-11-25",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -14209,11 +11565,11 @@
    "自動運転"
   ],
   "confidence": 100,
-  "reason": "ページ内に2027年4月21日から23日に東京ビッグサイトで開催予定の春展の会期が明記されているため。",
+  "reason": "日本国内での開催で、対象期間内（2027年4月21日〜23日）に東京ビッグサイトで実施されることが明確に記載されているため。",
   "status": "unchanged",
   "first_seen": "2026-11-02",
   "last_updated": "2026-11-02",
-  "last_checked": "2026-11-25",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -14509,7 +11865,7 @@
   ],
   "confidence": 95,
   "reason": "Photonixの大阪展が2027年5月12日〜14日にインテックス大阪で開催されることが明記されており、対象期間および条件に合致するため。",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -14520,6 +11876,420 @@
    {
     "date": "2026-12-14",
     "change": "新規検出（主催者HP（既知URL）：Photonix（光・レーザー技術展））"
+   }
+  ]
+ },
+ {
+  "id": "evt_bbbbbf2b",
+  "event_name": "[大阪] ファクトリーイノベーション Week - [大阪] スマート工場 EXPO",
+  "parent_event_name": "[大阪] ファクトリーイノベーション Week",
+  "sub_event_name": "[大阪] スマート工場 EXPO",
+  "start_date": "2027-05-12",
+  "end_date": "2027-05-14",
+  "date_status": "fixed",
+  "venue": "インテックス大阪",
+  "prefecture": "大阪府",
+  "region": "近畿",
+  "categories": [
+   "AI・DX",
+   "IoT・センサ",
+   "ドローン・ロボット"
+  ],
+  "summary": "スマート工場実現のための最新技術が一堂に出展する展示会。IoTやAIを活用した遠隔監視、予兆保全、見える化ソリューションをはじめ、デジタルツインやFA・ロボット、生産管理システムなどが集結し、製造業の生産効率化やDXを強力に推進するための商談・情報交換の場となります。",
+  "url": "https://www.fiweek.jp/osaka/ja-jp/about/sfe.html",
+  "source": "主催者HP（既知URL）：第1回 [関西] スマート工場 EXPO",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "IT",
+   "IoT",
+   "ロボット",
+   "生成AI"
+  ],
+  "confidence": 100,
+  "reason": "ファクトリーイノベーション Week内で同時開催されるロボデックスの大阪展に関する情報を公式ページより抽出しました。",
+  "status": "new",
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "2027",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：第1回 [関西] スマート工場 EXPO）"
+   }
+  ]
+ },
+ {
+  "id": "evt_150499b2",
+  "event_name": "オフィス防災 EXPO",
+  "parent_event_name": "オフィス防災 EXPO",
+  "sub_event_name": "",
+  "start_date": "2027-05-12",
+  "end_date": "2027-05-14",
+  "date_status": "fixed",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "無線・通信",
+   "AI・DX"
+  ],
+  "summary": "オフィス防災EXPOは、災害対策ツールや備蓄品、非常用通信、防災DXなどオフィスの防災に特化した専門展示会です。無線機や衛星電話などの非常用通信機器や、安否確認サービス、災害情報共有システムなどの防災DX製品が多数出展され、総務や防災担当者が企業のBCP対策を効率的に見直すための絶好の場となっています。",
+  "url": "https://www.office-expo.jp/hub/ja-jp/about/bousai.html",
+  "source": "主催者HP（既知URL）：オフィス防災EXPO 大阪",
+  "source_type": "known_url",
+  "keywords": [
+   "無線",
+   "通信",
+   "AI",
+   "DX",
+   "IT"
+  ],
+  "confidence": 95,
+  "reason": "日本国内で開催されるオフィス防災に特化した展示会であり、非常用通信や防災DXといった対象分野を含んでいるため。",
+  "status": "new",
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "2027",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：オフィス防災EXPO 大阪）"
+   }
+  ]
+ },
+ {
+  "id": "evt_06a4c5c1",
+  "event_name": "ファクトリーイノベーション Week [秋] - スマート工場 EXPO [秋]",
+  "parent_event_name": "ファクトリーイノベーション Week [秋]",
+  "sub_event_name": "スマート工場 EXPO [秋]",
+  "start_date": "2027-05-12",
+  "end_date": "2027-05-14",
+  "date_status": "fixed",
+  "venue": "インテックス大阪",
+  "prefecture": "千葉県",
+  "region": "関東",
+  "categories": [
+   "AI・DX",
+   "IoT・センサ",
+   "ドローン・ロボット"
+  ],
+  "summary": "幕張メッセにて開催されるファクトリーイノベーション Week [秋]を構成するスマート工場 EXPO [秋]。DXや予兆保全、遠隔監視などによる生産効率化のための専門展示会であり、生成AIやフィジカルAI、生産管理システム、ロボット、IoTソリューションなど最先端の技術やサービスが一堂に集結します。製造業のデジタル化やスマート工場化を推進する絶好の商談・情報収集の場となります。",
+  "url": "https://www.fiweek.jp/autumn/ja-jp.html",
+  "source": "主催者HP（既知URL）：ファクトリーイノベーションWeek【秋】2026",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "IT",
+   "IoT",
+   "センサ",
+   "ロボット",
+   "生成AI"
+  ],
+  "confidence": 95,
+  "reason": "ファクトリーイノベーション Weekの大阪展（5月開催）の構成展として公式サイトに記載されているため。",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-12-21",
+  "year": "2027",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "新規検出（主催者HP（既知URL）：ファクトリーイノベーションWeek【秋】2026）"
+   },
+   {
+    "date": "2026-10-28",
+    "change": "要確認の理由がなくなったため自動で解除"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "更新：日程確定、開始日：（なし）→2027-05-12、終了日：（なし）→2027-05-14、会場：幕張メッセ→インテックス大阪"
+   }
+  ]
+ },
+ {
+  "id": "evt_a2135021",
+  "event_name": "ファクトリーイノベーション Week [秋] - ロボデックス [秋]",
+  "parent_event_name": "ファクトリーイノベーション Week [秋]",
+  "sub_event_name": "ロボデックス [秋]",
+  "start_date": "2027-05-12",
+  "end_date": "2027-05-14",
+  "date_status": "fixed",
+  "venue": "インテックス大阪",
+  "prefecture": "千葉県",
+  "region": "関東",
+  "categories": [
+   "AI・DX",
+   "ドローン・ロボット"
+  ],
+  "summary": "幕張メッセで開催されるファクトリーイノベーション Week [秋]の構成展であるロボデックス [秋]。製造・搬送現場における自動化・省人化をテーマにした専門展示会であり、産業用ロボット、AGV・AMR、人型ロボット、フィジカルAI、マシンビジョンなど最先端のロボティクス技術や自動化ソリューションが出展されます。人手不足に悩む製造業の現場力強化に大きく貢献する重要な展示会です。",
+  "url": "https://www.fiweek.jp/autumn/ja-jp.html",
+  "source": "主催者HP（既知URL）：ファクトリーイノベーションWeek【秋】2026",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "IT",
+   "IoT",
+   "センサ",
+   "ロボット",
+   "生成AI"
+  ],
+  "confidence": 100,
+  "reason": "ファクトリーイノベーション Week大阪展の構成展として日程および会場情報が明確に示されているため。",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-12-21",
+  "year": "2027",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "新規検出（主催者HP（既知URL）：ファクトリーイノベーションWeek【秋】2026）"
+   },
+   {
+    "date": "2026-10-28",
+    "change": "要確認の理由がなくなったため自動で解除"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "更新：日程確定、開始日：（なし）→2027-05-12、終了日：（なし）→2027-05-14、会場：幕張メッセ→インテックス大阪"
+   }
+  ]
+ },
+ {
+  "id": "evt_2543a0df",
+  "event_name": "ファクトリーイノベーション Week [秋] - 製造業カーボンニュートラル展 [秋]",
+  "parent_event_name": "ファクトリーイノベーション Week [秋]",
+  "sub_event_name": "製造業カーボンニュートラル展 [秋]",
+  "start_date": "2027-05-12",
+  "end_date": "2027-05-14",
+  "date_status": "fixed",
+  "venue": "インテックス大阪",
+  "prefecture": "千葉県",
+  "region": "関東",
+  "categories": [
+   "IoT・センサ"
+  ],
+  "summary": "製造業向けカーボンニュートラルに関する専門展示会。CO2削減、エネルギー最適化、省エネによる脱炭素経営のためのFEMSやCO2・エネルギー見える化、再生可能エネルギー、省エネ機器などの最新製品や技術が一堂に会する。工場の省エネや脱炭素化の課題解決に向けた製品・ソリューションの比較検討や、業界の最新動向を収集できる場として関係者の注目を集めている。",
+  "url": "https://www.fiweek.jp/autumn/ja-jp/about/gfe.html",
+  "source": "主催者HP（既知URL）：第1回 [関西] スマート工場 EXPO",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "IT",
+   "IoT",
+   "センサ",
+   "ロボット",
+   "生成AI"
+  ],
+  "confidence": 100,
+  "reason": "ファクトリーイノベーション Weekの構成展である製造業カーボンニュートラル展（大阪）の開催情報を公式ページより抽出しました。",
+  "status": "new",
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "2027",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：製造業カーボンニュートラル展【秋】2026）"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "更新：日程確定、開始日：（なし）→2027-05-12、終了日：（なし）→2027-05-14、会場：幕張メッセ→インテックス大阪"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "要確認の理由がなくなったため自動で解除"
+   }
+  ]
+ },
+ {
+  "id": "evt_26d99d17",
+  "event_name": "ファクトリーイノベーション Week 大阪 - 工場 安全・環境改善 EXPO",
+  "parent_event_name": "ファクトリーイノベーション Week 大阪",
+  "sub_event_name": "工場 安全・環境改善 EXPO",
+  "start_date": "2027-05-12",
+  "end_date": "2027-05-14",
+  "date_status": "fixed",
+  "venue": "インテックス大阪",
+  "prefecture": "大阪府",
+  "region": "近畿",
+  "categories": [
+   "IoT・センサ"
+  ],
+  "summary": "労災防止と作業環境改善による安全で働きやすい工場づくりのための工場 安全・環境改善 EXPO。ヘルメットなどの安全対策製品からシーリングファン、重量サポート機器などの環境改善製品まで幅広く出展され、安全・快適な労働環境の構築を支援する日本国内の専門展示会です。",
+  "url": "https://www.fiweek.jp/osaka/ja-jp/about/robo.html",
+  "source": "主催者HP（既知URL）：第1回 [関西] スマート工場 EXPO",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "IT",
+   "IoT",
+   "センサ",
+   "ロボット",
+   "生成AI"
+  ],
+  "confidence": 100,
+  "reason": "ファクトリーイノベーション Week内で新規開催される工場 安全・環境改善 EXPO（大阪展）の情報を公式ページより抽出しました。",
+  "status": "new",
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "2027",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：第1回 [関西] ロボデックス）"
+   }
+  ]
+ },
+ {
+  "id": "evt_55cef4f5",
+  "event_name": "ファクトリーイノベーション Week 大阪 - 製造業 人手不足対策 EXPO",
+  "parent_event_name": "ファクトリーイノベーション Week 大阪",
+  "sub_event_name": "製造業 人手不足対策 EXPO",
+  "start_date": "2027-05-12",
+  "end_date": "2027-05-14",
+  "date_status": "fixed",
+  "venue": "インテックス大阪",
+  "prefecture": "大阪府",
+  "region": "近畿",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "「人」に焦点を当てた人手不足解消と人材定着のための製造業 人手不足対策 EXPO。人材の採用、教育、管理に関わる各種サービス、HRテック、教育・研修ソリューションなどが出展し、製造現場の人手不足という深刻な課題解決に貢献する最新のサービスやシステムを提案します。",
+  "url": "https://www.fiweek.jp/osaka/ja-jp/about/robo.html",
+  "source": "主催者HP（既知URL）：第1回 [関西] スマート工場 EXPO",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "IT",
+   "IoT",
+   "センサ",
+   "ロボット",
+   "生成AI"
+  ],
+  "confidence": 100,
+  "reason": "ファクトリーイノベーション Weekの構成展である製造業 人手不足対策 EXPOの大阪開催情報を公式ページより抽出しました。",
+  "status": "new",
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "2027",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：第1回 [関西] ロボデックス）"
+   }
+  ]
+ },
+ {
+  "id": "evt_31102a1b",
+  "event_name": "働き方改革 EXPO - バックオフィスAIエージェントEXPO",
+  "parent_event_name": "働き方改革 EXPO",
+  "sub_event_name": "バックオフィスAIエージェントEXPO",
+  "start_date": "2027-05-12",
+  "end_date": "2027-05-14",
+  "date_status": "fixed",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "働き方改革 EXPOの構成展として開催されるバックオフィスAIエージェントEXPOは、生成AIや業務支援AIソリューションを中心に、バックオフィス業務の効率化や自動化を支援する製品・サービスを展示するイベントです。AIエージェントやチャットボット、RPAなどの最新技術を活用したソリューションが一堂に集まり、DX推進担当者やIT部門の関係者にとって有益な情報収集の場となります。",
+  "url": "https://www.office-expo.jp/hub/ja-jp/about/ws.html",
+  "source": "主催者HP（既知URL）：バックオフィスAIエージェント EXPO【東京】",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "IT",
+   "クラウド",
+   "テクノロジー",
+   "ネットワーク",
+   "生成AI"
+  ],
+  "confidence": 100,
+  "reason": "日本国内（東京ビッグサイト）で2027年5月12日から14日に開催されるAI関連の展示会であることがページ内の記載から明確に確認できるため。",
+  "status": "updated",
+  "first_seen": "2026-11-25",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "2027",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-11-25",
+    "change": "新規検出（主催者HP（既知URL）：第24回 総務・人事・経理 Week 働き方改革 EXPO 2025［秋］）"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "更新：日程確定、開始日：（なし）→2027-05-12、終了日：（なし）→2027-05-14、会場：（なし）→東京ビッグサイト"
+   }
+  ]
+ },
+ {
+  "id": "evt_bc75c8ca",
+  "event_name": "法務・コンプライアンス EXPO - 法務DX・リーガルテック",
+  "parent_event_name": "法務・コンプライアンス EXPO",
+  "sub_event_name": "法務DX・リーガルテック",
+  "start_date": "2027-05-12",
+  "end_date": "2027-05-14",
+  "date_status": "fixed",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "法務・コンプライアンス分野に特化した専門展示会であり、企業の業務効率化やデジタルトランスフォーメーションを促進する最新のリーガルテック、電子契約サービス、契約書管理システムなどが一堂に集結します。法務部門やDX推進担当者が直接出展社と商談を行い、自社に最適なツールやソリューションを比較検討できる絶好の機会となっています。",
+  "url": "https://www.office-expo.jp/hub/ja-jp/about/legal.html",
+  "source": "主催者HP（既知URL）：第24回 総務・人事・経理 Week 法務・コンプライアンス EXPO",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "IT"
+  ],
+  "confidence": 90,
+  "reason": "法務・コンプライアンスEXPO内の構成要素として法務DX・リーガルテックが含まれており、指定された期間内である2027年5月の東京開催情報に合致しているため。",
+  "status": "new",
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "2027",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：第24回 総務・人事・経理 Week 法務・コンプライアンス EXPO）"
    }
   ]
  },
@@ -14548,7 +12318,7 @@
   ],
   "confidence": 90,
   "reason": "指定された期間内の日本国内での開催であり、公式サイトに基づく正確な日程と会場情報が確認できるため。",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -14559,6 +12329,131 @@
    {
     "date": "2026-12-14",
     "change": "新規検出（主催者HP（既知URL）：第1回 猛暑テック -猛暑対策テクノロジー展-）"
+   }
+  ]
+ },
+ {
+  "id": "evt_2a3cdf1b",
+  "event_name": "総務・人事・経理Week - 働き方改革 EXPO",
+  "parent_event_name": "総務・人事・経理Week",
+  "sub_event_name": "働き方改革 EXPO",
+  "start_date": "2027-05-12",
+  "end_date": "2027-05-14",
+  "date_status": "fixed",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "総務・人事・経理Weekを構成する働き方改革 EXPOは、企業の生産性向上やオフィス業務のDXを支援する製品やサービスが集まる専門展です。テレワーク支援ツールや業務効率化システムなど、多様な働き方を実現するための最新ソリューションが一堂に会し、企業の労働環境改善や働き方改革の推進を強くサポートします。",
+  "url": "https://www.office-expo.jp/hub/ja-jp.html",
+  "source": "主催者HP（既知URL）：第24回 総務・人事・経理 Week 働き方改革 EXPO 2025［秋］",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "IT",
+   "クラウド",
+   "テクノロジー",
+   "ネットワーク",
+   "生成AI"
+  ],
+  "confidence": 100,
+  "reason": "指定された対象期間内（2027年5月12日〜14日）に東京ビッグサイトで開催されることが明記されているため。",
+  "status": "new",
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "2027",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：第24回 総務・人事・経理 Week PR EXPO）"
+   }
+  ]
+ },
+ {
+  "id": "evt_9a1e2713",
+  "event_name": "総務・人事・経理Week【東京】 - 会計・財務 EXPO",
+  "parent_event_name": "総務・人事・経理Week【東京】",
+  "sub_event_name": "会計・財務 EXPO",
+  "start_date": "2027-05-12",
+  "end_date": "2027-05-14",
+  "date_status": "fixed",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "総務・人事・経理Week【東京】内の会計・財務 EXPOは、経理DXの推進や法改正対応、業務効率化を目的とした専門展示会です。経理向けシステムや請求書管理システムなどのITソリューションが一堂に会し、経理・財務部門やIT・DX推進担当者が課題解決のための情報収集や比較検討を行う場となります。",
+  "url": "https://www.office-expo.jp/tokyo/ja-jp.html",
+  "source": "主催者HP（既知URL）：総務・人事・経理Week【東京】2026（構成展：HR EXPO、働き方改革EXPO 等）",
+  "source_type": "known_url",
+  "keywords": [
+   "ネットワーク",
+   "AI",
+   "DX",
+   "IT",
+   "テクノロジー"
+  ],
+  "confidence": 100,
+  "reason": "総務・人事・経理Week【東京】の構成展であり、経理向けシステムや請求書管理システムなどのIT関連の出展製品が対象となっているため。",
+  "status": "new",
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "2027",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：総務・人事・経理Week【東京】2026（構成展：HR EXPO、働き方改革EXPO 等））"
+   }
+  ]
+ },
+ {
+  "id": "evt_2313fc30",
+  "event_name": "総務・人事・経理Week【東京】 - 法務・コンプライアンス EXPO",
+  "parent_event_name": "総務・人事・経理Week【東京】",
+  "sub_event_name": "法務・コンプライアンス EXPO",
+  "start_date": "2027-05-12",
+  "end_date": "2027-05-14",
+  "date_status": "fixed",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "総務・人事・経理Week【東京】の法務・コンプライアンス EXPOは、契約管理の効率化や法改正への対応、ガバナンス強化を支援する専門展です。法務DXや契約管理システムなどの先端ITソリューションが集結し、法務担当者や経営層に向けて企業のコンプライアンス強化に直結するサービスを発信します。",
+  "url": "https://www.office-expo.jp/tokyo/ja-jp.html",
+  "source": "主催者HP（既知URL）：総務・人事・経理Week【東京】2026（構成展：HR EXPO、働き方改革EXPO 等）",
+  "source_type": "known_url",
+  "keywords": [
+   "ネットワーク",
+   "AI",
+   "DX",
+   "IT",
+   "テクノロジー"
+  ],
+  "confidence": 100,
+  "reason": "総務・人事・経理Week【東京】の構成展であり、法務DXや契約管理システム等のIT・DXに関連する製品が出展されるため。",
+  "status": "new",
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "2027",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：総務・人事・経理Week【東京】2026（構成展：HR EXPO、働き方改革EXPO 等））"
    }
   ]
  },
@@ -14647,7 +12542,7 @@
   ],
   "confidence": 90,
   "reason": "ページに記載された2027年5月20・21日の福岡開催情報を抽出。対象期間内でありIT関連と推測されるが詳細不明のため信頼度70%。",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -14658,6 +12553,73 @@
    {
     "date": "2026-12-14",
     "change": "新規検出（主催者HP（既知URL）：第6回地域×Tech東北）"
+   }
+  ]
+ },
+ {
+  "id": "evt_598f8de4",
+  "event_name": "クリニックEXPO - 大阪展",
+  "parent_event_name": "クリニックEXPO",
+  "sub_event_name": "大阪展",
+  "start_date": "2027-05-26",
+  "end_date": "2027-05-28",
+  "date_status": "fixed",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "クリニックEXPOは、診療所・クリニックの院長や医師とITシステム、電子カルテ、医療ロボット等を提供する企業を結ぶ専門展示会。2026年に開催予定の大阪展は、医療DXやデジタルヘルス領域の最新ソリューションを紹介し、導入検討段階のリード獲得を支援することを目的としている。",
+  "url": "https://www.medical-jpn.jp/hub/ja-jp/lp/cli.html?co=tokyo_fv",
+  "source": "主催者HP（既知URL）：メディカル ジャパン（医療・介護・薬局 Week）",
+  "source_type": "known_url",
+  "keywords": [
+   "DX",
+   "ICT",
+   "IT",
+   "クラウド",
+   "セキュリティ",
+   "テクノロジー",
+   "ネットワーク",
+   "ロボット",
+   "情報セキュリティ",
+   "自治体",
+   "通信"
+  ],
+  "confidence": 95,
+  "reason": "電子カルテや情報セキュリティ、ロボットなどのITシステム・機器が含まれており、指定された開催期間に合致するため。",
+  "status": "updated",
+  "first_seen": "2026-10-26",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "2027",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-26",
+    "change": "新規検出（主催者HP（既知URL）：クリニックEXPO）"
+   },
+   {
+    "date": "2026-11-16",
+    "change": "要確認の理由がなくなったため自動で解除"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "更新：日程確定、開始日：（なし）→2027-05-26、終了日：（なし）→2027-05-28、会場：（なし）→東京ビッグサイト"
+   },
+   {
+    "date": "2026-11-23",
+    "change": "新規検出（主催者HP（既知URL）：第8回 メディカルジャパン 東京 (医療・介護・薬局 Week 東京) クリニック EXPO）"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "更新：日程確定、開始日：（なし）→2027-05-26、終了日：（なし）→2027-05-28、会場：（なし）→東京ビッグサイト"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "統合：evt_ff972ef5「クリニックEXPO」を統合"
    }
   ]
  },
@@ -14690,7 +12652,7 @@
   ],
   "confidence": 95,
   "reason": "ページ内の開催概要に2027年東京展（5月26日～28日）と会場が記載されており、IT・AI・DX関連の出展対象が明示されているため",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -14705,6 +12667,109 @@
    {
     "date": "2026-12-14",
     "change": "要確認の理由がなくなったため自動で解除"
+   }
+  ]
+ },
+ {
+  "id": "evt_68272e7e",
+  "event_name": "メディカル ジャパン",
+  "parent_event_name": "メディカル ジャパン",
+  "sub_event_name": "",
+  "start_date": "2027-05-26",
+  "end_date": "2027-05-28",
+  "date_status": "fixed",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "クリニックEXPOは、クリニック・診療所の院長や医師と、ITシステム、予約・問診システム、自動精算機、電子カルテ等を提供する企業をつなぐ専門展示会です。医療DXの推進やクリニックの経営改善に向けた高品質な商談機会を創出します。東京および大阪で開催され、多くの医療従事者が最新のソリューションを求めて来場します。",
+  "url": "https://www.medical-jpn.jp/hub/ja-jp/lp/cli.html",
+  "source": "主催者HP（既知URL）：第8回 メディカルジャパン 東京 (医療・介護・薬局 Week 東京) 第8回 病院 EXPO 東京",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "IT",
+   "クラウド",
+   "セキュリティ",
+   "ロボット",
+   "映像",
+   "無線",
+   "生成AI",
+   "自治体",
+   "通信"
+  ],
+  "confidence": 95,
+  "reason": "指定された開催期間内（2027年5月26日～28日）に日本国内（東京ビッグサイト）で開催される医療ITやDXに関連する病院向け展示会であるため。",
+  "status": "updated",
+  "first_seen": "2026-10-26",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "2027",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-26",
+    "change": "新規検出（主催者HP（既知URL）：第8回 メディカルジャパン 東京 (医療・介護・薬局 Week 東京) クリニック EXPO）"
+   },
+   {
+    "date": "2026-11-02",
+    "change": "要確認の理由がなくなったため自動で解除"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "更新：日程確定、開始日：（なし）→2027-05-26、終了日：（なし）→2027-05-28"
+   }
+  ]
+ },
+ {
+  "id": "evt_e0ffaed6",
+  "event_name": "介護・福祉EXPO",
+  "parent_event_name": "介護・福祉EXPO",
+  "sub_event_name": "",
+  "start_date": "2027-05-26",
+  "end_date": "2027-05-28",
+  "date_status": "fixed",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "IoT・センサ"
+  ],
+  "summary": "介護・福祉EXPOは、介護事業者の施設長や医療法人の介護部門長など事業運営を担う意思決定層と、介護ICT、見守り、記録・業務効率化などのソリューション提供企業をつなぐ専門展示会です。現場の課題解決やDX推進、人材・経営支援に直結する実践的な商談機会を創出します。",
+  "url": "https://www.medical-jpn.jp/hub/ja-jp/lp/ns.html",
+  "source": "主催者HP（既知URL）：メディカル ジャパン（医療・介護・薬局 Week）",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "ICT",
+   "IT",
+   "クラウド",
+   "セキュリティ",
+   "テクノロジー",
+   "ネットワーク",
+   "ロボット",
+   "情報セキュリティ",
+   "自治体",
+   "通信"
+  ],
+  "confidence": 95,
+  "reason": "介護ICTや見守りシステム、介護ロボットなどの出展対象が含まれており、指定された開催期間に合致するため。",
+  "status": "new",
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "2027",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：第8回 メディカルジャパン 東京 (医療・介護・薬局 Week 東京) 介護・福祉 EXPO）"
    }
   ]
  },
@@ -14724,26 +12789,31 @@
   ],
   "summary": "医療DX EXPOは、病院、クリニック、薬局におけるDX化を促進するための日本最大級の専門商談展示会です。政府主導で進行する医療現場のデジタル化に向け、AI診断、電子カルテ、業務効率化ツール、医療用ロボットなど最新のソリューションが一堂に会し、医療機関の経営層や情報システム担当者と出展企業が活発な商談を行う場となっています。",
   "url": "https://www.medical-jpn.jp/hub/ja-jp/lp/dx.html",
-  "source": "主催者HP（既知URL）：第8回 メディカルジャパン 東京 (医療・介護・薬局 Week 東京) 医療 DX・IT EXPO",
+  "source": "主催者HP（既知URL）：第8回 メディカルジャパン 東京 (医療・介護・薬局 Week 東京)",
   "source_type": "known_url",
   "keywords": [
-   "無線",
-   "生成AI",
    "AI",
    "DX",
+   "ICT",
+   "IT",
    "クラウド",
    "セキュリティ",
+   "テクノロジー",
+   "ネットワーク",
    "ロボット",
-   "自治体",
+   "情報セキュリティ",
    "映像",
-   "IT"
+   "無線",
+   "生成AI",
+   "自治体",
+   "通信"
   ],
   "confidence": 95,
-  "reason": "医療分野のDX・AI・ITに関連する展示会であり、2027年5月の東京開催日程が明確に記載されているため。",
-  "status": "new",
+  "reason": "構成展として医療DX EXPOの名称が記載されており、開催日程はメディカルジャパン全体の2027年5月26日～28日に準ずるため。",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -14770,22 +12840,30 @@
   ],
   "summary": "次世代薬局 EXPOは、薬局経営の多様化と機能強化を実現するための専門展示会です。調剤業務の効率化に加え、在宅対応や地域連携など、薬局に求められる役割の拡大に伴う最新のソリューションが集結します。薬局システムや調剤機器、AIを活用した自動発注・在庫管理システムなど、薬局の機能拡張や経営の多角化につながる製品やサービスを一堂に比較・検討できる絶好の場となっています。",
   "url": "https://www.medical-jpn.jp/hub/ja-jp/lp-inv/pha.html",
-  "source": "主催者HP（既知URL）：次世代薬局EXPO",
+  "source": "主催者HP（既知URL）：メディカル ジャパン（医療・介護・薬局 Week）",
   "source_type": "known_url",
   "keywords": [
-   "Wi-Fi",
-   "生成AI",
    "AI",
    "DX",
+   "ICT",
+   "IT",
+   "Wi-Fi",
+   "クラウド",
+   "セキュリティ",
+   "テクノロジー",
+   "ネットワーク",
+   "ロボット",
+   "情報セキュリティ",
+   "生成AI",
    "自治体",
-   "IT"
+   "通信"
   ],
   "confidence": 95,
-  "reason": "次世代薬局 EXPOの公式LPから、2027年5月26日から28日まで東京ビッグサイトでの開催情報が確認でき、調剤機器やAI在庫管理などIT関連製品が出展されるため。",
-  "status": "new",
+  "reason": "電子薬歴や調剤支援システム、ICT関連の出展対象が含まれており、指定された開催期間に合致するため。",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-21",
   "year": "2027",
   "estimate": "",
   "estimate_basis": "",
@@ -14793,6 +12871,287 @@
    {
     "date": "2026-12-14",
     "change": "新規検出（主催者HP（既知URL）：次世代薬局EXPO）"
+   }
+  ]
+ },
+ {
+  "id": "evt_1d35b939",
+  "event_name": "病院EXPO",
+  "parent_event_name": "病院EXPO",
+  "sub_event_name": "",
+  "start_date": "2027-05-26",
+  "end_date": "2027-05-28",
+  "date_status": "fixed",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "AI・DX",
+   "IoT・センサ",
+   "セキュリティ"
+  ],
+  "summary": "病院EXPOは病院経営層や事務長、情報システム部長などが一堂に会する医療・病院向けの専門展示会です。医療DXや電子カルテ、業務自動化、サイバー攻撃対策、通信・サーバーなどの最新製品やソリューションが一堂に出展され、医療機関の課題解決や実商談の場として広く活用されています。",
+  "url": "https://www.medical-jpn.jp/hub/ja-jp/lp/hos.html?co=tokyo_fv",
+  "source": "主催者HP（既知URL）：第7回 病院EXPO [東京]",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "ICT",
+   "IT",
+   "クラウド",
+   "セキュリティ",
+   "テクノロジー",
+   "ネットワーク",
+   "ロボット",
+   "情報セキュリティ",
+   "自治体",
+   "通信"
+  ],
+  "confidence": 95,
+  "reason": "医療DXや通信システムなどのIT関連出展物が含まれており、対象期間内の2027年5月26日〜28日に東京ビッグサイトでの開催が明確に記載されているため。",
+  "status": "updated",
+  "first_seen": "2026-11-02",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "2027",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-11-02",
+    "change": "新規検出（主催者HP（既知URL）：第7回 病院EXPO [東京]）"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "更新：日程確定、開始日：（なし）→2027-05-26、終了日：（なし）→2027-05-28、会場：（なし）→東京ビッグサイト"
+   }
+  ]
+ },
+ {
+  "id": "evt_0529efa4",
+  "event_name": "J-AGRI（農業WEEK） - 畜産資材EXPO（九州展）",
+  "parent_event_name": "J-AGRI（農業WEEK）",
+  "sub_event_name": "畜産資材EXPO（九州展）",
+  "start_date": "2027-05-27",
+  "end_date": "2027-05-28",
+  "date_status": "fixed",
+  "venue": "グランメッセ熊本",
+  "prefecture": "熊本県",
+  "region": "九州・沖縄",
+  "categories": [
+   "IoT・センサ"
+  ],
+  "summary": "畜産資材EXPOは、給餌器などの機器、畜舎や飼育柵などの設備から、飼料、ITを用いた農場管理や生体管理まで、畜産資材が一堂に集まる専門展示会です。本展の九州展では、最新のITシステムやスマート畜産システム、衛生製品などが多数出展され、九州エリアの農業関係者や畜産農家が来場して活発な商談や情報収集を行います。",
+  "url": "https://www.jagri-global.jp/hub/ja-jp/about/agrilivestock.html",
+  "source": "主催者HP（既知URL）：第7回 畜産資材EXPO",
+  "source_type": "known_url",
+  "keywords": [
+   "DX",
+   "IoT",
+   "ドローン",
+   "ロボット",
+   "自治体",
+   "IT"
+  ],
+  "confidence": 95,
+  "reason": "指定されたURLから取得した「畜産資材EXPO 九州展」の開催情報に基づき、対象期間内（2027年5月27日〜28日）かつ日本国内での開催であるため。ITを用いた農場・生体管理などの要素が含まれるためIT系カテゴリに該当。",
+  "status": "new",
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "2027",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：第7回 畜産資材EXPO）"
+   }
+  ]
+ },
+ {
+  "id": "evt_1d5d624d",
+  "event_name": "農業WEEK - スマート農業EXPO 九州展",
+  "parent_event_name": "農業WEEK",
+  "sub_event_name": "スマート農業EXPO 九州展",
+  "start_date": "2027-05-27",
+  "end_date": "2027-05-28",
+  "date_status": "fixed",
+  "venue": "グランメッセ熊本",
+  "prefecture": "熊本県",
+  "region": "九州・沖縄",
+  "categories": [
+   "AI・DX",
+   "IoT・センサ",
+   "ドローン・ロボット"
+  ],
+  "summary": "最新のIT・DX、ドローン、ロボット、植物工場、人材不足解消・作業負担を軽減する製品など最新の技術が一堂に集結する展示会。IT農業、ソーラーシェアリング、6次産業化など農業を強くするための次世代の技術や製品が世界中から集まります。",
+  "url": "https://www.jagri-global.jp/hub/ja-jp/about/agritech.html",
+  "source": "主催者HP（既知URL）：スマート農業EXPO 2026 (農業WEEK内展示)",
+  "source_type": "known_url",
+  "keywords": [
+   "DX",
+   "IT",
+   "IoT",
+   "センサ",
+   "ドローン",
+   "ロボット",
+   "自治体",
+   "通信"
+  ],
+  "confidence": 100,
+  "reason": "指定された期間内（2027年5月27日〜28日）に日本国内（グランメッセ熊本）で開催されるIT・ドローン・ロボット関連の展示会であるため。",
+  "status": "updated",
+  "first_seen": "2026-10-26",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "2027",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-26",
+    "change": "新規検出（主催者HP（既知URL）：スマート農業EXPO 2026 (農業WEEK内展示)）"
+   },
+   {
+    "date": "2026-11-16",
+    "change": "要確認の理由がなくなったため自動で解除"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "更新：日程確定、開始日：（なし）→2027-05-27、終了日：（なし）→2027-05-28"
+   }
+  ]
+ },
+ {
+  "id": "evt_e973414b",
+  "event_name": "農業WEEK - 次世代 農業経営EXPO 九州展",
+  "parent_event_name": "農業WEEK",
+  "sub_event_name": "次世代 農業経営EXPO 九州展",
+  "start_date": "2027-05-27",
+  "end_date": "2027-05-28",
+  "date_status": "fixed",
+  "venue": "グランメッセ熊本",
+  "prefecture": "熊本県",
+  "region": "九州・沖縄",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "次世代農業経営EXPOは、農業法人や農家の経営課題や人手不足を解決するソリューションが出展する展示会です。マーケティングや販路開拓支援、人材確保・育成支援、経営管理システム、加工機械、6次産業化などを支援する企業が一堂に集結し、具体的な商談が行われます。",
+  "url": "https://www.jagri-global.jp/hub/ja-jp/about/agribusiness.html",
+  "source": "主催者HP（既知URL）：第11回 次世代 農業経営EXPO",
+  "source_type": "known_url",
+  "keywords": [
+   "DX",
+   "IoT",
+   "ドローン",
+   "ロボット",
+   "自治体",
+   "IT"
+  ],
+  "confidence": 95,
+  "reason": "日本国内で開催される農業関連の経営支援・IT・管理システム等の展示会であり、指定された期間（2027年5月27日〜28日）に合致するため。",
+  "status": "new",
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "2027",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：第11回 次世代 農業経営EXPO）"
+   }
+  ]
+ },
+ {
+  "id": "evt_b1d4b71e",
+  "event_name": "農業WEEK - 畜産 予防・衛生EXPO 九州展",
+  "parent_event_name": "農業WEEK",
+  "sub_event_name": "畜産 予防・衛生EXPO 九州展",
+  "start_date": "2027-05-27",
+  "end_date": "2027-05-28",
+  "date_status": "fixed",
+  "venue": "グランメッセ熊本",
+  "prefecture": "熊本県",
+  "region": "九州・沖縄",
+  "categories": [
+   "AI・DX",
+   "IoT・センサ"
+  ],
+  "summary": "農業WEEK内で開催される畜産に特化した予防・衛生の専門展です。消毒や衛生資材、感染症予防、害獣・害虫対策のほか、遠隔監視やIoTシステムなど家畜の健康管理に役立つ最新の製品やサービスが一堂に集結します。畜産農家や関連企業に向けて、効率的な衛生管理と生産性向上のための具体的なソリューションを提示する貴重な商談の場となっています。",
+  "url": "https://www.jagri-global.jp/hub/ja-jp/about/livestockhealth.html",
+  "source": "主催者HP（既知URL）：第1回 畜産 予防・衛生EXPO",
+  "source_type": "known_url",
+  "keywords": [
+   "DX",
+   "IoT",
+   "ドローン",
+   "ロボット",
+   "自治体",
+   "IT"
+  ],
+  "confidence": 95,
+  "reason": "対象期間（2027-05-27）内に日本国内で開催されるIT・IoT関連技術を含む畜産展示会であり、九州展の日程が固定されているため抽出しました。",
+  "status": "new",
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "2027",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：第1回 畜産 予防・衛生EXPO）"
+   }
+  ]
+ },
+ {
+  "id": "evt_1802f2af",
+  "event_name": "農業WEEK 九州展 - スマート農業EXPO",
+  "parent_event_name": "農業WEEK 九州展",
+  "sub_event_name": "スマート農業EXPO",
+  "start_date": "2027-05-27",
+  "end_date": "2027-05-28",
+  "date_status": "fixed",
+  "venue": "グランメッセ熊本",
+  "prefecture": "熊本県",
+  "region": "九州・沖縄",
+  "categories": [
+   "AI・DX",
+   "IoT・センサ",
+   "ドローン・ロボット"
+  ],
+  "summary": "最新のITやDX、ドローン、ロボット、植物工場など、スマート農業に関する最先端技術や製品が一堂に出展する専門展です。農業の効率化や人手不足解決に貢献するシステムや機器を求めて、全国の農業法人や参入検討企業が多数来場します。",
+  "url": "https://www.jagri-global.jp/",
+  "source": "主催者HP（既知URL）：JAGRI（旧：農業WEEK）",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "IT",
+   "IoT",
+   "ドローン",
+   "ロボット",
+   "自動運転",
+   "自治体"
+  ],
+  "confidence": 95,
+  "reason": "日本国内で開催され、指定期間内の2027年5月に実施されるスマート農業関連の構成展であるため。",
+  "status": "new",
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "2027",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：農業WEEK（J-AGRI））"
    }
   ]
  },
@@ -15345,44 +13704,49 @@
   "start_date": "",
   "end_date": "",
   "date_status": "unknown",
-  "venue": "",
-  "prefecture": "",
-  "region": "",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
   "categories": [
    "AI・DX",
    "IoT・センサ"
   ],
   "summary": "マンション経営・管理支援 EXPOは、マンション経営の効率化や管理組合の運営支援に特化した専門展です。マンション向け各種設備をはじめ、経営や管理を支える専用システム、リノベーション技術、土地活用サービスなどが出展します。オーナーや管理会社に向けたデジタル活用や最新の管理支援ノウハウが集結する場です。",
   "url": "https://www.japan-build.jp/hub/ja-jp/about/kdx.html",
-  "source": "主催者HP（既知URL）：建設DX展",
+  "source": "主催者HP（既知URL）：スマートビルディング EXPO",
   "source_type": "known_url",
   "keywords": [
-   "通信",
-   "ネットワーク",
    "AI",
    "DX",
-   "デジタルトランスフォーメーション",
-   "クラウド",
+   "ICT",
+   "IT",
    "IoT",
+   "クラウド",
    "セキュリティ",
+   "デジタルトランスフォーメーション",
    "ドローン",
+   "ネットワーク",
    "ロボット",
    "自治体",
-   "ICT"
+   "通信"
   ],
-  "confidence": 90,
-  "reason": "Concurrent exhibition focusing on management support systems and apartment IoT/equipment.",
-  "status": "unchanged",
+  "confidence": 95,
+  "reason": "JAPAN BUILDの構成展として記載されており、管理支援システム等のIT要素を含むため抽出した。",
+  "status": "updated",
   "first_seen": "2026-11-30",
-  "last_updated": "2026-11-30",
-  "last_checked": "2026-11-30",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
   "year": "",
-  "estimate": "",
-  "estimate_basis": "",
+  "estimate": "2027年12月上旬ごろ",
+  "estimate_basis": "前回（2026/12/02〜2026/12/04）の同じ時期から推定した参考値です。日程は公式発表で確認してください",
   "history": [
    {
     "date": "2026-11-30",
     "change": "新規検出（主催者HP（既知URL）：建設DX展）"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "更新：会場：（なし）→東京ビッグサイト"
    }
   ]
  },
@@ -15403,7 +13767,58 @@
   ],
   "summary": "JAPAN BUILDの構成展であるビルメンテナンス EXPOは、高圧洗浄機や清掃ロボット、ビルメンテナンス向けのDXソリューションなど、建物の維持管理や省人化を支える製品やサービスが一堂に会する専門展示会です。現場の効率化に貢献する技術が集結します。",
   "url": "https://www.japan-build.jp/hub/ja-jp/about/cm.html",
-  "source": "主催者HP（既知URL）：建設現場イノベーション展【大阪】（JAPAN BUILD内）",
+  "source": "主催者HP（既知URL）：スマートホーム EXPO",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "ICT",
+   "IT",
+   "IoT",
+   "セキュリティ",
+   "ドローン",
+   "ネットワーク",
+   "ロボット",
+   "自治体",
+   "通信"
+  ],
+  "confidence": 90,
+  "reason": "同時開催展リストに記載されている「ビルメンテナンス EXPO」の情報を基に抽出しました。清掃ロボットやDXソリューションが含まれています。",
+  "status": "unchanged",
+  "first_seen": "2026-11-16",
+  "last_updated": "2026-11-16",
+  "last_checked": "2026-12-21",
+  "year": "",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-11-16",
+    "change": "新規検出（主催者HP（既知URL）：建設現場イノベーション展【大阪】（JAPAN BUILD内））"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "要確認の理由がなくなったため自動で解除"
+   }
+  ]
+ },
+ {
+  "id": "evt_8cba4f57",
+  "event_name": "JAPAN BUILD－建築・土木・不動産の先端技術展 - 不動産テック EXPO",
+  "parent_event_name": "JAPAN BUILD－建築・土木・不動産の先端技術展",
+  "sub_event_name": "不動産テック EXPO",
+  "start_date": "",
+  "end_date": "",
+  "date_status": "unknown",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "不動産テック EXPOは、不動産会社向けのAI価格査定、電子契約、仲介支援システム、集客支援、管理業務支援ツールなどが出展する専門展です。不動産業界の業務変革やデジタル化に寄与する最新のITサービスが集まり、活発な商談が行われます。",
+  "url": "https://www.japan-build.jp/",
+  "source": "主催者HP（既知URL）：第11回 JAPAN BUILD TOKYO",
   "source_type": "known_url",
   "keywords": [
    "通信",
@@ -15418,18 +13833,182 @@
    "ICT"
   ],
   "confidence": 90,
-  "reason": "JAPAN BUILDの同時開催展としてビルメンテナンス EXPOが記載されており、ロボットやDXに関連するため抽出しました。／要確認：重複疑い：evt_c715a1fb「JAPAN BUILD－建築・土木・不動産の先端技術展－ - ビルメンテナンス EXPO」",
+  "reason": "AI価格査定やDXツールなどのIT・AI要素が含まれるため抽出対象としました。日程未定。／要確認：重複疑い：evt_76433ac1「JAPAN BUILD－建築・土木・不動産の先端技術展－ - 不動産テック EXPO」",
   "status": "needs_review",
-  "first_seen": "2026-11-16",
-  "last_updated": "2026-11-16",
-  "last_checked": "2026-11-16",
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "",
+  "estimate": "2027年12月上旬ごろ",
+  "estimate_basis": "前回（2026/12/02〜2026/12/04）の同じ時期から推定した参考値です。日程は公式発表で確認してください",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：第11回 JAPAN BUILD TOKYO）"
+   }
+  ]
+ },
+ {
+  "id": "evt_2a2675d6",
+  "event_name": "JAPAN BUILD－建築・土木・不動産の先端技術展 - 住宅DX展",
+  "parent_event_name": "JAPAN BUILD－建築・土木・不動産の先端技術展",
+  "sub_event_name": "住宅DX展",
+  "start_date": "",
+  "end_date": "",
+  "date_status": "unknown",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "住宅DX展は、工務店向けのDXソリューションや施工管理システム、集客・営業支援システムなどが出展する専門展です。住宅業界の業務効率化やデジタル化を推進するための最新システムやITツールが一堂に会し、多くの関係者が商談目的で来場します。",
+  "url": "https://www.japan-build.jp/",
+  "source": "主催者HP（既知URL）：住宅DX展",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "ICT",
+   "IT",
+   "IoT",
+   "セキュリティ",
+   "ドローン",
+   "ネットワーク",
+   "ロボット",
+   "通信"
+  ],
+  "confidence": 95,
+  "reason": "JAPAN BUILD内の住宅DX展に関する情報を抽出し条件に適合させました。次回開催日程が具体的にページ内で確定していないため日程未定として処理しています。",
+  "status": "new",
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
   "year": "",
   "estimate": "",
   "estimate_basis": "",
   "history": [
    {
-    "date": "2026-11-16",
-    "change": "新規検出（主催者HP（既知URL）：建設現場イノベーション展【大阪】（JAPAN BUILD内））"
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：第11回 JAPAN BUILD TOKYO）"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "要確認の理由がなくなったため自動で解除"
+   }
+  ]
+ },
+ {
+  "id": "evt_d8f1f460",
+  "event_name": "JAPAN BUILD－建築・土木・不動産の先端技術展－ - スマートビルディング EXPO",
+  "parent_event_name": "JAPAN BUILD－建築・土木・不動産の先端技術展－",
+  "sub_event_name": "スマートビルディング EXPO",
+  "start_date": "",
+  "end_date": "",
+  "date_status": "unknown",
+  "venue": "日本国内",
+  "prefecture": "",
+  "region": "",
+  "categories": [
+   "AI・DX",
+   "IoT・センサ",
+   "ドローン・ロボット",
+   "スマートシティ・自治体DX"
+  ],
+  "summary": "スマートビルディング EXPOは、ビル向けIoT、BEMS、BAS、警備ロボット、省エネ空調、ビル管理システムなどが出展するJAPAN BUILDの構成展です。建物のスマート化や省人化を実現するためのロボット技術や高度なIoTシステムが集まり、ビル経営や施設管理の革新を促します。",
+  "url": "https://www.japan-build.jp/hub/ja-jp/about/bmt.html",
+  "source": "主催者HP（既知URL）：建設DX展",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "ICT",
+   "IT",
+   "IoT",
+   "クラウド",
+   "セキュリティ",
+   "デジタルトランスフォーメーション",
+   "ドローン",
+   "ネットワーク",
+   "ロボット",
+   "自治体",
+   "通信"
+  ],
+  "confidence": 90,
+  "reason": "JAPAN BUILDの構成展として公式サイトに記載されているため。",
+  "status": "new",
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：ビルメンテナンス EXPO［大阪］）"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "更新：会場：（なし）→日本国内"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "要確認の理由がなくなったため自動で解除"
+   }
+  ]
+ },
+ {
+  "id": "evt_69197a35",
+  "event_name": "JAPAN BUILD－建築・土木・不動産の先端技術展－ - スマートホーム EXPO",
+  "parent_event_name": "JAPAN BUILD－建築・土木・不動産の先端技術展－",
+  "sub_event_name": "スマートホーム EXPO",
+  "start_date": "",
+  "end_date": "",
+  "date_status": "unknown",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "IoT・センサ",
+   "セキュリティ"
+  ],
+  "summary": "JAPAN BUILD内で開催されるスマートホーム EXPOは、IoT住宅設備、スマートロック、セキュリティ設備、HEMS、ホームネットワーク、ZEH設備などが一堂に出展する専門展です。住宅のスマート化や省エネルギー化に特化した最新の製品や技術が集まり、住宅関連企業や建築専門家にとって重要な商談の場となっています。",
+  "url": "https://www.japan-build.jp/hub/ja-jp/about/bmt.html",
+  "source": "主催者HP（既知URL）：スマートビルディング EXPO",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "ICT",
+   "IT",
+   "IoT",
+   "クラウド",
+   "セキュリティ",
+   "デジタルトランスフォーメーション",
+   "ドローン",
+   "ネットワーク",
+   "ロボット",
+   "自治体",
+   "通信"
+  ],
+  "confidence": 95,
+  "reason": "JAPAN BUILDの構成展として公式サイトに記載されているが、具体的な次回開催日時の詳細がページ内にないため日付未定として抽出した。",
+  "status": "new",
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "",
+  "estimate": "2027年12月上旬ごろ",
+  "estimate_basis": "前回（2026/12/02〜2026/12/04）の同じ時期から推定した参考値です。日程は公式発表で確認してください",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：ビルメンテナンス EXPO［大阪］）"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "更新：会場：（なし）→東京ビッグサイト"
    }
   ]
  },
@@ -15450,7 +14029,7 @@
   ],
   "summary": "高圧洗浄機、清掃ロボット、ビルメンテナンス向けのDXソリューションなどが出展する専門展です。大阪で開催され、現場の省人化や業務効率化に寄与する最新のロボット技術やデジタルツールが多数紹介されます。",
   "url": "https://www.japan-build.jp/hub/ja-jp/about/cm.html",
-  "source": "主催者HP（既知URL）：建設DX展",
+  "source": "主催者HP（既知URL）：スマートビルディング EXPO",
   "source_type": "known_url",
   "keywords": [
    "AI",
@@ -15467,12 +14046,12 @@
    "自治体",
    "通信"
   ],
-  "confidence": 90,
-  "reason": "Concurrent exhibition listed with cleaning robots and maintenance DX solutions.",
+  "confidence": 95,
+  "reason": "JAPAN BUILDの構成展であり、清掃ロボットやDXソリューションが含まれるため抽出した。",
   "status": "unchanged",
   "first_seen": "2026-10-05",
   "last_updated": "2026-10-05",
-  "last_checked": "2026-11-30",
+  "last_checked": "2026-12-21",
   "year": "",
   "estimate": "2027年8月下旬ごろ",
   "estimate_basis": "前回（2026/08/26〜2026/08/28）の同じ時期から推定した参考値です。日程は公式発表で確認してください",
@@ -15484,6 +14063,112 @@
    {
     "date": "2026-10-28",
     "change": "要確認の理由がなくなったため自動で解除"
+   }
+  ]
+ },
+ {
+  "id": "evt_76433ac1",
+  "event_name": "JAPAN BUILD－建築・土木・不動産の先端技術展－ - 不動産テック EXPO",
+  "parent_event_name": "JAPAN BUILD－建築・土木・不動産の先端技術展－",
+  "sub_event_name": "不動産テック EXPO",
+  "start_date": "",
+  "end_date": "",
+  "date_status": "unknown",
+  "venue": "日本国内",
+  "prefecture": "",
+  "region": "",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "不動産テック EXPOは、不動産会社向けのAI価格査定、電子契約、仲介支援システム、集客支援、管理業務支援ツールなどが出展する専門展です。不動産業界の業務効率化や新たなビジネスモデル創出を支える最先端のIT・AIソリューションが集まり、業界関係者から高い注目を集めています。",
+  "url": "https://www.japan-build.jp/hub/ja-jp/about/bmt.html",
+  "source": "主催者HP（既知URL）：スマートビルディング EXPO",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "ICT",
+   "IT",
+   "IoT",
+   "クラウド",
+   "セキュリティ",
+   "デジタルトランスフォーメーション",
+   "ドローン",
+   "ネットワーク",
+   "ロボット",
+   "自治体",
+   "通信"
+  ],
+  "confidence": 95,
+  "reason": "JAPAN BUILDの構成展であり、AI価格査定やDX関連のシステムが含まれるため抽出した。",
+  "status": "new",
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：ビルメンテナンス EXPO［大阪］）"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "更新：会場：（なし）→日本国内"
+   }
+  ]
+ },
+ {
+  "id": "evt_be1cbd04",
+  "event_name": "JAPAN BUILD－建築・土木・不動産の先端技術展－ - 住宅DX展",
+  "parent_event_name": "JAPAN BUILD－建築・土木・不動産の先端技術展－",
+  "sub_event_name": "住宅DX展",
+  "start_date": "",
+  "end_date": "",
+  "date_status": "unknown",
+  "venue": "日本国内",
+  "prefecture": "",
+  "region": "",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "JAPAN BUILDの構成展である住宅DX展は、工務店向けのDXソリューションや施工管理システム、集客・営業支援システムなどが出展する展示会です。住宅業界のデジタル化や業務効率化を推進するための最新ITツールやサービスが集結し、多くの住宅事業者や関連企業が来場して情報収集を行います。",
+  "url": "https://www.japan-build.jp/hub/ja-jp/about/bmt.html",
+  "source": "主催者HP（既知URL）：スマートビルディング EXPO",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "ICT",
+   "IT",
+   "IoT",
+   "クラウド",
+   "セキュリティ",
+   "デジタルトランスフォーメーション",
+   "ドローン",
+   "ネットワーク",
+   "ロボット",
+   "自治体",
+   "通信"
+  ],
+  "confidence": 95,
+  "reason": "JAPAN BUILDの構成展として記載があり、DX関連のテーマ合致するため抽出した。",
+  "status": "new",
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：ビルメンテナンス EXPO［大阪］）"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "更新：会場：（なし）→日本国内"
    }
   ]
  },
@@ -15661,10 +14346,10 @@
   ]
  },
  {
-  "id": "evt_307efa26",
-  "event_name": "NexTech Week - 量子コンピューティング EXPO",
+  "id": "evt_b2e1f44a",
+  "event_name": "NexTech Week - AI・人工知能 EXPO",
   "parent_event_name": "NexTech Week",
-  "sub_event_name": "量子コンピューティング EXPO",
+  "sub_event_name": "AI・人工知能 EXPO",
   "start_date": "",
   "end_date": "",
   "date_status": "unknown",
@@ -15672,36 +14357,41 @@
   "prefecture": "",
   "region": "",
   "categories": [
-   "その他IT"
+   "AI・DX"
   ],
-  "summary": "量子技術の導入・研究活用を目的とした専門展示会。量子コンピュータ関連のハード・ソフト・サービスが集まり、産業・金融・研究分野の企業が商談や情報交換を行う。",
-  "url": "https://www.nextech-week.jp/hub/ja-jp/about/qc.html",
-  "source": "主催者HP（既知URL）：量子コンピューティング EXPO",
+  "summary": "AI・人工知能 EXPOは、AIの導入や実装を本気で進める企業のための専門展です。最新のAIソリューションやサービスを多数比較することができ、業務効率化や新規事業創出に向けた具体的な商談や相談を行うことができる日本有数のビジネス向け展示会です。",
+  "url": "https://www.nextech-week.jp/hub/ja-jp/about/ph.html",
+  "source": "主催者HP（既知URL）：フィジカルAI EXPO",
   "source_type": "known_url",
   "keywords": [
+   "ローカル5G",
+   "5G",
    "AI",
    "人工知能",
    "DX",
-   "クラウド",
-   "セキュリティ",
+   "IoT",
+   "センサ",
+   "エッジ",
+   "ドローン",
    "ロボット",
-   "自動運転",
+   "自治体",
+   "放送",
    "NexTech Week",
    "テクノロジー"
   ],
-  "confidence": 80,
-  "reason": "構成展として記載されているが具体的な日程・会場が不明なため確信度は中程度／要確認：重複疑い：evt_36054c8c「NexTech Week 2027 春 - 量子コンピューティング EXPO」",
+  "confidence": 90,
+  "reason": "NexTech Weekの構成展として公式サイトに記載されているため。／要確認：重複疑い：evt_26bf6fc9「NexTech Week 春 - AI・人工知能EXPO」",
   "status": "needs_review",
-  "first_seen": "2026-11-25",
-  "last_updated": "2026-11-25",
-  "last_checked": "2026-11-25",
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
   "year": "",
   "estimate": "",
   "estimate_basis": "",
   "history": [
    {
-    "date": "2026-11-25",
-    "change": "新規検出（主催者HP（既知URL）：量子コンピューティング EXPO）"
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：フィジカルAI EXPO）"
    }
   ]
  },
@@ -16133,7 +14823,7 @@
   ],
   "confidence": 80,
   "reason": "構成展示会一覧に記載され、センサ・IoT関連製品が紹介されているため抽出",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -16177,7 +14867,7 @@
   ],
   "confidence": 80,
   "reason": "構成展示会一覧に記載され、AI・DX関連製品が紹介されているため抽出",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -16217,7 +14907,7 @@
   ],
   "confidence": 94,
   "reason": "『ものづくりNEXT』はAI活用等を掲げており、AI・DXカテゴリに該当。名古屋開催（2027/04/07-09）内で抽出",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -16297,7 +14987,7 @@
   ],
   "confidence": 95,
   "reason": "『製造業向けDX・AI・IT ソリューションが集結』という記述からAI・DXカテゴリに該当し、名古屋開催期間内であるため抽出",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -16337,7 +15027,7 @@
   ],
   "confidence": 93,
   "reason": "『計測・検査・センサの最前線技術が集結』はセンサカテゴリに該当し、名古屋開催期間内であるため抽出",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -16432,90 +15122,6 @@
   ]
  },
  {
-  "id": "evt_ff972ef5",
-  "event_name": "クリニックEXPO",
-  "parent_event_name": "クリニックEXPO",
-  "sub_event_name": "",
-  "start_date": "",
-  "end_date": "",
-  "date_status": "unknown",
-  "venue": "",
-  "prefecture": "",
-  "region": "",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "本ページで案内されているクリニックEXPOは、クリニック・診療所の院長や医師と、ITシステム、予約・問診システム、電子カルテ、自動精算機などを提供する企業をつなぐ専門展示会です。医療分野におけるDX化や経営改善など、明確な課題を持った来場者と出展企業による質の高い商談機会を創出します。対象期間内（2026年11月23日〜2027年4月30日）に該当する具体的な開催日時の記載がページ内に確認できないため、日程未定として整理しています。",
-  "url": "https://www.medical-jpn.jp/hub/ja-jp/lp/cli.html",
-  "source": "主催者HP（既知URL）：第8回 メディカルジャパン 東京 (医療・介護・薬局 Week 東京) クリニック EXPO",
-  "source_type": "known_url",
-  "keywords": [
-   "通信",
-   "DX",
-   "ロボット",
-   "IT"
-  ],
-  "confidence": 40,
-  "reason": "提示されたページには医療IT・システムに関するクリニックEXPOの情報が含まれていますが、対象期間である2026年11月23日〜2027年4月30日内の具体的な開催日の記載がなく、掲載されているのは2027年5月の東京展および2027年9月の大阪展であるため、期間内の開催日時は不明となります。／要確認：信頼度40、類似イベントあり：evt_598f8de4「クリニックEXPO - 大阪展」",
-  "status": "needs_review",
-  "first_seen": "2026-11-23",
-  "last_updated": "2026-11-23",
-  "last_checked": "2026-11-23",
-  "year": "",
-  "estimate": "2027年10月上旬ごろ",
-  "estimate_basis": "前回（2026/10/07〜2026/10/09）の同じ時期から推定した参考値です。日程は公式発表で確認してください",
-  "history": [
-   {
-    "date": "2026-11-23",
-    "change": "新規検出（主催者HP（既知URL）：第8回 メディカルジャパン 東京 (医療・介護・薬局 Week 東京) クリニック EXPO）"
-   }
-  ]
- },
- {
-  "id": "evt_598f8de4",
-  "event_name": "クリニックEXPO - 大阪展",
-  "parent_event_name": "クリニックEXPO",
-  "sub_event_name": "大阪展",
-  "start_date": "",
-  "end_date": "",
-  "date_status": "unknown",
-  "venue": "",
-  "prefecture": "",
-  "region": "",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "クリニックEXPOは、診療所・クリニックの院長や医師とITシステム、電子カルテ、医療ロボット等を提供する企業を結ぶ専門展示会。2026年に開催予定の大阪展は、医療DXやデジタルヘルス領域の最新ソリューションを紹介し、導入検討段階のリード獲得を支援することを目的としている。",
-  "url": "https://www.medical-jpn.jp/hub/ja-jp/lp/cli.html?co=tokyo_fv",
-  "source": "主催者HP（既知URL）：クリニックEXPO",
-  "source_type": "known_url",
-  "keywords": [
-   "通信",
-   "DX",
-   "ロボット",
-   "IT"
-  ],
-  "confidence": 80,
-  "reason": "ページ内に2026年大阪展の記載があり、日付が明示されていないためdate_statusをunknownとし、対象期間内の次回開催と判断した。展示内容にIT・DX要素が含まれるためAI・DXカテゴリを選択。",
-  "status": "unchanged",
-  "first_seen": "2026-10-26",
-  "last_updated": "2026-10-26",
-  "last_checked": "2026-10-26",
-  "year": "",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-26",
-    "change": "新規検出（主催者HP（既知URL）：クリニックEXPO）"
-   },
-   {
-    "date": "2026-11-16",
-    "change": "要確認の理由がなくなったため自動で解除"
-   }
-  ]
- },
- {
   "id": "evt_1dc9d03a",
   "event_name": "グリーンインフラ産業展2027",
   "parent_event_name": "グリーンインフラ産業展2027",
@@ -16589,7 +15195,7 @@
   ],
   "confidence": 70,
   "reason": "対象期間（2026-12-14〜2027-05-31）内の具体的な開催日時は明記されていないが、ケーブルテレビ業界の有力なIT・通信・放送関連イベントとして次回開催情報が掲載されているため。",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -16631,7 +15237,7 @@
   ],
   "confidence": 75,
   "reason": "オンライン展示会等の期間が2027年6月以降と推測されるが、出展募集の開始告知と開催予定が公式ページに掲載されており、IT・無線・放送技術に関連する展示会として合致するため。",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -16896,7 +15502,7 @@
   ],
   "confidence": 95,
   "reason": "AIバックオフィス活用 EXPOはIT・AI・DX分野に関連しており、提供されたURLのページ内に構成展として記載されています。開催期間が2026年7月の情報であり、条件の対象期間（2026-12-14〜2027-05-31）に含まれないため、日付は空欄として処理しています。",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -16934,7 +15540,7 @@
   ],
   "confidence": 85,
   "reason": "対象期間外の2026年9月開催回のページであるが、次回展として2027年5月25日〜27日の開催予定が記載されているため、AI関連の構成展を抽出した。",
-  "status": "new",
+  "status": "unchanged",
   "first_seen": "2026-12-14",
   "last_updated": "2026-12-14",
   "last_checked": "2026-12-14",
@@ -16992,101 +15598,6 @@
   ]
  },
  {
-  "id": "evt_06a4c5c1",
-  "event_name": "ファクトリーイノベーション Week [秋] - スマート工場 EXPO [秋]",
-  "parent_event_name": "ファクトリーイノベーション Week [秋]",
-  "sub_event_name": "スマート工場 EXPO [秋]",
-  "start_date": "",
-  "end_date": "",
-  "date_status": "unknown",
-  "venue": "幕張メッセ",
-  "prefecture": "千葉県",
-  "region": "関東",
-  "categories": [
-   "AI・DX",
-   "IoT・センサ",
-   "ドローン・ロボット"
-  ],
-  "summary": "幕張メッセにて開催されるファクトリーイノベーション Week [秋]を構成するスマート工場 EXPO [秋]。DXや予兆保全、遠隔監視などによる生産効率化のための専門展示会であり、生成AIやフィジカルAI、生産管理システム、ロボット、IoTソリューションなど最先端の技術やサービスが一堂に集結します。製造業のデジタル化やスマート工場化を推進する絶好の商談・情報収集の場となります。",
-  "url": "https://www.fiweek.jp/autumn/ja-jp.html",
-  "source": "主催者HP（既知URL）：製造業カーボンニュートラル展【秋】2026",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "DX",
-   "IT",
-   "IoT",
-   "ロボット",
-   "生成AI"
-  ],
-  "confidence": 90,
-  "reason": "提供されたページ内にファクトリーイノベーション Week [秋]の構成展としてスマート工場 EXPO [秋]の記載があり、AI・DX、IoT、ロボットに関連する展示会であるため抽出対象としました。ただし、日程は2027年9月開催の総合展全体の中での個別詳細日程が明記されていないため日付は空欄としています。",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-10-05",
-  "year": "",
-  "estimate": "2027年9月上旬ごろ",
-  "estimate_basis": "前回（2026/09/09〜2026/09/11）の同じ時期から推定した参考値です。日程は公式発表で確認してください",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "新規検出（主催者HP（既知URL）：ファクトリーイノベーションWeek【秋】2026）"
-   },
-   {
-    "date": "2026-10-28",
-    "change": "要確認の理由がなくなったため自動で解除"
-   }
-  ]
- },
- {
-  "id": "evt_a2135021",
-  "event_name": "ファクトリーイノベーション Week [秋] - ロボデックス [秋]",
-  "parent_event_name": "ファクトリーイノベーション Week [秋]",
-  "sub_event_name": "ロボデックス [秋]",
-  "start_date": "",
-  "end_date": "",
-  "date_status": "unknown",
-  "venue": "幕張メッセ",
-  "prefecture": "千葉県",
-  "region": "関東",
-  "categories": [
-   "AI・DX",
-   "ドローン・ロボット"
-  ],
-  "summary": "幕張メッセで開催されるファクトリーイノベーション Week [秋]の構成展であるロボデックス [秋]。製造・搬送現場における自動化・省人化をテーマにした専門展示会であり、産業用ロボット、AGV・AMR、人型ロボット、フィジカルAI、マシンビジョンなど最先端のロボティクス技術や自動化ソリューションが出展されます。人手不足に悩む製造業の現場力強化に大きく貢献する重要な展示会です。",
-  "url": "https://www.fiweek.jp/autumn/ja-jp.html",
-  "source": "主催者HP（既知URL）：製造業カーボンニュートラル展【秋】2026",
-  "source_type": "known_url",
-  "keywords": [
-   "AI",
-   "DX",
-   "IT",
-   "IoT",
-   "ロボット",
-   "生成AI"
-  ],
-  "confidence": 90,
-  "reason": "ファクトリーイノベーション Week [秋]の構成展としてロボデックス [秋]が挙げられており、ロボットやAIに関連する内容が含まれているため抽出しました。個別の正確な開催期間が本文から特定できないため、日付は空欄としています。",
-  "status": "unchanged",
-  "first_seen": "2026-10-05",
-  "last_updated": "2026-10-05",
-  "last_checked": "2026-10-05",
-  "year": "",
-  "estimate": "2027年9月上旬ごろ",
-  "estimate_basis": "前回（2026/09/09〜2026/09/11）の同じ時期から推定した参考値です。日程は公式発表で確認してください",
-  "history": [
-   {
-    "date": "2026-10-05",
-    "change": "新規検出（主催者HP（既知URL）：ファクトリーイノベーションWeek【秋】2026）"
-   },
-   {
-    "date": "2026-10-28",
-    "change": "要確認の理由がなくなったため自動で解除"
-   }
-  ]
- },
- {
   "id": "evt_9968e37a",
   "event_name": "ファーマIT＆デジタルヘルス エキスポ 2027",
   "parent_event_name": "ファーマIT＆デジタルヘルス エキスポ 2027",
@@ -17094,7 +15605,7 @@
   "start_date": "",
   "end_date": "",
   "date_status": "unknown",
-  "venue": "",
+  "venue": "日本国内",
   "prefecture": "",
   "region": "",
   "categories": [
@@ -17105,10 +15616,10 @@
   "source": "主催者HP（既知URL）：ファーマIT＆デジタルヘルス エキスポ 2024",
   "source_type": "known_url",
   "keywords": [
-   "ネットワーク",
    "AI",
    "DX",
-   "IT"
+   "IT",
+   "ネットワーク"
   ],
   "confidence": 90,
   "reason": "日本国内で開催される製薬および医療分野のDX・AIに関連する大型展示会であり、次回の開催情報（2027年）が明記されているため抽出対象とした。",
@@ -17117,63 +15628,65 @@
   "last_updated": "2026-11-02",
   "last_checked": "2026-11-02",
   "year": "2027",
-  "estimate": "2027年4月上旬ごろ",
-  "estimate_basis": "前回（2025/04/09〜2025/04/11）の同じ時期から推定した参考値です。日程は公式発表で確認してください",
+  "estimate": "",
+  "estimate_basis": "",
   "history": [
    {
     "date": "2026-11-02",
     "change": "新規検出（主催者HP（既知URL）：ファーマIT＆デジタルヘルス エキスポ 2024）"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：ファーマIT＆デジタルヘルス エキスポ 2024）"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "統合：evt_9252c221「ファーマIT＆デジタルヘルス エキスポ」を統合"
    }
   ]
  },
  {
-  "id": "evt_68272e7e",
-  "event_name": "メディカル ジャパン",
-  "parent_event_name": "メディカル ジャパン",
-  "sub_event_name": "",
+  "id": "evt_af08b368",
+  "event_name": "モノづくりフェア２０２７ - ロボット・AI・DXゾーン",
+  "parent_event_name": "モノづくりフェア２０２７",
+  "sub_event_name": "ロボット・AI・DXゾーン",
   "start_date": "",
   "end_date": "",
   "date_status": "unknown",
-  "venue": "東京ビッグサイト",
-  "prefecture": "東京都",
-  "region": "関東",
+  "venue": "福岡",
+  "prefecture": "福岡県",
+  "region": "九州・沖縄",
   "categories": [
-   "AI・DX"
+   "AI・DX",
+   "IoT・センサ",
+   "ドローン・ロボット"
   ],
-  "summary": "クリニックEXPOは、クリニック・診療所の院長や医師と、ITシステム、予約・問診システム、自動精算機、電子カルテ等を提供する企業をつなぐ専門展示会です。医療DXの推進やクリニックの経営改善に向けた高品質な商談機会を創出します。東京および大阪で開催され、多くの医療従事者が最新のソリューションを求めて来場します。",
-  "url": "https://www.medical-jpn.jp/hub/ja-jp/lp/cli.html",
-  "source": "主催者HP（既知URL）：第8回 メディカルジャパン 東京 (医療・介護・薬局 Week 東京) 医療 DX・IT EXPO",
+  "summary": "モノづくりフェア２０２７内のロボット・AI・DXゾーンでは、FAやロボット、SIをはじめ、IoTやAI、情報管理・処理システム、工場内物流の自動化・効率化に関する最新の製品や技術が一堂に集結します。製造業の自動化や生産性向上を強力にサポートするソリューションが多数出展され、九州地域の企業との新たなビジネスマッチングや販路拡大のチャンスを生み出す注目の展示エリアです。",
+  "url": "https://www.nikkanseibu-eve.com/mono/",
+  "source": "主催者HP（既知URL）：モノづくりフェア2026",
   "source_type": "known_url",
   "keywords": [
+   "ネットワーク",
+   "生成AI",
    "AI",
    "DX",
-   "IT",
-   "クラウド",
-   "セキュリティ",
+   "IoT",
    "ロボット",
-   "映像",
-   "無線",
-   "生成AI",
-   "自治体",
-   "通信"
+   "自治体"
   ],
   "confidence": 90,
-  "reason": "イベントは医療DX EXPOであり、2027年5月および9月の開催が言及されているが、指定された対象期間（2026-11-23〜2027-04-30）に該当する具体的な開催日程が本文内に存在しないため、日付を空欄にしてunknownとして抽出した。",
-  "status": "unchanged",
-  "first_seen": "2026-10-26",
-  "last_updated": "2026-10-26",
-  "last_checked": "2026-11-23",
+  "reason": "九州最大級の産業総合展「モノづくりフェア２０２７」内のIT・ロボット関連構成展として抽出しました。開催期間はウェブページ内に明確な日程が記載されていないため空欄としています。",
+  "status": "new",
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
   "year": "",
   "estimate": "",
   "estimate_basis": "",
   "history": [
    {
-    "date": "2026-10-26",
-    "change": "新規検出（主催者HP（既知URL）：第8回 メディカルジャパン 東京 (医療・介護・薬局 Week 東京) クリニック EXPO）"
-   },
-   {
-    "date": "2026-11-02",
-    "change": "要確認の理由がなくなったため自動で解除"
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：モノづくりフェア2026）"
    }
   ]
  },
@@ -17895,47 +16408,6 @@
   ]
  },
  {
-  "id": "evt_31102a1b",
-  "event_name": "働き方改革 EXPO - バックオフィスAIエージェントEXPO",
-  "parent_event_name": "働き方改革 EXPO",
-  "sub_event_name": "バックオフィスAIエージェントEXPO",
-  "start_date": "",
-  "end_date": "",
-  "date_status": "unknown",
-  "venue": "",
-  "prefecture": "",
-  "region": "",
-  "categories": [
-   "AI・DX"
-  ],
-  "summary": "働き方改革 EXPOの構成展として開催されるバックオフィスAIエージェントEXPOは、生成AIや業務支援AIソリューションを中心に、バックオフィス業務の効率化や自動化を支援する製品・サービスを展示するイベントです。AIエージェントやチャットボット、RPAなどの最新技術を活用したソリューションが一堂に集まり、DX推進担当者やIT部門の関係者にとって有益な情報収集の場となります。",
-  "url": "https://www.office-expo.jp/hub/ja-jp/about/ws.html",
-  "source": "主催者HP（既知URL）：第24回 総務・人事・経理 Week 働き方改革 EXPO 2025［秋］",
-  "source_type": "known_url",
-  "keywords": [
-   "生成AI",
-   "AI",
-   "DX",
-   "クラウド",
-   "IT"
-  ],
-  "confidence": 95,
-  "reason": "ページ内で『バックオフィスAIエージェントEXPO』が同時開催展として記載されており、AI関連展示会であることが明示されているが、開催日程や会場は未記載のためdate_statusはunknownとした",
-  "status": "unchanged",
-  "first_seen": "2026-11-25",
-  "last_updated": "2026-11-25",
-  "last_checked": "2026-11-25",
-  "year": "",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-11-25",
-    "change": "新規検出（主催者HP（既知URL）：第24回 総務・人事・経理 Week 働き方改革 EXPO 2025［秋］）"
-   }
-  ]
- },
- {
   "id": "evt_25d10e73",
   "event_name": "北海道展示会総合ページ - 第7回 北海道 災害リスク対策推進展",
   "parent_event_name": "北海道展示会総合ページ",
@@ -18149,49 +16621,6 @@
    {
     "date": "2026-11-09",
     "change": "更新：会場：（なし）→東京都内"
-   }
-  ]
- },
- {
-  "id": "evt_1d35b939",
-  "event_name": "病院EXPO",
-  "parent_event_name": "病院EXPO",
-  "sub_event_name": "",
-  "start_date": "",
-  "end_date": "",
-  "date_status": "unknown",
-  "venue": "",
-  "prefecture": "",
-  "region": "",
-  "categories": [
-   "AI・DX",
-   "IoT・センサ",
-   "セキュリティ"
-  ],
-  "summary": "病院EXPOは病院経営層や事務長、情報システム部長などが一堂に会する医療・病院向けの専門展示会です。医療DXや電子カルテ、業務自動化、サイバー攻撃対策、通信・サーバーなどの最新製品やソリューションが一堂に出展され、医療機関の課題解決や実商談の場として広く活用されています。",
-  "url": "https://www.medical-jpn.jp/hub/ja-jp/lp/hos.html?co=tokyo_fv",
-  "source": "主催者HP（既知URL）：第7回 病院EXPO [東京]",
-  "source_type": "known_url",
-  "keywords": [
-   "通信",
-   "DX",
-   "ロボット",
-   "自治体",
-   "IT"
-  ],
-  "confidence": 85,
-  "reason": "病院EXPOの紹介ページであり、医療DXやシステム、通信機器などIT関連の出展対象が含まれているため抽出。",
-  "status": "unchanged",
-  "first_seen": "2026-11-02",
-  "last_updated": "2026-11-02",
-  "last_checked": "2026-11-02",
-  "year": "",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-11-02",
-    "change": "新規検出（主催者HP（既知URL）：第7回 病院EXPO [東京]）"
    }
   ]
  },
@@ -18415,54 +16844,6 @@
   ]
  },
  {
-  "id": "evt_1d5d624d",
-  "event_name": "農業WEEK - スマート農業EXPO 九州展",
-  "parent_event_name": "農業WEEK",
-  "sub_event_name": "スマート農業EXPO 九州展",
-  "start_date": "",
-  "end_date": "",
-  "date_status": "unknown",
-  "venue": "グランメッセ熊本",
-  "prefecture": "熊本県",
-  "region": "九州・沖縄",
-  "categories": [
-   "AI・DX",
-   "IoT・センサ",
-   "ドローン・ロボット"
-  ],
-  "summary": "最新のIT・DX、ドローン、ロボット、植物工場、人材不足解消・作業負担を軽減する製品など最新の技術が一堂に集結する展示会。IT農業、ソーラーシェアリング、6次産業化など農業を強くするための次世代の技術や製品が世界中から集まります。",
-  "url": "https://www.jagri-global.jp/hub/ja-jp/about/agritech.html",
-  "source": "主催者HP（既知URL）：スマート農業EXPO 2026 (農業WEEK内展示)",
-  "source_type": "known_url",
-  "keywords": [
-   "DX",
-   "IoT",
-   "ドローン",
-   "ロボット",
-   "自治体",
-   "IT"
-  ],
-  "confidence": 90,
-  "reason": "九州展は2027年5月27日〜28日開催であるが、指定された対象期間（2026-10-26〜2027-03-31）外であるため日付を空欄にしdate_statusをunknownとして抽出。",
-  "status": "unchanged",
-  "first_seen": "2026-10-26",
-  "last_updated": "2026-10-26",
-  "last_checked": "2026-10-26",
-  "year": "",
-  "estimate": "",
-  "estimate_basis": "",
-  "history": [
-   {
-    "date": "2026-10-26",
-    "change": "新規検出（主催者HP（既知URL）：スマート農業EXPO 2026 (農業WEEK内展示)）"
-   },
-   {
-    "date": "2026-11-16",
-    "change": "要確認の理由がなくなったため自動で解除"
-   }
-  ]
- },
- {
   "id": "evt_8c67e3ed",
   "event_name": "農業WEEK - スマート農業EXPO 北海道展",
   "parent_event_name": "農業WEEK",
@@ -18637,6 +17018,46 @@
    {
     "date": "2026-10-05",
     "change": "新規検出（主催者HP（既知URL）：防犯防災総合展）"
+   }
+  ]
+ },
+ {
+  "id": "evt_afa887b1",
+  "event_name": "食品工場 Week 東京 - 自動化・DX",
+  "parent_event_name": "食品工場 Week 東京",
+  "sub_event_name": "自動化・DX",
+  "start_date": "",
+  "end_date": "",
+  "date_status": "unknown",
+  "venue": "幕張メッセ",
+  "prefecture": "千葉県",
+  "region": "関東",
+  "categories": [
+   "AI・DX",
+   "IoT・センサ",
+   "ドローン・ロボット"
+  ],
+  "summary": "食品工場 Week 東京内で開催される自動化・DXに特化した構成展示会です。食品工場の自動化、ロボット導入、DX推進に関する最新の技術やサービスが一堂に出展し、製造現場の効率化や課題解決を目指す食品・飲料メーカーの担当者が多数来場します。",
+  "url": "https://www.foodtechjapan.jp/tokyo/ja-jp.html",
+  "source": "主催者HP（既知URL）：食品工場 Week 東京 2026",
+  "source_type": "known_url",
+  "keywords": [
+   "DX",
+   "ロボット"
+  ],
+  "confidence": 70,
+  "reason": "ページ内に記載されている食品工場 Week 東京の開催日は2027年12月1日～3日ですが、指定された対象期間（2026-12-21 ～ 2027-05-31）の範囲外であるため、日付を空欄かつunknownとしています。対象期間外ですが次回開催の情報として抽出対象としています。／要確認：重複疑い：evt_40ac89c6「食品工場 Week 東京 - 工場の自動化・DX」",
+  "status": "needs_review",
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "year": "",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "change": "新規検出（主催者HP（既知URL）：食品工場 Week 東京 2026）"
    }
   ]
  },
