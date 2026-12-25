@@ -18547,6 +18547,44 @@
   ]
  },
  {
+  "id": "evt_c1a06869",
+  "event_name": "第40回日本泌尿器内視鏡・ロボティクス学会総会",
+  "parent_event_name": "第40回日本泌尿器内視鏡・ロボティクス学会総会",
+  "sub_event_name": "",
+  "start_date": "2026-11-19",
+  "end_date": "2026-11-21",
+  "date_status": "fixed",
+  "venue": "神戸国際展示場",
+  "prefecture": "兵庫県",
+  "region": "近畿",
+  "categories": [
+   "ドローン・ロボット"
+  ],
+  "summary": "第40回日本泌尿器内視鏡・ロボティクス学会総会は、泌尿器領域における内視鏡手術やロボット支援手術の最新の知見、技術、研究成果を発表・議論するための医学系学会です。全国から多くの専門医や医療従事者が集まり、医療ロボットの進歩と臨床応用に関する活発な情報交換が行われます。",
+  "url": "https://kobe-cc.jp/ja/visitors/upcoming-events/",
+  "source": "展示会場HP：神戸国際展示場",
+  "source_type": "venue",
+  "keywords": [
+   "Wi-Fi",
+   "通信"
+  ],
+  "confidence": 95,
+  "reason": "ロボティクス関連の医療学会であり、指定期間内（2026-11-19〜2026-11-21）に日本国内で開催されるため。",
+  "status": "unchanged",
+  "first_seen": "2026-11-02",
+  "last_updated": "2026-11-02",
+  "last_checked": "2026-11-16",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-11-02",
+    "change": "新規検出（展示会場HP：神戸国際展示場）"
+   }
+  ]
+ },
+ {
   "id": "evt_f3605e63",
   "event_name": "第15回次世代ものづくり基盤技術産業展2026",
   "parent_event_name": "第15回次世代ものづくり基盤技術産業展2026",
