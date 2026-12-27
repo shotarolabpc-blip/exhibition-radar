@@ -18619,5 +18619,1311 @@
     "change": "新規検出（展示会場HP：ポートメッセなごや）"
    }
   ]
+ },
+ {
+  "id": "evt_0e5c976c",
+  "event_name": "第9回［名古屋］オートモーティブ ワールド -クルマの先端技術展- - 第2回［名古屋］クルマのサステナブル技術展（SuM-TEC 名古屋）",
+  "parent_event_name": "第9回［名古屋］オートモーティブ ワールド -クルマの先端技術展-",
+  "sub_event_name": "第2回［名古屋］クルマのサステナブル技術展（SuM-TEC 名古屋）",
+  "start_date": "2026-11-25",
+  "end_date": "2026-11-27",
+  "date_status": "fixed",
+  "venue": "Aichi Sky Expo",
+  "prefecture": "愛知県",
+  "region": "中部",
+  "categories": [
+   "AI・DX",
+   "IoT・センサ"
+  ],
+  "summary": "自動車産業におけるカーボンニュートラルや持続可能なものづくりをテーマにした先進的な技術展です。リサイクル技術、環境配慮型材料、CO2削減ソリューションなど、環境負荷低減を実現するための多様なアプローチやシステムが一堂に会し、業界の持続可能な発展に貢献します。",
+  "url": "https://www.aichiskyexpo.com/ase-event/",
+  "source": "展示会場HP：Aichi Sky Expo",
+  "source_type": "venue",
+  "keywords": [],
+  "confidence": 90,
+  "reason": "オートモーティブワールドの構成展であり、対象期間内に該当するため。",
+  "status": "unchanged",
+  "first_seen": "2026-11-23",
+  "last_updated": "2026-11-23",
+  "last_checked": "2026-11-23",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-11-23",
+    "change": "新規検出（展示会場HP：Aichi Sky Expo）"
+   }
+  ]
+ },
+ {
+  "id": "evt_0ec20b6d",
+  "event_name": "第9回［名古屋］EV・HV・FCV技術展 (EV JAPAN 名古屋)",
+  "parent_event_name": "第9回［名古屋］EV・HV・FCV技術展 (EV JAPAN 名古屋)",
+  "sub_event_name": "",
+  "start_date": "2026-11-25",
+  "end_date": "2026-11-27",
+  "date_status": "fixed",
+  "venue": "ホールC,D,E,F",
+  "prefecture": "",
+  "region": "",
+  "categories": [
+   "IoT・センサ"
+  ],
+  "summary": "EV・HV・FCV技術展は、電動車両に搭載されるIoT制御システムやバッテリーマネジメント、車載通信技術を展示するイベントです。電動化とデジタル化が交差する領域での最新技術が集結します。",
+  "url": "https://www.aichiskyexpo.com/ase-event/",
+  "source": "展示会場HP：Aichi Sky Expo",
+  "source_type": "venue",
+  "keywords": [],
+  "confidence": 88,
+  "reason": "電動車両の制御・通信はIoT領域に該当すると判断し、期間が対象期間内であるため。",
+  "status": "unchanged",
+  "first_seen": "2026-11-25",
+  "last_updated": "2026-11-25",
+  "last_checked": "2026-11-25",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-11-25",
+    "change": "新規検出（展示会場HP：Aichi Sky Expo）"
+   }
+  ]
+ },
+ {
+  "id": "evt_12d5ebae",
+  "event_name": "[名古屋] スマート物流 EXPO",
+  "parent_event_name": "[名古屋] スマート物流 EXPO",
+  "sub_event_name": "",
+  "start_date": "2026-11-25",
+  "end_date": "2026-11-27",
+  "date_status": "fixed",
+  "venue": "Aichi Sky Expo",
+  "prefecture": "愛知県",
+  "region": "中部",
+  "categories": [
+   "AI・DX",
+   "IoT・センサ",
+   "ドローン・ロボット",
+   "スマートシティ・自治体DX"
+  ],
+  "summary": "運輸や倉庫業、荷主企業が直面する人手不足や業務効率化、物流DXなどの課題を解決するためのAI、システム、ロボット、設備・サービスが一堂に出展する中部最大級の物流総合展です。最新の業界動向が学べるセミナーや特別企画も多数開催されます。",
+  "url": "https://www.smart-logistic.jp/nagoya/ja-jp.html",
+  "source": "主催者HP（既知URL）：第5回 名古屋 スマート物流 EXPO",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "IT",
+   "IoT",
+   "ドローン",
+   "ロボット",
+   "人工知能",
+   "生成AI"
+  ],
+  "confidence": 100,
+  "reason": "指定されたURLのページから正確な日程、会場、イベント名、およびIT・ロボット等に関連する情報を取得できました。",
+  "status": "unchanged",
+  "first_seen": "2026-10-19",
+  "last_updated": "2026-10-19",
+  "last_checked": "2026-11-16",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-19",
+    "change": "新規検出（主催者HP（既知URL）：第5回 名古屋 スマート物流 EXPO）"
+   }
+  ]
+ },
+ {
+  "id": "evt_133cf5a6",
+  "event_name": "レジャー&アウトドアジャパン2026",
+  "parent_event_name": "レジャー&アウトドアジャパン2026",
+  "sub_event_name": "",
+  "start_date": "2026-11-25",
+  "end_date": "2026-11-27",
+  "date_status": "fixed",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "アトラクション、屋内レジャー、グランピング、集客施設向けソリューションが集まる専門展示会。レジャー施設運営や体験型サービスの高度化に関する商談の場として開催される。",
+  "url": "https://leisure-japan.jp/",
+  "source": "既存Excel取込",
+  "source_type": "import",
+  "keywords": [],
+  "confidence": 90,
+  "reason": "既存の展示会イベントリストから取込",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-10-05",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   }
+  ]
+ },
+ {
+  "id": "evt_285ff9ec",
+  "event_name": "第6回［名古屋］スマート物流 EXPO",
+  "parent_event_name": "第6回［名古屋］スマート物流 EXPO",
+  "sub_event_name": "",
+  "start_date": "2026-11-25",
+  "end_date": "2026-11-27",
+  "date_status": "fixed",
+  "venue": "ホールC,D,E,F",
+  "prefecture": "",
+  "region": "",
+  "categories": [
+   "IoT・センサ"
+  ],
+  "summary": "2026年11月25日から27日まで、愛知県国際展示場ホールC～Fで開催される第6回スマート物流EXPOは、物流業界のDXやIoT活用事例を中心に、最新の自動化・ロボティクス技術を展示する総合イベントです。物流の効率化やトレーサビリティ向上に関心のある企業・研究者が一堂に会します。",
+  "url": "https://www.aichiskyexpo.com/ase-event/",
+  "source": "展示会場HP：Aichi Sky Expo",
+  "source_type": "venue",
+  "keywords": [],
+  "confidence": 95,
+  "reason": "イベント名と開催期間が対象期間内で、物流DX・IoTに直結するため高い関連性があると判断した。",
+  "status": "unchanged",
+  "first_seen": "2026-11-25",
+  "last_updated": "2026-11-25",
+  "last_checked": "2026-11-25",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-11-25",
+    "change": "新規検出（展示会場HP：Aichi Sky Expo）"
+   }
+  ]
+ },
+ {
+  "id": "evt_3017b7ae",
+  "event_name": "ファクトリーイノベーション Week - ロボデックス -ロボット開発・活用展-",
+  "parent_event_name": "ファクトリーイノベーション Week",
+  "sub_event_name": "ロボデックス -ロボット開発・活用展-",
+  "start_date": "2026-11-25",
+  "end_date": "2026-11-27",
+  "date_status": "fixed",
+  "venue": "Aichi Sky Expo",
+  "prefecture": "愛知県",
+  "region": "中部",
+  "categories": [
+   "AI・DX",
+   "ドローン・ロボット"
+  ],
+  "summary": "中部・近畿地方のロボットユーザーやメーカーが出展するロボット開発・活用の専門展。産業用ロボット、AGV、アシストスーツをはじめ、センサや周辺設備、フィジカルAIまで最新の自動化技術が一堂に集結します。製造業の現場効率化や自動化を推進する経営層や技術者にとって、最適な製品やパートナーと出会える貴重なビジネスの場となっています。同時開催展も含め多数の最新ソリューションが展示されます。",
+  "url": "https://www.fiweek.jp/nagoya/ja-jp/about/robo.html",
+  "source": "主催者HP（既知URL）：Factory Innovation Week 名古屋 Factory Innovation Week 2025 第8回 名古屋 ロボデックス",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "IT",
+   "センサ",
+   "ロボット",
+   "人工知能",
+   "生成AI"
+  ],
+  "confidence": 100,
+  "reason": "指定されたURLのページから2026年11月に開催されるロボデックスの正確な会期、会場、およびイベント情報を取得できたため。",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-11-16",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "新規検出（主催者HP（既知URL）：Factory Innovation Week 名古屋 Factory Innovation Week 2025 第8回 名古屋 ロボデックス）"
+   }
+  ]
+ },
+ {
+  "id": "evt_3ace3e83",
+  "event_name": "［名古屋］ファクトリーイノベーション Week 2026",
+  "parent_event_name": "［名古屋］ファクトリーイノベーション Week 2026",
+  "sub_event_name": "",
+  "start_date": "2026-11-25",
+  "end_date": "2026-11-27",
+  "date_status": "fixed",
+  "venue": "ホールC,D,E,F",
+  "prefecture": "",
+  "region": "",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "同期間に開催されるファクトリーイノベーションWeekは、製造現場のデジタルトランスフォーメーション（DX）やAI活用をテーマに、スマートファクトリー実装事例やソリューションを展示・講演するイベントです。製造業の競争力強化を目指す企業にとって必見の内容です。",
+  "url": "https://www.aichiskyexpo.com/ase-event/",
+  "source": "展示会場HP：Aichi Sky Expo",
+  "source_type": "venue",
+  "keywords": [],
+  "confidence": 93,
+  "reason": "イベント名に『イノベーション』と『Week』が含まれ、DX・AI関連と推測できるため高い関連性と判断。",
+  "status": "unchanged",
+  "first_seen": "2026-11-25",
+  "last_updated": "2026-11-25",
+  "last_checked": "2026-11-25",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-11-25",
+    "change": "新規検出（展示会場HP：Aichi Sky Expo）"
+   }
+  ]
+ },
+ {
+  "id": "evt_4ba81065",
+  "event_name": "第9回［名古屋］ネプコン ジャパン",
+  "parent_event_name": "第9回［名古屋］ネプコン ジャパン",
+  "sub_event_name": "",
+  "start_date": "2026-11-25",
+  "end_date": "2026-11-27",
+  "date_status": "fixed",
+  "venue": "ホールC,D,E,F",
+  "prefecture": "",
+  "region": "",
+  "categories": [
+   "その他IT"
+  ],
+  "summary": "ネプコン ジャパンは、ITソリューションやシステムインテグレーションを中心に展示する総合ITイベントです。クラウド、ビッグデータ、AI活用事例などが紹介され、企業のデジタル化支援に焦点を当てています。",
+  "url": "https://www.aichiskyexpo.com/ase-event/",
+  "source": "展示会場HP：Aichi Sky Expo",
+  "source_type": "venue",
+  "keywords": [],
+  "confidence": 85,
+  "reason": "イベント名からIT関連と推測でき、対象期間内であるが具体的なテーマが不明なためやや低めの信頼度。",
+  "status": "unchanged",
+  "first_seen": "2026-11-25",
+  "last_updated": "2026-11-25",
+  "last_checked": "2026-11-25",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-11-25",
+    "change": "新規検出（展示会場HP：Aichi Sky Expo）"
+   }
+  ]
+ },
+ {
+  "id": "evt_544996a4",
+  "event_name": "第9回［名古屋］オートモーティブ ワールド -クルマの先端技術展-",
+  "parent_event_name": "第9回［名古屋］オートモーティブ ワールド -クルマの先端技術展-",
+  "sub_event_name": "",
+  "start_date": "2026-11-25",
+  "end_date": "2026-11-27",
+  "date_status": "fixed",
+  "venue": "ホールC,D,E,F",
+  "prefecture": "",
+  "region": "",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "オートモーティブ ワールドは、車載AI、コネクテッドカー、電動化技術など先端自動車技術を総合的に展示するイベントです。自動車メーカーや部品サプライヤーがDX・AIを活用した新製品を発表します。",
+  "url": "https://www.aichiskyexpo.com/ase-event/",
+  "source": "展示会場HP：Aichi Sky Expo",
+  "source_type": "venue",
+  "keywords": [],
+  "confidence": 88,
+  "reason": "自動車の先端技術はAI・DXと密接に関係すると判断し、期間が対象期間内であるため。",
+  "status": "unchanged",
+  "first_seen": "2026-11-25",
+  "last_updated": "2026-11-25",
+  "last_checked": "2026-11-25",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-11-25",
+    "change": "新規検出（展示会場HP：Aichi Sky Expo）"
+   }
+  ]
+ },
+ {
+  "id": "evt_607c95f4",
+  "event_name": "ネプコン ジャパン - エレクトロニクス 開発・実装展",
+  "parent_event_name": "ネプコン ジャパン",
+  "sub_event_name": "エレクトロニクス 開発・実装展",
+  "start_date": "2026-11-25",
+  "end_date": "2026-11-27",
+  "date_status": "fixed",
+  "venue": "Aichi Sky Expo",
+  "prefecture": "愛知県",
+  "region": "中部",
+  "categories": [
+   "IoT・センサ"
+  ],
+  "summary": "ネプコン ジャパン内で開催されるエレクトロニクス開発・実装展は、電子機器の多機能化・高性能化を支える世界最先端の電子部品・材料や製造・実装・検査装置が一堂に会する中部地域最大級の展示会です。半導体やセンサ、自動車関連メーカーなどが多数来場し、最新技術の導入や課題解決に向けた商談が行われます。",
+  "url": "https://www.nepconjapan.jp/nagoya/ja-jp.html",
+  "source": "主催者HP（既知URL）：第８回 ネプコン ジャパン",
+  "source_type": "known_url",
+  "keywords": [
+   "通信",
+   "生成AI",
+   "AI",
+   "データ活用",
+   "センサ",
+   "ロボット",
+   "情報通信",
+   "IT",
+   "テクノロジー"
+  ],
+  "confidence": 100,
+  "reason": "ページ内に記載されているイベント名、会期、会場の情報を正確に抽出しました。",
+  "status": "unchanged",
+  "first_seen": "2026-11-02",
+  "last_updated": "2026-11-02",
+  "last_checked": "2026-11-02",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-11-02",
+    "change": "新規検出（主催者HP（既知URL）：第８回 ネプコン ジャパン）"
+   }
+  ]
+ },
+ {
+  "id": "evt_60e20ed6",
+  "event_name": "オートモーティブ ワールド 名古屋 - クルマの設計・開発DX展",
+  "parent_event_name": "オートモーティブ ワールド 名古屋",
+  "sub_event_name": "クルマの設計・開発DX展",
+  "start_date": "2026-11-25",
+  "end_date": "2026-11-27",
+  "date_status": "fixed",
+  "venue": "Aichi Sky Expo",
+  "prefecture": "愛知県",
+  "region": "中部",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "自動車業界における設計や開発のデジタルトランスフォーメーション（DX）をテーマにした専門展です。開発期間の短縮や品質向上に寄与する各種デジタルツール、モデルベース開発などの先進的なソリューションが一堂に展示され、エンジニアの業務効率化に貢献します。",
+  "url": "https://www.automotiveworld.jp/nagoya/ja-jp.html",
+  "source": "主催者HP（既知URL）：オートモーティブ ワールド 名古屋展",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "IT",
+   "セキュリティ",
+   "データ活用",
+   "ロボット",
+   "自動運転"
+  ],
+  "confidence": 95,
+  "reason": "設計・開発DXおよびAI等のIT関連技術を扱う構成展であるため。",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-11-09",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "新規検出（主催者HP（既知URL）：オートモーティブ ワールド 名古屋展）"
+   }
+  ]
+ },
+ {
+  "id": "evt_6d07c49e",
+  "event_name": "POWTEX 国際粉体工業展",
+  "parent_event_name": "POWTEX 国際粉体工業展",
+  "sub_event_name": "",
+  "start_date": "2026-11-25",
+  "end_date": "2026-11-27",
+  "date_status": "fixed",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "その他IT"
+  ],
+  "summary": "粉体技術に特化した国内最大級の専門展示会。粉粒体の製造、搬送、計測、解析、プロセス制御技術が集まり、製造業・化学産業の技術交流の場となる。",
+  "url": "https://powtex.com/tokyo/",
+  "source": "既存Excel取込",
+  "source_type": "import",
+  "keywords": [],
+  "confidence": 90,
+  "reason": "既存の展示会イベントリストから取込",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-10-05",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   }
+  ]
+ },
+ {
+  "id": "evt_74d5ddfc",
+  "event_name": "オートモーティブ ワールド 名古屋 - [国際]カーエレクトロニクス技術展",
+  "parent_event_name": "オートモーティブ ワールド 名古屋",
+  "sub_event_name": "[国際]カーエレクトロニクス技術展",
+  "start_date": "2026-11-25",
+  "end_date": "2026-11-27",
+  "date_status": "fixed",
+  "venue": "Aichi Sky Expo",
+  "prefecture": "愛知県",
+  "region": "中部",
+  "categories": [
+   "IoT・センサ"
+  ],
+  "summary": "オートモーティブ ワールド 名古屋内で開催されるカーエレクトロニクス技術に関する専門展示会です。ECUやE/Eアーキテクチャなど、クルマの電子化に必須となる最先端の半導体、電子部品、材料が一堂に出展し、中部・近畿地方の自動車メーカーやサプライヤーとの活発な商談や技術相談が行われます。",
+  "url": "https://www.automotiveworld.jp/nagoya/ja-jp.html",
+  "source": "主催者HP（既知URL）：オートモーティブ ワールド 名古屋展",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "IT",
+   "セキュリティ",
+   "データ活用",
+   "ロボット",
+   "自動運転"
+  ],
+  "confidence": 95,
+  "reason": "自動車の電子化・半導体関連の構成展であり、IT・IoT分野に関連するため。",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-11-09",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "新規検出（主催者HP（既知URL）：オートモーティブ ワールド 名古屋展）"
+   }
+  ]
+ },
+ {
+  "id": "evt_77a94b4d",
+  "event_name": "第4回［名古屋］SDV EXPO -車載ソフトウェア開発展-",
+  "parent_event_name": "第4回［名古屋］SDV EXPO -車載ソフトウェア開発展-",
+  "sub_event_name": "",
+  "start_date": "2026-11-25",
+  "end_date": "2026-11-27",
+  "date_status": "fixed",
+  "venue": "ホールC,D,E,F",
+  "prefecture": "",
+  "region": "",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "車載ソフトウェア開発に特化した第4回SDV EXPOは、AI・機械学習を活用した自動運転アルゴリズムや車載システムのDX事例を紹介する展示会です。自動車メーカーや開発ベンダーが最新技術を披露し、業界の技術標準化を議論します。",
+  "url": "https://www.aichiskyexpo.com/ase-event/",
+  "source": "展示会場HP：Aichi Sky Expo",
+  "source_type": "venue",
+  "keywords": [],
+  "confidence": 90,
+  "reason": "車載ソフトウェア開発はAI・DX領域に該当すると判断し、イベント期間が対象期間内であるため。",
+  "status": "unchanged",
+  "first_seen": "2026-11-25",
+  "last_updated": "2026-11-25",
+  "last_checked": "2026-11-25",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-11-25",
+    "change": "新規検出（展示会場HP：Aichi Sky Expo）"
+   }
+  ]
+ },
+ {
+  "id": "evt_78469d84",
+  "event_name": "第9回［名古屋］カーエレクトロニクス技術展 (カーエレ 名古屋)",
+  "parent_event_name": "第9回［名古屋］カーエレクトロニクス技術展 (カーエレ 名古屋)",
+  "sub_event_name": "",
+  "start_date": "2026-11-25",
+  "end_date": "2026-11-27",
+  "date_status": "fixed",
+  "venue": "ホールC,D,E,F",
+  "prefecture": "",
+  "region": "",
+  "categories": [
+   "IoT・センサ"
+  ],
+  "summary": "カーエレクトロニクス技術展は、車載IoTデバイスや通信モジュール、センサ技術を中心に展示するイベントです。車両とインフラの連携やデータ活用に関心のある企業が最新ソリューションを紹介します。",
+  "url": "https://www.aichiskyexpo.com/ase-event/",
+  "source": "展示会場HP：Aichi Sky Expo",
+  "source_type": "venue",
+  "keywords": [],
+  "confidence": 90,
+  "reason": "イベント名に『エレクトロニクス』と『IoT』が含まれ、対象領域と合致するため高い信頼度。",
+  "status": "unchanged",
+  "first_seen": "2026-11-25",
+  "last_updated": "2026-11-25",
+  "last_checked": "2026-11-25",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-11-25",
+    "change": "新規検出（展示会場HP：Aichi Sky Expo）"
+   }
+  ]
+ },
+ {
+  "id": "evt_78a333c6",
+  "event_name": "オートモーティブ ワールド 名古屋 - EV・HV・FCV技術展",
+  "parent_event_name": "オートモーティブ ワールド 名古屋",
+  "sub_event_name": "EV・HV・FCV技術展",
+  "start_date": "2026-11-25",
+  "end_date": "2026-11-27",
+  "date_status": "fixed",
+  "venue": "Aichi Sky Expo",
+  "prefecture": "愛知県",
+  "region": "中部",
+  "categories": [
+   "IoT・センサ"
+  ],
+  "summary": "電動化車両の開発に特化した専門展示会であり、e-AxleやX in 1を進化させるモータ、インバータ、電池技術などが一堂に集結します。次世代自動車の普及に向けた最新テクノロジーが紹介され、自動車業界のエンジニアにとって重要な情報収集とビジネスづくりの場となります。",
+  "url": "https://www.automotiveworld.jp/nagoya/ja-jp.html",
+  "source": "主催者HP（既知URL）：オートモーティブ ワールド 名古屋展",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "セキュリティ",
+   "ロボット",
+   "自動運転",
+   "IT"
+  ],
+  "confidence": 90,
+  "reason": "オートモーティブ ワールド 名古屋の構成展であり、EV・HV・FCVに関する先端技術展であるため。",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-10-05",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "新規検出（主催者HP（既知URL）：オートモーティブ ワールド 名古屋展）"
+   }
+  ]
+ },
+ {
+  "id": "evt_7e7a24cb",
+  "event_name": "オートモーティブ ワールド 名古屋 - SDV EXPO",
+  "parent_event_name": "オートモーティブ ワールド 名古屋",
+  "sub_event_name": "SDV EXPO",
+  "start_date": "2026-11-25",
+  "end_date": "2026-11-27",
+  "date_status": "fixed",
+  "venue": "Aichi Sky Expo",
+  "prefecture": "愛知県",
+  "region": "中部",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "ソフトウェア・ディファインド・ビークル（SDV）およびソフトウェアの開発効率化を強力に支援する専門技術展です。クルマのデジタル化やコネクティッド化に不可欠なソフトウェアソリューションや最新の開発環境、関連サービスが出展し、業界の注目を集めています。",
+  "url": "https://www.automotiveworld.jp/nagoya/ja-jp.html",
+  "source": "主催者HP（既知URL）：オートモーティブ ワールド 名古屋展",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "IT",
+   "セキュリティ",
+   "データ活用",
+   "ロボット",
+   "自動運転"
+  ],
+  "confidence": 95,
+  "reason": "ソフトウェア開発やDXに関連する構成展であり、対象条件に合致するため。",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-11-09",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "新規検出（主催者HP（既知URL）：オートモーティブ ワールド 名古屋展）"
+   }
+  ]
+ },
+ {
+  "id": "evt_8240e0c7",
+  "event_name": "［名古屋］ファクトリーイノベーション Week 2026",
+  "parent_event_name": "［名古屋］ファクトリーイノベーション Week 2026",
+  "sub_event_name": "",
+  "start_date": "2026-11-25",
+  "end_date": "2026-11-27",
+  "date_status": "fixed",
+  "venue": "Aichi Sky Expo",
+  "prefecture": "愛知県",
+  "region": "中部",
+  "categories": [
+   "AI・DX",
+   "IoT・センサ",
+   "ドローン・ロボット"
+  ],
+  "summary": "製造業のDX、IoTソリューション、AI、FA・ロボットなど、工場自動化やスマートファクトリー化を推進するための最先端技術が集まる展示会です。製造現場の生産性向上や予知保全、遠隔監視など多様なデジタル技術や製品が紹介されます。",
+  "url": "https://www.aichiskyexpo.com/ase-event/",
+  "source": "展示会場HP：Aichi Sky Expo",
+  "source_type": "venue",
+  "keywords": [],
+  "confidence": 95,
+  "reason": "ファクトリーイノベーションWeekは製造業のDXやIoT関連の主要展示会であり、対象期間内に開催されるため。",
+  "status": "unchanged",
+  "first_seen": "2026-11-02",
+  "last_updated": "2026-11-02",
+  "last_checked": "2026-11-23",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-11-02",
+    "change": "新規検出（展示会場HP：Aichi Sky Expo）"
+   }
+  ]
+ },
+ {
+  "id": "evt_86b2a970",
+  "event_name": "第9回［名古屋］オートモーティブ ワールド -クルマの先端技術展- - 第4回［名古屋］SDV EXPO -車載ソフトウェア開発展-",
+  "parent_event_name": "第9回［名古屋］オートモーティブ ワールド -クルマの先端技術展-",
+  "sub_event_name": "第4回［名古屋］SDV EXPO -車載ソフトウェア開発展-",
+  "start_date": "2026-11-25",
+  "end_date": "2026-11-27",
+  "date_status": "fixed",
+  "venue": "Aichi Sky Expo",
+  "prefecture": "愛知県",
+  "region": "中部",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "第4回［名古屋］SDV EXPOは、ソフトウェア定義車両（SDV）の実現に不可欠な車載ソフトウェア開発ツール、OS、AI技術、セキュリティ対策などが集結する専門展です。自動車のIT化とデジタル化を推進する最先端のソリューションが一堂に会し、自動車業界のエンジニアから高い関心を集めています。",
+  "url": "https://www.aichiskyexpo.com/ase-event/",
+  "source": "展示会場HP：Aichi Sky Expo",
+  "source_type": "venue",
+  "keywords": [],
+  "confidence": 95,
+  "reason": "AI・DX、IoT、ロボットに関連する物流の先端技術展であり、指定期間内に開催されるため。",
+  "status": "unchanged",
+  "first_seen": "2026-11-09",
+  "last_updated": "2026-11-09",
+  "last_checked": "2026-11-23",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-11-09",
+    "change": "新規検出（展示会場HP：Aichi Sky Expo）"
+   }
+  ]
+ },
+ {
+  "id": "evt_8eddc44c",
+  "event_name": "北海道スマート農業SUMMIT2026",
+  "parent_event_name": "北海道スマート農業SUMMIT2026",
+  "sub_event_name": "",
+  "start_date": "2026-11-25",
+  "end_date": "2026-11-25",
+  "date_status": "fixed",
+  "venue": "札幌コンベンションセンター",
+  "prefecture": "北海道",
+  "region": "北海道・東北",
+  "categories": [
+   "AI・DX",
+   "IoT・センサ",
+   "スマートシティ・自治体DX"
+  ],
+  "summary": "北海道スマート農業SUMMIT2026は、最先端のITやIoT技術を活用したスマート農業の普及と発展を目指すイベントです。農業分野における人手不足の解消や生産性向上のための最新ソリューション、ドローンやロボット技術、データ活用に関する講演や展示が行われ、一次産業の未来を切り拓くための情報発信と関係者間の活発な交流が行われる重要な場となります。",
+  "url": "https://www.sora-scc.jp/event/",
+  "source": "展示会場HP：札幌コンベンションセンター",
+  "source_type": "venue",
+  "keywords": [],
+  "confidence": 95,
+  "reason": "タイトルに「スマート農業」かつICT・IoT活用が明示されており、対象カテゴリのIoTに該当すると判断したため",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-11-25",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "新規検出（展示会場HP：札幌コンベンションセンター）"
+   }
+  ]
+ },
+ {
+  "id": "evt_95f8b6a8",
+  "event_name": "第9回［名古屋］ネプコン ジャパン",
+  "parent_event_name": "第9回［名古屋］ネプコン ジャパン",
+  "sub_event_name": "",
+  "start_date": "2026-11-25",
+  "end_date": "2026-11-27",
+  "date_status": "fixed",
+  "venue": "Aichi Sky Expo",
+  "prefecture": "愛知県",
+  "region": "中部",
+  "categories": [
+   "IoT・センサ"
+  ],
+  "summary": "エレクトロニクス製造・実装技術の総合展であり、半導体パッケージング、電子部品、表面実装機、検査装置など最先端のモノづくり技術が出展されます。エレクトロニクス産業の発展を支える高度な技術やデバイスが集結する重要なイベントです。",
+  "url": "https://www.aichiskyexpo.com/ase-event/",
+  "source": "展示会場HP：Aichi Sky Expo",
+  "source_type": "venue",
+  "keywords": [],
+  "confidence": 95,
+  "reason": "ネプコンジャパンは電子製造・実装技術の展示会であり、オートモーティブワールドと同時開催かつ指定期間内であるため。",
+  "status": "unchanged",
+  "first_seen": "2026-11-02",
+  "last_updated": "2026-11-02",
+  "last_checked": "2026-11-23",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-11-02",
+    "change": "新規検出（展示会場HP：Aichi Sky Expo）"
+   }
+  ]
+ },
+ {
+  "id": "evt_c78918d1",
+  "event_name": "FOOD CROSS HOKKAIDO 2026",
+  "parent_event_name": "FOOD CROSS HOKKAIDO 2026",
+  "sub_event_name": "",
+  "start_date": "2026-11-25",
+  "end_date": "2026-11-25",
+  "date_status": "fixed",
+  "venue": "札幌コンベンションセンター",
+  "prefecture": "北海道",
+  "region": "北海道・東北",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "北海道経済産業局が、FOOD CROSS HOKKAIDO 2026において、「バイオものづくり×フードテックブース」への出展者を募集しています。これは、食の未来を創造するイベントで、関連技術の展示や商談の機会が期待できます。",
+  "url": "https://hokkaido-foodtech2026.com/",
+  "source": "主催者HP（既知URL）：FOOD CROSS HOKKAIDO 2026",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "テクノロジー",
+   "自治体",
+   "通信"
+  ],
+  "confidence": 95,
+  "reason": "日本国内開催であり、対象期間内の2026年11月25日に開催が固定されているIT・AI・IoT関連のフードテック展示会情報を正確に抽出しました。",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-11-23",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   }
+  ]
+ },
+ {
+  "id": "evt_d18d26b1",
+  "event_name": "第9回［名古屋］オートモーティブ ワールド -クルマの先端技術展- - 第9回［名古屋］EV・HV・FCV技術展 (EV JAPAN 名古屋)",
+  "parent_event_name": "第9回［名古屋］オートモーティブ ワールド -クルマの先端技術展-",
+  "sub_event_name": "第9回［名古屋］EV・HV・FCV技術展 (EV JAPAN 名古屋)",
+  "start_date": "2026-11-25",
+  "end_date": "2026-11-27",
+  "date_status": "fixed",
+  "venue": "Aichi Sky Expo",
+  "prefecture": "愛知県",
+  "region": "中部",
+  "categories": [
+   "IoT・センサ"
+  ],
+  "summary": "EV、HV、FCVの普及に不可欠なモーター、インバーター、充電設備、バッテリーなどの電動化技術が出展される専門展示会。自動車業界のカーボンニュートラルや電動化シフトを加速させるための最新技術やデバイスが集結し、多くのエンジニアが来場します。",
+  "url": "https://www.aichiskyexpo.com/ase-event/",
+  "source": "展示会場HP：Aichi Sky Expo",
+  "source_type": "venue",
+  "keywords": [],
+  "confidence": 95,
+  "reason": "指定期間内で電動車両の先端技術やシステムに関する展示会であり、条件に合致するため。",
+  "status": "unchanged",
+  "first_seen": "2026-11-02",
+  "last_updated": "2026-11-02",
+  "last_checked": "2026-11-23",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-11-02",
+    "change": "新規検出（展示会場HP：Aichi Sky Expo）"
+   }
+  ]
+ },
+ {
+  "id": "evt_e2b35bca",
+  "event_name": "オートモーティブ ワールド [秋] - SDV EXPO [秋] -車載ソフトウェア開発展-",
+  "parent_event_name": "オートモーティブ ワールド [秋]",
+  "sub_event_name": "SDV EXPO [秋] -車載ソフトウェア開発展-",
+  "start_date": "2026-11-25",
+  "end_date": "2026-11-27",
+  "date_status": "fixed",
+  "venue": "幕張メッセ",
+  "prefecture": "千葉県",
+  "region": "関東",
+  "categories": [
+   "AI・DX",
+   "セキュリティ"
+  ],
+  "summary": "日欧米の主要団体が集結し、SDV（ソフトウェア・ディファインド・ビークル）を実現するための最新ソフトウェア技術や車載OS、セキュリティ対策に関するソリューションが世界中から集結する専門展です。自動車のソフトウェア化が進む中、次世代の車載開発をリードする技術者が多数来場します。",
+  "url": "https://www.automotiveworld.jp/autumn/ja-jp.html",
+  "source": "主催者HP（既知URL）：オートモーティブワールド【秋】2026",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "IT",
+   "セキュリティ"
+  ],
+  "confidence": 95,
+  "reason": "車載ソフトウェアやSDV、セキュリティに関連する構成展であるため。",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-11-02",
+  "last_checked": "2026-11-02",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "新規検出（主催者HP（既知URL）：オートモーティブワールド【秋】2026）"
+   },
+   {
+    "date": "2026-10-28",
+    "change": "要確認の理由がなくなったため自動で解除"
+   },
+   {
+    "date": "2026-11-02",
+    "change": "更新：日程確定、開始日：（なし）→2026-11-25、終了日：（なし）→2026-11-27"
+   }
+  ]
+ },
+ {
+  "id": "evt_e7467058",
+  "event_name": "[名古屋] ファクトリーイノベーション Week - スマート工場 EXPO",
+  "parent_event_name": "[名古屋] ファクトリーイノベーション Week",
+  "sub_event_name": "スマート工場 EXPO",
+  "start_date": "2026-11-25",
+  "end_date": "2026-11-27",
+  "date_status": "fixed",
+  "venue": "Aichi Sky Expo",
+  "prefecture": "愛知県",
+  "region": "中部",
+  "categories": [
+   "AI・DX",
+   "IoT・センサ",
+   "ドローン・ロボット"
+  ],
+  "summary": "スマート工場 EXPOは、製造業向けIoT、AI、FA・ロボットなど生産効率化を実現する最新技術が一堂に出展する中部最大級の展示会です。遠隔監視や予兆保全、見える化ソリューション、デジタルツイン、生産管理システムなど、製造革新をもたらす先進的な製品やサービスが多数集結します。AIやDXを活用した現場の効率化やスマート化を推進するための商談・情報収集の場として、多くの製造業関係者が来場します。",
+  "url": "https://www.fiweek.jp/nagoya/ja-jp/about/sfe.html",
+  "source": "主催者HP（既知URL）：Factory Innovation Week 名古屋 Factory Innovation Week 2025 第8回 名古屋 スマート工場EXPO",
+  "source_type": "known_url",
+  "keywords": [
+   "AI",
+   "DX",
+   "IT",
+   "IoT",
+   "ロボット",
+   "人工知能",
+   "生成AI"
+  ],
+  "confidence": 100,
+  "reason": "ページ情報より、総合展名と構成展名、正確な開催期間（2026年11月25日～27日）、会場（Aichi Sky Expo）が明確に確認できたため。",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-11-16",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "新規検出（主催者HP（既知URL）：Factory Innovation Week 名古屋 Factory Innovation Week 2025 第8回 名古屋 スマート工場EXPO）"
+   }
+  ]
+ },
+ {
+  "id": "evt_ea9d6dd1",
+  "event_name": "第9回［名古屋］オートモーティブ ワールド -クルマの先端技術展- - 第9回［名古屋］自動車部品＆加工 EXPO (カーメカ 名古屋)",
+  "parent_event_name": "第9回［名古屋］オートモーティブ ワールド -クルマの先端技術展-",
+  "sub_event_name": "第9回［名古屋］自動車部品＆加工 EXPO (カーメカ 名古屋)",
+  "start_date": "2026-11-25",
+  "end_date": "2026-11-27",
+  "date_status": "fixed",
+  "venue": "Aichi Sky Expo",
+  "prefecture": "愛知県",
+  "region": "中部",
+  "categories": [
+   "IoT・センサ"
+  ],
+  "summary": "自動車の軽量化、高強度化、高精度化を実現する各種工法や加工技術、金属・樹脂部品などが一堂に出展される専門展示会です。自動車メーカーやサプライヤーの調達、生産技術、設計部門との商談の場として活用され、ものづくりの進化を支える最新のソリューションや提案が多数披露されます。",
+  "url": "https://www.aichiskyexpo.com/ase-event/",
+  "source": "展示会場HP：Aichi Sky Expo",
+  "source_type": "venue",
+  "keywords": [],
+  "confidence": 90,
+  "reason": "オートモーティブワールドの構成展であり、対象期間内に開催されるため。",
+  "status": "unchanged",
+  "first_seen": "2026-11-23",
+  "last_updated": "2026-11-23",
+  "last_checked": "2026-11-23",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-11-23",
+    "change": "新規検出（展示会場HP：Aichi Sky Expo）"
+   }
+  ]
+ },
+ {
+  "id": "evt_f9cc790e",
+  "event_name": "イベントJAPAN2026（第17回）",
+  "parent_event_name": "イベントJAPAN2026（第17回）",
+  "sub_event_name": "",
+  "start_date": "2026-11-25",
+  "end_date": "2026-11-27",
+  "date_status": "fixed",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "イベント運営、集客、販促、デジタル演出、イベントテクノロジーなどを対象とした専門展示会。自治体や企業のプロモーション・集客施策に関する製品・サービスが出展する。",
+  "url": "https://www.intercross-com.co.jp/event-japan/",
+  "source": "主催者HP（既知URL）：レジャー&アウトドアジャパン2026",
+  "source_type": "known_url",
+  "keywords": [
+   "DX",
+   "IT",
+   "IoT",
+   "エッジ",
+   "ネットワーク",
+   "ロボット",
+   "映像",
+   "自治体",
+   "通信"
+  ],
+  "confidence": 90,
+  "reason": "レジャー産業やイベントDXに関連する展示会が含まれるが、IT・無線・AI等の主要テーマとの直接的な合致度はやや低い。",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-11-23",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   }
+  ]
+ },
+ {
+  "id": "evt_ff5a1191",
+  "event_name": "第9回［名古屋］オートモーティブ ワールド -クルマの先端技術展- - 第9回［名古屋］カーエレクトロニクス技術展 (カーエレ 名古屋)",
+  "parent_event_name": "第9回［名古屋］オートモーティブ ワールド -クルマの先端技術展-",
+  "sub_event_name": "第9回［名古屋］カーエレクトロニクス技術展 (カーエレ 名古屋)",
+  "start_date": "2026-11-25",
+  "end_date": "2026-11-27",
+  "date_status": "fixed",
+  "venue": "Aichi Sky Expo",
+  "prefecture": "愛知県",
+  "region": "中部",
+  "categories": [
+   "AI・DX",
+   "IoT・センサ",
+   "セキュリティ"
+  ],
+  "summary": "第9回［名古屋］オートモーティブ ワールドの構成展として開催されるカーエレクトロニクス技術展。車載電子部品や半導体、ソフトウェア、EV向け技術など、次世代自動車の開発に欠かせない最新の電子技術やソリューションが一堂に会する中部地区最大級の展示会です。",
+  "url": "https://www.aichiskyexpo.com/ase-event/",
+  "source": "展示会場HP：Aichi Sky Expo",
+  "source_type": "venue",
+  "keywords": [],
+  "confidence": 95,
+  "reason": "指定された対象期間内であり、自動車の先端技術や電子部品、IoTやAIに関連する車載技術を扱う展示会であるため。",
+  "status": "unchanged",
+  "first_seen": "2026-11-02",
+  "last_updated": "2026-11-02",
+  "last_checked": "2026-11-23",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-11-02",
+    "change": "新規検出（展示会場HP：Aichi Sky Expo）"
+   }
+  ]
+ },
+ {
+  "id": "evt_76bd65b3",
+  "event_name": "DXセミナー＆情報交換会",
+  "parent_event_name": "DXセミナー＆情報交換会",
+  "sub_event_name": "",
+  "start_date": "2026-11-26",
+  "end_date": "2026-11-26",
+  "date_status": "fixed",
+  "venue": "沖縄コンベンションセンター",
+  "prefecture": "沖縄県",
+  "region": "九州・沖縄",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "沖縄コンベンションセンターで開催されるDXセミナー＆情報交換会は、企業のデジタルトランスフォーメーション推進を目的としたイベントです。最新のDX動向に関する講演や参加者同士の情報交換が行われ、地域企業のIT活用や業務効率化を支援します。",
+  "url": "https://docs.google.com/forms/d/e/1FAIpQLSdXRM6ijQNH4_MIF1dU8vpvci3mw8Yuhz6Os8UwAHOVY6Wl0Q/viewform",
+  "source": "展示会場HP：沖縄コンベンションセンター",
+  "source_type": "venue",
+  "keywords": [
+   "DX"
+  ],
+  "confidence": 95,
+  "reason": "指定された対象期間内（2026-11-26）に沖縄コンベンションセンターで開催されるDX関連のセミナーイベントであるため。",
+  "status": "unchanged",
+  "first_seen": "2026-11-09",
+  "last_updated": "2026-11-09",
+  "last_checked": "2026-11-23",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-11-09",
+    "change": "新規検出（展示会場HP：沖縄コンベンションセンター）"
+   }
+  ]
+ },
+ {
+  "id": "evt_86e50dd5",
+  "event_name": "DXセミナー＆情報交換会",
+  "parent_event_name": "DXセミナー＆情報交換会",
+  "sub_event_name": "",
+  "start_date": "2026-11-26",
+  "end_date": "2026-11-26",
+  "date_status": "fixed",
+  "venue": "会議場A2",
+  "prefecture": "",
+  "region": "",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "本セミナーはDXに関心のある企業・担当者向けに、最新のデジタルトランスフォーメーション事例や技術動向を共有し、情報交換を行う場として開催されます。参加者は実務に直結した知見を得られるほか、ネットワーキングの機会も提供されます。",
+  "url": "https://docs.google.com/forms/d/e/1FAIpQLSdXRM6ijQNH4_MIF1dU8vpvci3mw8Yuhz6Os8UwAHOVY6Wl0Q/viewform",
+  "source": "展示会場HP：沖縄コンベンションセンター",
+  "source_type": "venue",
+  "keywords": [
+   "DX"
+  ],
+  "confidence": 95,
+  "reason": "タイトルにDXが含まれ、IT関連カテゴリに該当するため",
+  "status": "unchanged",
+  "first_seen": "2026-11-25",
+  "last_updated": "2026-11-25",
+  "last_checked": "2026-11-25",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-11-25",
+    "change": "新規検出（展示会場HP：沖縄コンベンションセンター）"
+   }
+  ]
+ },
+ {
+  "id": "evt_9f3f7ff5",
+  "event_name": "地域連携推進会議",
+  "parent_event_name": "地域連携推進会議",
+  "sub_event_name": "",
+  "start_date": "2026-11-26",
+  "end_date": "2026-11-26",
+  "date_status": "fixed",
+  "venue": "札幌コンベンションセンター",
+  "prefecture": "北海道",
+  "region": "北海道・東北",
+  "categories": [
+   "AI・DX",
+   "スマートシティ・自治体DX"
+  ],
+  "summary": "地域連携推進会議は、札幌市と周辺自治体、民間企業が連携してスマートシティ構築に向けた課題解決策を検討する会合です。交通・エネルギー・防災のデジタル化事例が共有され、IoTプラットフォームやデータ利活用の方向性が議論されます。",
+  "url": "https://www.sora-scc.jp/event/",
+  "source": "展示会場HP：札幌コンベンションセンター",
+  "source_type": "venue",
+  "keywords": [],
+  "confidence": 70,
+  "reason": "タイトルからスマートシティ関連と推測できるが、具体的なIT要素の記載が少なく不確実性があるため",
+  "status": "unchanged",
+  "first_seen": "2026-11-25",
+  "last_updated": "2026-11-25",
+  "last_checked": "2026-11-25",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-11-25",
+    "change": "新規検出（展示会場HP：札幌コンベンションセンター）"
+   }
+  ]
+ },
+ {
+  "id": "evt_d385dd1c",
+  "event_name": "ケミカルマテリアル Japan 2026",
+  "parent_event_name": "ケミカルマテリアル Japan 2026",
+  "sub_event_name": "",
+  "start_date": "2026-11-26",
+  "end_date": "2026-11-27",
+  "date_status": "fixed",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "先端材料、化学物質管理、プロセス産業DX、産業安全をテーマとする化学産業向け展示会。研究開発部門と製造現場をつなぐ最新ソリューションが紹介される。",
+  "url": "https://www.chemmate.jp/",
+  "source": "既存Excel取込",
+  "source_type": "import",
+  "keywords": [],
+  "confidence": 90,
+  "reason": "既存の展示会イベントリストから取込",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-10-05",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   }
+  ]
+ },
+ {
+  "id": "evt_f6b31d8e",
+  "event_name": "賃貸住宅フェア 2026大阪",
+  "parent_event_name": "賃貸住宅フェア 2026大阪",
+  "sub_event_name": "",
+  "start_date": "2026-11-26",
+  "end_date": "2026-11-27",
+  "date_status": "fixed",
+  "venue": "インテックス大阪",
+  "prefecture": "大阪府",
+  "region": "近畿",
+  "categories": [
+   "AI・DX"
+  ],
+  "summary": "不動産管理会社・賃貸住宅オーナー向けのBtoB展示会。不動産テックや業務DX、管理効率化サービスなどをテーマに最新ソリューションが紹介される。",
+  "url": "https://zenchin-fair.com/",
+  "source": "既存Excel取込",
+  "source_type": "import",
+  "keywords": [],
+  "confidence": 90,
+  "reason": "既存の展示会イベントリストから取込",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-10-05",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   }
+  ]
+ },
+ {
+  "id": "evt_fd6f6e26",
+  "event_name": "ハイウェイテクノフェア 2026",
+  "parent_event_name": "ハイウェイテクノフェア 2026",
+  "sub_event_name": "",
+  "start_date": "2026-11-26",
+  "end_date": "2026-11-27",
+  "date_status": "fixed",
+  "venue": "東京ビッグサイト",
+  "prefecture": "東京都",
+  "region": "関東",
+  "categories": [
+   "無線・通信",
+   "AI・DX",
+   "IoT・センサ",
+   "スマートシティ・自治体DX"
+  ],
+  "summary": "高速道路関連技術・維持管理技術の総合展示会。インフラ点検、センシング、防災、交通管制、通信ネットワークなど道路インフラの高度化に関する技術を展示する。",
+  "url": "https://www.express-highway.or.jp/hwtf/htf2026/",
+  "source": "既存Excel取込",
+  "source_type": "import",
+  "keywords": [],
+  "confidence": 90,
+  "reason": "既存の展示会イベントリストから取込",
+  "status": "unchanged",
+  "first_seen": "2026-10-05",
+  "last_updated": "2026-10-05",
+  "last_checked": "2026-10-05",
+  "year": "2026",
+  "estimate": "",
+  "estimate_basis": "",
+  "history": [
+   {
+    "date": "2026-10-05",
+    "change": "既存Excelから取込"
+   }
+  ]
  }
 ]

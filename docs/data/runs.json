@@ -1,5 +1,55 @@
 [
  {
+  "run_at": "2026-12-28T08:39:02+09:00",
+  "type": "collect",
+  "period": {
+   "from": "2026-12-28",
+   "to": "2027-05-31"
+  },
+  "sources_total": 20,
+  "sources_failed": 1,
+  "pages_fetched": 237,
+  "gemini_requests": 72,
+  "llm_usage": {
+   "gemini:gemini-3.5-flash-lite": 72,
+   "groq:openai/gpt-oss-120b": 0
+  },
+  "gemini_pending": 0,
+  "new": 21,
+  "updated": 0,
+  "needs_review": 27,
+  "total": 372,
+  "archived": 34,
+  "consolidated": 0,
+  "review_resolved": 0,
+  "estimated": 18,
+  "source_counts": {
+   "bigsight": 131,
+   "makuhari": 16,
+   "portmesse": 1,
+   "gymex": 4,
+   "tif": 1,
+   "sanbo_hamamatsucho": 1,
+   "aichiskyexpo": 1,
+   "pulseplaza": 1,
+   "kobe": 1,
+   "atc": 1,
+   "sapporo_cc": 1,
+   "yumemesse": 1,
+   "sendai_ic": 1,
+   "tokimesse": 1,
+   "ishikawa": 0,
+   "hiroshima": 1,
+   "okinawa_cc": 1,
+   "twinmesse": 1,
+   "interop": 1,
+   "known_urls": 71
+  },
+  "errors": [
+   "ishikawa: HTTP 403 (https://ishikawa-odekake.jp/westpark/events/?f=11)"
+  ]
+ },
+ {
   "run_at": "2026-12-25T09:05:14+09:00",
   "type": "collect",
   "period": {
